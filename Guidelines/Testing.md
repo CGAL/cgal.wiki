@@ -739,7 +739,7 @@ For that you need first to install a Docker daemon (see https://www.docker.com/)
 
 Then let us suppose the CGAL root directory you want to test is `${HOME}/mycgal/` and you want to compile it on the `fedora-strict-ansi` docker image. This can be done by using the following command in a terminal:
 
-<code>docker run --rm -i -t -v ${HOME}/mycgal/:/mnt/CGAL/ cgal/testsuite-docker:fedora-strict-ansi /bin/bash</code>
+<code>docker run --rm -i -t -v ${HOME}/mycgal/:/mnt/CGAL/ docker.io/cgal/testsuite-docker:fedora-strict-ansi /bin/bash</code>
 
 This will run an interactive bash shell, mounting the `${HOME}/mycgal/` directory as `/mnt/CGAL`, and downloading the given docker image.
 
