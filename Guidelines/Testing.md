@@ -731,7 +731,7 @@ gcov to preserve the source files' full paths.
 
 ## Using the CGAL Docker images
 
-Many platforms used to run the daily test suite are now stored on different Docker images. The CGAL project provides many images where all the CGAL dependencies are provides (see https://hub.docker.com/r/cgal/testsuite-docker/tags/ for the list of images).
+Many platforms used to run the daily test suite are now stored on different Docker images. The CGAL project provides many images where all the CGAL dependencies are provided (see https://hub.docker.com/r/cgal/testsuite-docker/tags/ for the list of images).
 
 In order to simplify the resolution of problems in a given platform, it could be useful to install a specific docker image and compile and debug some CGAL program on this image.
 
