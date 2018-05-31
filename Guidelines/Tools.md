@@ -24,7 +24,7 @@
 
 ### Content
 
--   Our webpages are <https://www.cgal.org>
+-   Our webpages are <https://www.cgal.org>.
 -   The Editorial Board is responsible for the content. The upload is
     done automatically as soon as the `master` or `upcoming` branches
     are updated. Developers in the team
@@ -271,7 +271,7 @@ The download statistics can be seen at:
 Since February 2015, GeometryFactory handles the service of email
 redirections `firstname.lastname@cgal.org`, using the OVH
 infrastructure. Changes to the configuration should be communicated to
-[@lrineau](https://github.com/lrineau) (or [@sloriot](https://github.com/sloriot)) when [@lrineau](https://github.com/lrineau) is not available).
+[@lrineau](https://github.com/lrineau) (or [@sloriot](https://github.com/sloriot) when [@lrineau](https://github.com/lrineau) is not available).
 
 *For the administrators:* *The settings are in the [OVH Manager](https://www.ovh.com/manager),
 select "cgal.org" in the list of
