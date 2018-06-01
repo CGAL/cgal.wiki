@@ -44,7 +44,7 @@ My usual modification to debug assertions is similar to injecting code in the bo
     CGAL_assertion_msg( n==0, "Help!");
 ```
 
-that expanses to:
+that expands to:
 
 ```c++
     if(! expr) {
@@ -76,18 +76,17 @@ to call also `dump_point(point_a)`. And actually the most convient way is to use
 
 ```c++
     if(it == (points_.end() - 2)) {
-        CGAL_assertion_msg(is_loop(),
 #ifndef CGAL_CFG_NO_CPP0X_LAMBDAS
+        CGAL_assertion_msg(is_loop(),
                            [it] {
                              std::stringstream s;
                              s << "Problem at segment ("
                                << *it << ", " << *(it+1) << ")";
                              return s.str();
-                           }().c_str()
+                           }().c_str());
 #else // no C++ lamdbas
-                           ""
+        CGAL_assertion_msg(is_loop(), "");
 #endif // no C++ lamdbas
-                           );
         it = points_.begin();
       } else {
         ++it;
