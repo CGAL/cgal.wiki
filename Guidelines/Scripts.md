@@ -466,6 +466,12 @@ available:
 -   ` -l` Do not upload the results to the server. You can use this
     option to avoid uploading incomplete results until the testsuite
     process works correctly in your system.
+-   ` -s` For "Show progress": if that option is set, then the logs not
+    only be store in log file, but will also be displayed in the current
+    console.
+-   ` -k` For "Keep working directories": if that option is set, the
+    compilation trees named `test/` will be kept, instead of being removed
+    at the end of the execution.
 
 ### Sending results
 
