@@ -25,7 +25,7 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 * :ok: No trademark issue.
 
 ## Sakado
-* :x: Let's forget that one! It was a pun after cicada, because their prononciations are similar but with different voyels.
+* :x: Let's forget that one! It was a pun after cicada, because their prononciations are similar but with different vowels.
 
 ## Cgala
 * :ok:               Again a pun, around the pronciation of CGAL as C-gal, but that pun is acceptable.
