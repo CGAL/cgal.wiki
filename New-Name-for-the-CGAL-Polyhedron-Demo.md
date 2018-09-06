@@ -23,6 +23,7 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 ## Cicada 
 * :ok: The prononciation is all right in English, and various European languages.
 * :ok: No trademark issue.
+* :heavy_minus_sign: cicada.org is squatted.
 
 ## Sakado
 * :x: Let's forget that one! It was a pun after cicada, because their prononciations are similar but with different vowels.
