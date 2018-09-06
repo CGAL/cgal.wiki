@@ -49,3 +49,5 @@ So, there was that brain storming about the naming of the application, and here 
 ## CGAL Lab / Cgalab
 * :heavy_minus_sign: ["Cgalab" is know by Google](https://www.google.fr/search?q=cgalab)
 * :ok: CGAL Lab is all right.
+
+= Other proposals after the first brainstorm =
