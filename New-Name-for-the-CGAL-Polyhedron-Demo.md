@@ -17,6 +17,8 @@ So, there was that brain storming about the naming of the application, and here 
   - CGAL4any1 (because that is a way to give CGAL to anyone, develop or not).
   - CGAL lab / CGALab
 
+See also [Other proposals after the first brainstorm (below)](#other-proposals-after-the-first-brainstorm).
+
 # Discussion
 ## Cicada 
 * :ok: The prononciation is all right in English, and various European languages.
