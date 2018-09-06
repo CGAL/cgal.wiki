@@ -11,7 +11,7 @@ So, there was that brain storming about the naming of the application, and here 
   - Cicada (in French a cicada is named Cigale, that is prononced like C-gal) 
   - Sakado (as a bad joke)
   - Cgala / Cigala
-  - Cgalery
+  - Cgalery / CGALery
   - CGAL studio
   - Geomethree / Geome3
   - CGAL4any1 (because that is a way to give CGAL to anyone, develop or not).
@@ -33,7 +33,7 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 
 [CGALA]: https://www.cgala.fr/
 
-## Cgalery
+## Cgalery / CGALery
 * :heavy_minus_sign: It sounds like a gallery of something for C/C++, and not like an application,
 * :heavy_minus_sign: The name is used for various things. See [on Google](https://www.google.fr/search?q=cgalery).
 
