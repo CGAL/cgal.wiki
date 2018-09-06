@@ -29,7 +29,7 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 
 ## Cgala
 * :ok:               Again a pun, around the pronciation of CGAL as C-gal, but that pun is acceptable.
-* :heavy_minus_sign: There is company namae [CGALA] in France.
+* :heavy_minus_sign: There is company named [CGALA] in France.
 
 [CGALA]: https://www.cgala.fr/
 
