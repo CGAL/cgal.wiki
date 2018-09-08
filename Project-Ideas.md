@@ -1,7 +1,7 @@
 <!--TOC-->
 
 # Table of Contents
-* [Projects](#projects)
+* [GSoC 2018 Projects](#projects)
   * [Approximate Convex Decomposition of Volumes Bounded by Triangle Meshes](#approximate-convex-decomposition-of-volumes-bounded-by-triangle-meshes)
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
@@ -24,7 +24,7 @@ On this page we present some project ideas as well the [information](#informatio
 GSoC applicants are welcome to propose other ideas and check if a mentor is interested in supervising it. For new project
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
-## Projects
+## GSoC 2018 Projects
 ### Approximate Convex Decomposition of Volumes Bounded by Triangle Meshes
 **Mentor(s)**: Sebastien Loriot
 
