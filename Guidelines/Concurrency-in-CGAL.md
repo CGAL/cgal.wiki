@@ -50,7 +50,7 @@ submission, and the reviewers are allowed to challenge it.
 
 ## License
 
-TBB is dual-licensed: GPLv2 with the libstdC++ Runtime Exception or
+TBB is dual-licensed: Apache v2.0 with the libstdC++ Runtime Exception or
 commercial COM license ([see here](https://www.threadingbuildingblocks.org/Licensing) and
 [here](http://www.threadingbuildingblocks.org/faq/10)).
 
