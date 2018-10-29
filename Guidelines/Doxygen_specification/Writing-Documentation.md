@@ -100,63 +100,67 @@ This file defines general information that is displayed in the Package
 Overview and has to follow a certain structure.
 
 ``` {.cpp}
-
-/// \defgroup PkgTriangulation2 2D Triangulation Reference
+/// \defgroup PkgTriangulation2Ref 2D Triangulation Reference
 /// \defgroup PkgTriangulation2Concepts Concepts
-/// \ingroup PkgTriangulation2
+/// \ingroup PkgTriangulation2Ref
 
 /// \defgroup PkgTriangulation2TriangulationClasses Triangulation Classes
-/// \ingroup PkgTriangulation2
+/// \ingroup PkgTriangulation2Ref
+
 
 /// \defgroup PkgTriangulation2TraitsClasses Traits Classes
-/// \ingroup PkgTriangulation2
+/// \ingroup PkgTriangulation2Ref
 
 /// \defgroup PkgTriangulation2VertexFaceClasses Vertex and Face Classes
-/// \ingroup PkgTriangulation2
+/// \ingroup PkgTriangulation2Ref
+
 
 /// \defgroup PkgTriangulation2Miscellaneous Miscellaneous
-/// \ingroup PkgTriangulation2
+/// \ingroup PkgTriangulation2Ref
+
+/*! Draw.
+  \code
+   #include <CGAL/draw_triangulation_2.h>
+  \endcode
+*/
+/// \defgroup PkgDrawTriangulation2 Draw a Triangulation 2
+/// \ingroup PkgTriangulation2Ref
 
 /*!
-\addtogroup PkgTriangulation2
+\addtogroup PkgTriangulation2Ref
 \todo check generated documentation
-
-\cgalPkgDescriptionBegin{2D Triangulation,PkgTriangulation2Summary}
+\cgalPkgDescriptionBegin{2D Triangulation,PkgTriangulation2}
 \cgalPkgPicture{cdt2d-small.png}
-
 \cgalPkgSummaryBegin
 \cgalPkgAuthor{Mariette Yvinec}
-\cgalPkgDesc{This package  allows to build and handle various triangulations for point sets two dimensions. 
-Any \cgal triangulation covers the convex hull of its vertices. 
-Triangulations are build incrementally  and can be modified by insertion  or removal  of vertices.  
+\cgalPkgDesc{This package  allows to build and handle various triangulations for point sets two dimensions.
+Any \cgal triangulation covers the convex hull of its vertices.
+Triangulations are built incrementally  and can be modified by insertion  or removal  of vertices.
 They offer point location facilities.  The package provides ... }
-\cgalPkgManuals{Chapter_2D_Triangulations,PkgTriangulation2}
+\cgalPkgManuals{Chapter_2D_Triangulations,PkgTriangulation2Ref}
 \cgalPkgSummaryEnd
-
 \cgalPkgShortInfoBegin
 \cgalPkgSince{0.9}
-\cgalPkgDependsOn{\ref PkgTDS2Summary}
+\cgalPkgDependsOn{\ref PkgTDS2}
 \cgalPkgBib{cgal:y-t2}
 \cgalPkgLicense{\ref licensesGPL "GPL"}
 \cgalPkgDemo{Delaunay Triangulation,delaunay_triangulation_2.zip,Regular Triangulation,regular_triangulation_2.zip,Constrained Delaunay Triangulation,constrained_delaunay_triangulation_2.zip}
 \cgalPkgShortInfoEnd
-
 \cgalPkgDescriptionEnd
-
 */
 ```
 
-where `PkgTriangulation2` is the top-level group of the package and
+where `PkgTriangulation_2Ref` is the top-level group of the package and
 `Chapter_2D_Triangulations` an anchor in the User Manual. This makes the
 same block that can be seen in the Package Overview show up in the
 documentation of the group.
 
 In order to link to the package description in the Package Overview
-page, you add the suffix `Summary` to the package name, in our example:
-`PkgTriangulation2Summary`. This is useful for expressing package
+page, you can use the package name prefixed by `Pkg`, in our example:
+`PkgTriangulation2`. This is useful for expressing package
 dependencies. As the triangulation package depends on the triangulation
 data structure package we write
-`\cgalPkgDependsOn{\ref PkgTDS2Summary}`.
+`\cgalPkgDependsOn{\ref PkgTDS2}`.
 
 The macro `\cgalPkgManuals{..}` expects the anchor of the user and
 reference manual. The macro `\cgalPkgBib` is there for the bibtex entry
