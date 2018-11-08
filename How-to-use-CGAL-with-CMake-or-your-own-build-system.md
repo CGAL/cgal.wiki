@@ -2,14 +2,16 @@
 
 # How to use CGAL with CMake
 
-In theory, since CGAL-4.12, it should be as simple as:
+Since CGAL-4.12, it should be as simple as:
 ```cmake
 find_package(CGAL)
 add_executable(my_executable my_source_file.cpp)
-target_link_libraries(CGAL::CGAL)
+target_link_libraries(my_executable CGAL::CGAL)
 ```
-
-
+And for the other CGAL libraries, if they are needed, it the same. For example, for CGAL_Core and CGAL_Qt5:
+```cmake
+target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core CGAL::CGAL_Qt5)
+```
 # How to use CGAL without CMake
 
 - Document `-DCGAL_HEADER_ONLY`
