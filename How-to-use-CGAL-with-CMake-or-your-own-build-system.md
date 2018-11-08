@@ -2,15 +2,59 @@
 
 # How to use CGAL with CMake
 
-Since CGAL-4.12, it should be as simple as:
+Since CGAL-4.12, linking with the CGAL libraries using the following syntax should be sufficient:
 ```cmake
 find_package(CGAL)
 add_executable(my_executable my_source_file.cpp)
 target_link_libraries(my_executable CGAL::CGAL)
 ```
-And for the other CGAL libraries, if they are needed, it the same. For example, for CGAL_Core and CGAL_Qt5:
+And for the other CGAL libraries, if they are needed, it is the same. For example, with CGAL_Core:
 ```cmake
-target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core CGAL::CGAL_Qt5)
+find_package(CGAL REQUIRED COMPONENTS Core)
+target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core)
+```
+Minimal Example Using Qt5:
+
+CMakeLists.txt : 
+```cmake
+cmake_minimum_required(VERSION 3.1)
+project(test_cgal)
+#CGAL_Qt5 is needed for the drawing and CGAL_Core is needed for this special Kernel.
+find_package(CGAL REQUIRED COMPONENTS Qt5 Core)
+if(CGAL_FOUND AND CGAL_Qt5_FOUND)
+  #required to use basic_viewer
+  add_definitions(-DCGAL_USE_BASIC_VIEWER -DQT_NO_KEYWORDS)
+  #create the executable of the application
+  add_executable(test_ test.cpp)
+  #link it with the required CGAL libraries
+  target_link_libraries(test_ CGAL::CGAL CGAL::CGAL_Qt5 CGAL::CGAL_Core)
+else()
+  message("ERROR: this program requires CGAL and CGAL_Qt5 and will not be compiled.")
+endif()
+
+```
+test.cpp:
+```cpp
+#include <CGAL/Exact_predicates_exact_constructions_kernel_with_sqrt.h>
+#include <CGAL/Surface_mesh.h>
+#include <CGAL/boost/graph/helpers.h>
+#include <CGAL/draw_surface_mesh.h>
+
+#define CGAL_USE_BASIC_VIEWER 1
+typedef CGAL::Exact_predicates_exact_constructions_kernel_with_sqrt K;
+typedef K::Point_3 Point;
+typedef CGAL::Surface_mesh<Point> Mesh;
+
+
+int main()
+{
+  Mesh m;
+  CGAL::make_icosahedron<Mesh, Point>(m);
+  CGAL::draw(m);
+  return 0;
+}
+
+
 ```
 # How to use CGAL without CMake
 
