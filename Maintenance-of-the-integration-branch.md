@@ -1,11 +1,13 @@
 # The script `hub`
 
-https://github.com/github/hub
+The upstream project is https://github.com/github/hub.
 
-It allows to merge pull-requests with the command line, with a nice syntax:
+The script allows to merge pull-requests with the command line, with a nice syntax:
 ```shellsession
 $ hub merge https://github.com/CGAL/cgal/pull/3367
 ```
+
+See its [`README.md` file](https://github.com/github/hub/blob/master/README.md) for more. `hub remote add` is also very useful.
 
 That software is packaged by most Linux distributions:
   - [Fedora](https://apps.fedoraproject.org/packages/hub): `dnf install hub`
