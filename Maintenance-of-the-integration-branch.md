@@ -28,6 +28,8 @@ The script uses `diff`, and pipes to `less`. In `less`, the `/` key is used to s
 ```
 to highlight the "title" lines, and the line starting with `+` and ending with anything but `y`.
 
+**Do not forget to have a look at the documentation test results as well!**
+
 # Merges in `integration`
 
 ```shell
