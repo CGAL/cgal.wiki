@@ -1,4 +1,15 @@
-# The script `hub`
+<!--TOC-->
+
+# Table of Contents
+* [The script `hub`](#the-script-hub)
+* [Diff between two releases](#diff-between-two-releases)
+* [Merges in `integration`](#merges-in-integration)
+  * [Use Github labels with `list_pull_requests.py`](#use-github-labels-with-list_pull_requestspy)
+* [Use the script `git-show-content`](#use-the-script-git-show-content)
+
+<!--TOC-->
+
+## The script `hub`
 
 The upstream project is https://github.com/github/hub.
 
@@ -14,7 +25,7 @@ That software is packaged by most Linux distributions:
   - [Ubuntu, with a PPA](https://launchpad.net/%7Ecpick/+archive/ubuntu/hub): `add-apt-repository ppa:cpick/hub && apt update && apt install hub`
   - [ArchLinux](https://www.archlinux.org/packages/community/x86_64/hub/): `pacman -S hub`
 
-# Diff between two releases
+## Diff between two releases
 
 SSH first on the machine cgal.geometryfactory.com, and then:
 ```
@@ -30,7 +41,7 @@ to highlight the "title" lines, and the line starting with `+` and ending with a
 
 **Do not forget to have a look at the documentation test results as well!**
 
-# Merges in `integration`
+## Merges in `integration`
 
 ```shell
 git fetch --multiple cgal cgal-dev
@@ -43,7 +54,7 @@ hub merge https://github.com/CGAL/cgal/pull/3368
 # ...
 ```
 
-## Use Github labels with `list_pull_requests.py`
+### Use Github labels with `list_pull_requests.py`
 
 The script `./Scripts/developer_scripts/list_pull_requests.py` is a Python script (compatible with Python 2.7 and Python 3.x).
 
@@ -74,6 +85,6 @@ git merge --abort
 # and restart the loop
 ```
 
-# Use the script `git-show-content`
+## Use the script `git-show-content`
 
 In CGAL, the script `./Scripts/developer_scripts/git-show-content` can be used to see a summary of what was merged in the current branch, with the "weight" of the pull-requests.
