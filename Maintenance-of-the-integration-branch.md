@@ -72,7 +72,7 @@ to list all pull-requests that have a given github label, passed as the argument
 
 Usage:
 ```shell
-for p in $(python3 ./Scripts/developer_scripts/list_pull_requests.py 'Under Testing' --unmerged); do hub merge $p || { echo $p; break }; done
+for p in $(python3 ./Scripts/developer_scripts/list_pull_requests.py 'Under Testing' --unmerged); do hub merge $p || { echo $p; break; }; done
 ```
 The part `|| { echo $p; break` is responsible for stopping the loop when a PR cannot be merged, after having displayed its URL.
 
