@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [GSoC 2019 Projects](#gsoc-2019-projects)
-  * [Make OpenCR able to work directly with CGAL point clouds.](#make-opencr-able-to-work-directly-with-cgal-point-clouds)
+  * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -14,11 +14,12 @@ GSoC applicants are welcome to propose other ideas and check if a mentor is inte
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2019 Projects
-### Make OpenCR able to work directly with CGAL point clouds.
+### Make OpenGR able to work directly with CGAL point clouds.
 **Mentor(s)**: Nicolas Mellado and Sebastien Loriot
 
 **Project description:**
-Description to be added
+A wrapper to the [OpenGR](https://github.com/STORM-IRIT/OpenGR) for global registration of point clouds was recently added in the CGAL library. In the current version, the memory for storing the point has to be duplicated due to the current API of OpenGR. The goal of this project is to integrate into OpenGR an abstraction layer around the point and normal type so that the CGAL types (among other) can be directly used. If time allows the CGAL wrapper will be extended to better cover the different methods provided by OpenGR.
+
 **Required Skills:** C++, generic programming
 
 **Contact:** sebastien.loriot@cgal.org
