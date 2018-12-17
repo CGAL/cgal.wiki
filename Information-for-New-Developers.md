@@ -69,6 +69,7 @@ developer should read are:
     its subpages 
     - [Package directory structure](Directory-Structure-for-Packages)
     - [Package documentation](Documentation-Guidelines)
+    - [Creating a pull request for review purpose](Tutorial-PR-for-review)
 
 ## Stay in contact
 
