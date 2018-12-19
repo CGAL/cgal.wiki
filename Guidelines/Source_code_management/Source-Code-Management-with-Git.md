@@ -345,11 +345,6 @@ has its own wiki page](Branch-Build).
 ### Special files in or not in the repository
 
 -   Do not put automatically generated files into the repository.
--   Files and directories in the repository that you do not want
-    included in releases (e.g., literate programming web files) can be
-    listed with their names in a file called `dont_submit` (at the top
-    of a package, see
-    [Directory Structure for Packages](Directory-Structure-for-Packages)).
 -   The following files are always excluded from releases: `TODO`,
     `todo`, `TODO.txt`, `todo.txt`, `TO_DO`, `Doxyfile` and `*.dxy` (as
     as long Doxygen is not officially supported). more generally, you
