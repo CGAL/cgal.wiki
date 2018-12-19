@@ -23,16 +23,13 @@ described here. Only the files `copyright`, `description.txt`,
 [below](#obligatory).
 
 Submissions should not contain files in other places than described
-here. It is possible to have some under SCM, but they need to be listed
-in the `dont_submit` file to avoid being submitted. Make sure your
-package does not have any file clashing with any other packages (for
-example two files named `simple_example.cpp` in the example directories
-of two different packages will clash in the target names of cmake).
+here. Make sure your package does not have any file clashing with 
+any other packages (for example two files named `simple_example.cpp`
+in the example directories of two different packages will clash 
+in the target names of cmake).
 
 The directory structure of a package named Package should be as follows:
 ```
-+--- dont_submit
-|
 +--- include/CGAL/
 |
 +--- src/{CGAL|CGALQt|...}/
@@ -106,12 +103,6 @@ The directory structure of a package named Package should be as follows:
      contains scripts that are of interest to CGAL developers. This
     directory is included in internal releases only, not in public
     releases.
--   `dont_submit`
-     specifies files and directories that are to be excluded from the
-    release, for example:
--   `TODO`
--   `include/CGAL/my_internal_file.h`
--   `benchmark/`
 
 ### Obligatory
 
