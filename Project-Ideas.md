@@ -4,6 +4,7 @@
 * [GSoC 2019 Projects](#gsoc-2019-projects)
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
   * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
+  * [Basic viewers in CGAL](#basic-viewers-in-cgal)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -34,12 +35,23 @@ A new package about computation of some topological invariants on surfaces is un
 **Required Skills:** Computational geometry, C++, generic programming
 
 **Contacts:** guillaume.damiand@liris.cnrs.fr and Francis.Lazarus@gipsa-lab.grenoble-inp.fr
+
+### Basic viewers in CGAL
+**Mentor**: Guillaume Damiand
+
+**Project description:**
+CGAL provides now basic viewers, i.e. global functions allowing to visualize in 3D some CGAL data-structures. These small viewers are very usefull in order to visualize the result of an algorithm, and can help to debug some code. For now, 5 basic viewers exist, for Polyhedron, Surface_mesh, Triangulation_2, Triangulation_3 and Linear_cell_complex. The goal of this project is to develop more basic viewers for other CGAL data-structures. 
+
+**Required Skills:** C++, generic programming
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
 done. The next step is to work out more details and to contact the mentoring organization by providing
 the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr):
+
+**Contact:** guillaume.damiand@liris.cnrs.fr
 
 * Project:
   * Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating CGAL as a whole.
