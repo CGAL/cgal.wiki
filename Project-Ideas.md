@@ -44,14 +44,14 @@ CGAL provides now basic viewers, i.e. global functions allowing to visualize in 
 
 **Required Skills:** C++, generic programming
 
+**Contact:** guillaume.damiand@liris.cnrs.fr
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
 done. The next step is to work out more details and to contact the mentoring organization by providing
 the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr):
-
-**Contact:** guillaume.damiand@liris.cnrs.fr
 
 * Project:
   * Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating CGAL as a whole.
