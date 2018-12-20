@@ -3,6 +3,7 @@
 # Table of Contents
 * [GSoC 2019 Projects](#gsoc-2019-projects)
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
+  * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -25,7 +26,7 @@ A wrapper to the [OpenGR](https://github.com/STORM-IRIT/OpenGR) for global regis
 **Contact:** sebastien.loriot@cgal.org
 
 ### Compute a shortest non-contractible cycle on a surface
-** Mentors**: Guillaume Damiand and Francis Lazarus
+**Mentors**: Guillaume Damiand and Francis Lazarus
 
 **Project description:**
 A new package about computation of some topological invariants on surfaces is under development in CGAL. The goal of this project is to add a new method in this package in order to compute a shortest non-contractible cycle on a given surface. The goal is to implement the algorithm described in [this paper](http://monge.univ-mlv.fr/~colinde/pub/09edgewidth.pdf) (Algorithms for the edge-width of an embedded graph, Sergio Cabello, Éric Colin de Verdière, Francis Lazarus, Computational Geometry, Volume 45, Issues 5–6, 2012, Pages 215-224).
