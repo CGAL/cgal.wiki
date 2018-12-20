@@ -24,14 +24,21 @@ A wrapper to the [OpenGR](https://github.com/STORM-IRIT/OpenGR) for global regis
 
 **Contact:** sebastien.loriot@cgal.org
 
+### Compute a shortest non-contractible cycle on a surface
+** Mentors**: Guillaume Damiand and Francis Lazarus
 
+**Project description:**
+A new package about computation of some topological invariants on surfaces is under development in CGAL. The goal of this project is to add a new method in this package in order to compute a shortest non-contractible cycle on a given surface. The goal is to implement the algorithm described in [this paper](http://monge.univ-mlv.fr/~colinde/pub/09edgewidth.pdf) (Algorithms for the edge-width of an embedded graph, Sergio Cabello, Éric Colin de Verdière, Francis Lazarus, Computational Geometry, Volume 45, Issues 5–6, 2012, Pages 215-224).
+
+**Required Skills:** Computational geometry, C++, generic programming
+
+**Contacts:** guillaume.damiand@liris.cnrs.fr and Francis.Lazarus@gipsa-lab.grenoble-inp.fr
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
 done. The next step is to work out more details and to contact the mentoring organization by providing
 the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr):
-
 
 * Project:
   * Select a project in the list and provide your personal and detailed description. If you wish to work on another idea of your own, we are pretty open as long as this serves the goal of consolidating CGAL as a whole.
