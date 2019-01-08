@@ -184,11 +184,11 @@ from `master` only. That means that the Saturdays versions of the
 
 Before merging her branch to `integration`, Jenny has to shortly
 describe the changes she is making to CGAL in the file
-`Installation/changes.html` and commit it.
+`Installation/CHANGES.md` and commit it.
 
 ``` bash session
  # be sure to have a checkout of the right branch 
- > git checkout Kinetic_arrangement_2-jenny # commit changes.html
+ > git checkout Kinetic_arrangement_2-jenny # commit CHANGES.md
  > git commit 
  # then push this commit to the branch Kinetic_arrangement_2-jenny 
  > git push 
