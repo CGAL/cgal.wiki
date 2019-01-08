@@ -46,6 +46,24 @@ CGAL provides now basic viewers, i.e. global functions allowing to visualize in 
 
 **Contact:** guillaume.damiand@liris.cnrs.fr
 
+### Generalized Global Regularization
+**Mentor**: Dmitry Anisimov
+
+**Project description:**
+The goal of this project is to create a new CGAL package that combines the global regularization algorithm from Section 3 [in this paper](https://hal.inria.fr/hal-01740958/file/kippi.pdf) and all other regularization techniques already available in CGAL. 
+
+The main task is to create a generic API for the global algorithm above such that it can handle arbitrary input items, connectivity among items, and regularization conditions. When this API is ready, the 2D instance of this algorithm for regularizing 2D lines in a plane should be implemented. If time allows, the student can also work on a 3D version for regularizing planes.
+
+_Input:_ As a starting point for the student, I already have the 2D working and quite well-tested version of the algorithm to use it as a reference when working on the new code.
+
+_Support:_ Concerning me as a mentor, I have some experience with applying different regularization techniques, including the one discussed. I also implemented this algorithm in 2D and have some ideas on how to improve its API. This is my second GSoC as a mentor and so I know the process quite well.
+
+_Impact:_ By implementing this change, the student will make a great impact onto current geometry processing pipelines and, in particular, it will be very useful in the urban reconstruction topic.
+
+**Required Skills:** C++, generic programming, quadratic programming, basic geometry
+
+**Contact:** dmitry.anisimov@inria.fr
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
