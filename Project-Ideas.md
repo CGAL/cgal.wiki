@@ -7,7 +7,7 @@
   * [Basic viewers in CGAL](#basic-viewers-in-cgal)
   * [Enhancing the 2D Arrangement Demo 1](#Enhancing-the-2D-Arrangement-Demo-1)
   * [Enhancing the 2D Arrangement Demo 2](#Enhancing-the-2D-Arrangement-Demo-2)
-  * [Enhancing the 2D Regularized Boolean Set Operations Demo](#Enhancing-the-2D-
+  * [Enhancing the 2D Regularized Boolean Set Operations Demo](#Enhancing-the-2D-Regularized-Boolean-Set-Operations-Demo)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
