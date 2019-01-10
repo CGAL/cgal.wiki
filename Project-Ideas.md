@@ -5,6 +5,7 @@
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
   * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
   * [Basic viewers in CGAL](#basic-viewers-in-cgal)
+  * [Generalized Global Regularization](#generalized-global-regularization)
   * [Enhancing the 2D Arrangement Demo 1](#Enhancing-the-2D-Arrangement-Demo-1)
   * [Enhancing the 2D Arrangement Demo 2](#Enhancing-the-2D-Arrangement-Demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#Enhancing-the-2D-Regularized-Boolean-Set-Operations-Demo)
