@@ -21,14 +21,14 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2019 Projects
 ### Make OpenGR able to work directly with CGAL point clouds.
-**Mentor(s)**: Nicolas Mellado and Sebastien Loriot
+**Mentor(s)**: Nicolas Mellado and Simon Giraudot
 
 **Project description:**
 A wrapper to the [OpenGR](https://github.com/STORM-IRIT/OpenGR) for global registration of point clouds was recently added in the CGAL library. In the current version, the memory for storing the point has to be duplicated due to the current API of OpenGR. The goal of this project is to integrate into OpenGR an abstraction layer around the point and normal type so that the CGAL types (among other) can be directly used. If time allows the CGAL wrapper will be extended to better cover the different methods provided by OpenGR.
 
 **Required Skills:** C++, generic programming
 
-**Contact:** sebastien.loriot@cgal.org
+**Contact:** simon.giraudot@geometryfactory.com
 
 ### Compute a shortest non-contractible cycle on a surface
 **Mentors**: Guillaume Damiand and Francis Lazarus
