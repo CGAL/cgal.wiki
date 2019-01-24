@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [GSoC 2019 Projects](#gsoc-2019-projects)
-  * [k-DOP Tree](#kdop-ree)
+  * [k-DOP Tree](#kdop-tree)
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
   * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
   * [Basic viewers in CGAL](#basic-viewers-in-cgal)
