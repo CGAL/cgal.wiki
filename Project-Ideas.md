@@ -2,6 +2,7 @@
 
 # Table of Contents
 * [GSoC 2019 Projects](#gsoc-2019-projects)
+  * [k-DOP Tree](#kdop-ree)
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
   * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
   * [Basic viewers in CGAL](#basic-viewers-in-cgal)
@@ -20,6 +21,23 @@ GSoC applicants are welcome to propose other ideas and check if a mentor is inte
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2019 Projects
+
+### kDOP Tree
+**Mentor(s)**: Fehmi Cirak and Andreas Fabri
+
+**Project description:**
+The CGAL library offers an axis-aligned bounding box tree as search structure.
+Axis aligned bounding boxes (AABB) can be generalized  to discrete oriented polytopes
+with k-directions (k-DOP), and the AABB Tree can be generalized to a k-DOP Tree.
+The goal of this project is to take an implementation developed at the CSMLab
+of Cambridge University, and to integrate it into the CGAL library.
+This integration is a transformation  of an existing data structure, so that it has the
+look and feel of CGAL components.
+
+**Required Skills:** C++, generic programming
+
+**Contact:** fc286@cam.ac.uk and andreas.fabri@geometryfactory.com
+
 ### Make OpenGR able to work directly with CGAL point clouds.
 **Mentor(s)**: Nicolas Mellado and Simon Giraudot
 
