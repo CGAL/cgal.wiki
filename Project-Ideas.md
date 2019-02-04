@@ -22,6 +22,15 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2019 Projects
 
+### Vector Heat Method
+**Mentor(s)**: Keenan Crane and Jane Tournois
+This project is the follow up project of the GSoC 2018 project [The Heat Method](https://www.cgal.org/2019/01/23/Heat_Method/). 
+You should only apply if you are a student in geometry processing and can read [this paper](https://arxiv.org/abs/1805.09170).
+The project is about implementing this publication, so you should also be fluent
+in C++ and have used CGAL in any of your student projects.
+
+**Contact:** kmcrane@cs.cmu.edu and  jane.tournois@geometryfactory.com
+
 ### kDOP Tree
 **Mentor(s)**: Fehmi Cirak and Andreas Fabri
 
