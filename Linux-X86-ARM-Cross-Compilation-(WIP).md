@@ -1,0 +1,100 @@
+<!--TOC-->
+
+# Table of Contents
+* [Requirements](#requirements)
+* [Getting the Compilator tools](#getting-the-compilator-tools)
+* [Building GMP](#building-gmp)
+* [Building MPFR](#building-mpfr)
+* [Configuring CGAL](#configuring-cgal)
+
+<!--TOC-->
+
+## Requirements
+
+- [GMP] [sources][GMP sources]
+- [MPFR] [sources][MPFR sources]
+- [Boost] headers
+- GCC G++
+- [CGAL] [sources][CGAL sources]
+
+[GMP]: https://gmplib.org/
+[MPFR]: http://www.mpfr.org/
+[Boost]: http://www.boost.org/
+[CGAL]: https://www.cgal.org/
+[MSYS2]: http://www.msys2.org/
+
+[GMP sources]: https://gmplib.org/#DOWNLOAD
+[MPFR sources]: http://www.mpfr.org/mpfr-current/#download
+[CGAL sources]: https://www.cgal.org/download/last
+
+## Getting the Compilator tools
+The first step for cross-compiling a library to arm is to get the right tools for it:
+```bash
+> sudo apt-get install gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
+```
+Those are the c and c++ compilators that will take care of the cross-compilation to a 32bit arm platform.
+
+For 64bit:
+
+```bash
+> sudo apt-get install gcc-aarch64-linux-gnu g++-aarch64-linux-gnu
+```
+
+In the rest of this walkthrough, we will use the 32bit tools. For 64bit do the exact same thing but replacing arm with aarch64.
+## Building GMP
+In the GMP sources dir, do the following:
+```bash
+> CC=/usr/bin/arm-linux-gnueabi-gcc ./configure --prefix=${GMP_PATH} --enable-shared --host=${TARGET_TRIPLET}
+
+> make
+> make install
+```
+- `${TARGET_TRIPLET}` represents the machine you are targeting. It is of the form cpu-company-system. basically,
+  - `aarch64-linux-gnu` for a 64bit arm Linux device, or
+  - `arm-linux-gnu` for a 32bit arm Linux device.
+
+## Building MPFR
+This is very similar to building GMP. 
+In the MPFR sources dir, do the following:
+
+```bash
+> CC=/usr/bin/arm-linux-gnueabi-gcc ./configure --prefix=${MPFR_PATH} --enable-shared --host=${TARGET_TRIPLET} --with-gmp=${GMP_PATH}
+
+> make
+> make install
+```
+
+## Configuring CGAL
+Now that we have the dependencies built, we can configure CGAL.
+First we will create a `toolchain.cmake` file, containing the paths needed by CMake.
+Create this file at ${TOOLCHAIN_FILE_PATH}:
+```cmake
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_PROCESSOR arm)
+
+set(CMAKE_C_COMPILER /usr/bin/arm-linux-gnueabi-gcc)
+set(CMAKE_CXX_COMPILER /usr/bin/arm-linux-gnueabi-g++)
+
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+
+set(GMP_INCLUDE_DIR ${GMP_PATH}/include)
+set(GMP_LIBRARIES ${GMP_PATH}/lib/libgmp.so)
+
+set(MPFR_INCLUDE_DIR ${MPFR_PATH}/include)
+set(MPFR_LIBRARIES ${MPFR_PATH}/lib/libmpfr.so)
+
+set(Boost_INCLUDE_DIR ${BOOST_PATH})
+```
+
+Once we have this, we call cmake:
+```bash
+> cmake -DCMAKE_TOOLCHAIN_FILE=${TOOLCHAIN_FILE_PATH} -DWITH_CGAL_Core=FALSE -DCMAKE_CXX_FLAGS=-std=c++11 -DCGAL_test_cpp_version_RUN_RES=0 -DWITH_CGAL_Qt5=FALSE /path/to/cgal/sources
+```
+CGAL is now ready to be used with an arm application. 
+
+Notes:
+- You have to run cmake twice, because of a bug of CGAL CMake scripts in case of a cross-compilation.
+- The options `-DCMAKE_CXX_FLAGS=-std=c++11 -DCGAL_test_cpp_version_RUN_RES=0` allow to use the C++11 standard. When CGAL is compiled with a C++11 compiler, the library Boost.Thread is no longer required, and Boost libraries can be used header-only. There is one exception: `CGAL_Core` still requires Boost.Thread. That is why we use the cmake option `-DWITH_CGAL_Core=FALSE`, to disable `CGAL_Core`. If you need `CGAL_Core`, then you will have to cross-compile Boost, and then set the appropriate CMake variables. Some packages have more dependencies. If you wish to use them, you will have to cross-compile them too.
