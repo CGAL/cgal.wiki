@@ -3,14 +3,15 @@
 # Table of Contents
 * [GSoC 2019 Projects](#gsoc-2019-projects)
   * [Vector Heat Method](#vector-heat-method)
-  * [k-DOP Tree](#kdop-tree)
+  * [kDOP Tree](#kdop-tree)
   * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
-  * [Compute a shortest non-contractible cycle on a surface.](#compute-a-shortest-non-contractible-cycle-on-a-surface)
+  * [Compute a shortest non-contractible cycle on a surface](#compute-a-shortest-non-contractible-cycle-on-a-surface)
   * [Basic viewers in CGAL](#basic-viewers-in-cgal)
   * [Generalized Global Regularization](#generalized-global-regularization)
-  * [Enhancing the 2D Arrangement Demo 1](#Enhancing-the-2D-Arrangement-Demo-1)
-  * [Enhancing the 2D Arrangement Demo 2](#Enhancing-the-2D-Arrangement-Demo-2)
-  * [Enhancing the 2D Regularized Boolean Set Operations Demo](#Enhancing-the-2D-Regularized-Boolean-Set-Operations-Demo)
+  * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
+  * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
+  * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
+  * [Implementing a Fast Distance Computation between Triangle Meshes](#implementing-a-fast-distance-computation-between-triangle-meshes)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -26,7 +27,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 ### Vector Heat Method
 **Mentor(s)**: Keenan Crane and Jane Tournois
 
-This project is the follow up project of the GSoC 2018 project [The Heat Method](https://www.cgal.org/2019/01/23/Heat_Method/). 
+This project is the follow up project of the GSoC 2018 project [The Heat Method](https://www.cgal.org/2019/01/23/Heat_Method/).
 You should only apply if you are a student in geometry processing and can read [this paper](https://arxiv.org/abs/1805.09170).
 The project is about implementing this publication, so you should also be fluent
 in C++ and have used CGAL in any of your student projects.
@@ -73,7 +74,7 @@ A new package about computation of some topological invariants on surfaces is un
 **Mentor**: Guillaume Damiand
 
 **Project description:**
-CGAL provides now basic viewers, i.e. global functions allowing to visualize in 3D some CGAL data-structures. These small viewers are very usefull in order to visualize the result of an algorithm, and can help to debug some code. For now, 5 basic viewers exist, for Polyhedron, Surface_mesh, Triangulation_2, Triangulation_3 and Linear_cell_complex. The goal of this project is to develop more basic viewers for other CGAL data-structures. 
+CGAL provides now basic viewers, i.e. global functions allowing to visualize in 3D some CGAL data-structures. These small viewers are very usefull in order to visualize the result of an algorithm, and can help to debug some code. For now, 5 basic viewers exist, for Polyhedron, Surface_mesh, Triangulation_2, Triangulation_3 and Linear_cell_complex. The goal of this project is to develop more basic viewers for other CGAL data-structures.
 
 **Required Skills:** C++, generic programming
 
@@ -83,7 +84,7 @@ CGAL provides now basic viewers, i.e. global functions allowing to visualize in 
 **Mentor**: Dmitry Anisimov
 
 **Project description:**
-The goal of this project is to create a new CGAL package that combines the global regularization algorithm from Section 3 [in this paper](https://hal.inria.fr/hal-01740958/file/kippi.pdf) and all other regularization techniques already available in CGAL. 
+The goal of this project is to create a new CGAL package that combines the global regularization algorithm from Section 3 [in this paper](https://hal.inria.fr/hal-01740958/file/kippi.pdf) and all other regularization techniques already available in CGAL.
 
 The main task is to create a generic API for the global algorithm above such that it can handle arbitrary input items, connectivity among items, and regularization conditions. When this API is ready, the 2D instance of this algorithm for regularizing 2D lines in a plane should be implemented. If time allows, the student can also work on a 3D version for regularizing planes.
 
@@ -125,13 +126,28 @@ Like the project above, this is also a perfect project for GSoC. A developer tha
 **Mentor**: Efi Fogel
 
 **Project description:**
-The "2D Regulazied Boolean Set Operations" package consists of the implementation of Boolean set-operations on point sets bounded by x-monotone curves in 2-dimensional Euclidean space. In particular, it contains the implementation of regularized Boolean set-operations, intersection predicates, and point containment predicates. The demo program demonstrates all operations of this package and later on of the 2D Minkowski sum package as well.
+The "2D Regularized Boolean Set Operations" package consists of the implementation of Boolean set-operations on point sets bounded by x-monotone curves in 2-dimensional Euclidean space. In particular, it contains the implementation of regularized Boolean set-operations, intersection predicates, and point containment predicates. The demo program demonstrates all operations of this package and later on of the 2D Minkowski sum package as well.
 
-This project is an excellent project for a brilliant student who wishes to gain experience with developing applications from an erly stage using CGAL, Boost, and Qt5 (among the other). The demo was developed as a project of GSoC last year, and it is in its diapers, sort of speaking, so there is plenty of room for forward thinking without to much uprooting.
+This project is an excellent project for a brilliant student who wishes to gain experience with developing applications from an early stage using CGAL, Boost, and Qt5 (among the other). The demo was developed as a project of GSoC last year, and it is in its diapers, sort of speaking, so there is plenty of room for forward thinking without to much uprooting.
 
 **Required Skills:** Computational geometry, C++, generic programming
 
 **Contacts:** efifogel@gmail.com
+
+### Implementing a Fast Distance Computation between Triangle Meshes
+**Mentor**: Young J. Kim and Sebastien Loriot
+
+**Project description:**
+Based on [`TANG, Min, LEE, Minkyoung, et KIM, Young J. Interactive Hausdorff distance computation for general polygonal models. In : ACM Transactions on Graphics (TOG). ACM, 2009. p. 74.`](http://graphics.ewha.ac.kr/HDIST/HDIST_Sig09.pdf),
+this project consists in implement a fast and bounded error of the Hausdorff distance between two triangle meshes.
+As an extension, the minimal distance between two triangle meshes will also be implemented using the same method.
+Existing CGAL components will be used internally to perform the various operations described in the research article ([AABB-Tree](https://doc.cgal.org/latest/AABB_tree), [BGL](https://doc.cgal.org/latest/BGL), ...). The function will ultimately replace/complement the existing one in the [Polygon Mesh Processing](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__distance__grp.html#ga2b28867dc150931b2f12d17b77d15266) package.
+
+**Required Skills:** Geometry Processing, C++, generic programming
+
+**Contacts:** sebastien.loriot@gmail.com
+
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
