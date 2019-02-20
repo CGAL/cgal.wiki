@@ -30,7 +30,7 @@
 ## Getting the Compilator tools
 The first step for cross-compiling a library to arm is to get the right tools for it:
 ```bash
-> sudo apt-get install gcc-arm-linux-gnueabi g++-arm-linux-gnueabi
+> sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ```
 Those are the c and c++ compilators that will take care of the cross-compilation to a 32bit arm platform.
 
@@ -44,7 +44,7 @@ In the rest of this walkthrough, we will use the 32bit tools. For 64bit do the e
 ## Building GMP
 In the GMP sources dir, do the following:
 ```bash
-> CC=/usr/bin/arm-linux-gnueabi-gcc ./configure --prefix=${GMP_PATH} --enable-shared --host=${TARGET_TRIPLET}
+> CC=/usr/bin/arm-linux-gnueabihf-gcc ./configure --prefix=${GMP_PATH} --enable-shared --host=${TARGET_TRIPLET}
 
 > make
 > make install
@@ -58,7 +58,7 @@ This is very similar to building GMP.
 In the MPFR sources dir, do the following:
 
 ```bash
-> CC=/usr/bin/arm-linux-gnueabi-gcc ./configure --prefix=${MPFR_PATH} --enable-shared --host=${TARGET_TRIPLET} --with-gmp=${GMP_PATH}
+> CC=/usr/bin/arm-linux-gnueabihf-gcc ./configure --prefix=${MPFR_PATH} --enable-shared --host=${TARGET_TRIPLET} --with-gmp=${GMP_PATH}
 
 > make
 > make install
@@ -72,8 +72,8 @@ Create this file at ${TOOLCHAIN_FILE_PATH}:
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_PROCESSOR arm)
 
-set(CMAKE_C_COMPILER /usr/bin/arm-linux-gnueabi-gcc)
-set(CMAKE_CXX_COMPILER /usr/bin/arm-linux-gnueabi-g++)
+set(CMAKE_C_COMPILER /usr/bin/arm-linux-gnueabihf-gcc)
+set(CMAKE_CXX_COMPILER /usr/bin/arm-linux-gnueabihf-g++)
 
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
