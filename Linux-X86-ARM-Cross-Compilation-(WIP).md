@@ -114,6 +114,7 @@ From now on, everything should be done on the x86 machine. To set it up:
 - `cd ~/.ssh`
 - `ssh-keygen -o`
 - `ssh-copy-id -i [your generated key] [user@hostname]`
+
 You can test it by running `ssh [user@hostname]` to see if you can connect.
 
 
