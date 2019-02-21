@@ -5,7 +5,7 @@
 * [Getting the Compilator tools](#getting-the-compilator-tools)
 * [Building GMP](#building-gmp)
 * [Building MPFR](#building-mpfr)
-* [Building Boost](#building-boost)
+* [Building Boost](#building-boost-optional)
 * [Configuring CGAL](#configuring-cgal)
 * [Setting up a testsuite](#setting-up-a-testsuite)
 
