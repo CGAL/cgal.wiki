@@ -6,6 +6,7 @@
 * [Building GMP](#building-gmp)
 * [Building MPFR](#building-mpfr)
 * [Configuring CGAL](#configuring-cgal)
+* [Setting up a testsuite](#setting-up-a-testsuite)
 
 <!--TOC-->
 
