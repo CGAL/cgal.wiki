@@ -72,7 +72,7 @@ Get the sources and go in the sources directory.
 in here, type those:
 - `./bootstrap.sh`
 - Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
--  `./bjam install toolset=gcc-arm --prefix=--prefix=${Boost_DIR}`
+-  `./bjam install toolset=gcc-arm --with-thread --prefix=${Boost_DIR}`
 
 
 
