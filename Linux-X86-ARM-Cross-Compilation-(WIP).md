@@ -98,3 +98,23 @@ CGAL is now ready to be used with an arm application.
 Notes:
 - You have to run cmake twice, because of a bug of CGAL CMake scripts in case of a cross-compilation.
 - The options `-DCMAKE_CXX_FLAGS=-std=c++11 -DCGAL_test_cpp_version_RUN_RES=0` allow to use the C++11 standard. When CGAL is compiled with a C++11 compiler, the library Boost.Thread is no longer required, and Boost libraries can be used header-only. There is one exception: `CGAL_Core` still requires Boost.Thread. That is why we use the cmake option `-DWITH_CGAL_Core=FALSE`, to disable `CGAL_Core`. If you need `CGAL_Core`, then you will have to cross-compile Boost, and then set the appropriate CMake variables. Some packages have more dependencies. If you wish to use them, you will have to cross-compile them too.
+
+## Setting up a testsuite
+This section explains how to set up a testsuite that will cross-compile the tests on an x86 machine and run them on an arm machine (a Raspberry Pi 3B running on Raspbian) via ssh.
+First of all, setup ssh on the machine. From the [official RPi manual](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md), you can do it graphically :
+- Launch Raspberry Pi Configuration from the Preferences menu
+- Navigate to the Interfaces tab
+- Select Enabled next to SSH
+- Click OK
+
+or in a shell:
+- `sudo systemctl enable ssh`
+- `sudo systemctl start ssh`
+From now on, everything should be done on the x86 machine. To set it up:
+- `cd ~/.ssh`
+- `ssh-keygen -o`
+- `ssh-copy-id -i [your generated key] [user@hostname]`
+You can test it by running `ssh [user@hostname]` to see if you can connect.
+
+
+
