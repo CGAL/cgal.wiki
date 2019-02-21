@@ -5,6 +5,7 @@
 * [Getting the Compilator tools](#getting-the-compilator-tools)
 * [Building GMP](#building-gmp)
 * [Building MPFR](#building-mpfr)
+* [Building Boost](#building-boost)
 * [Configuring CGAL](#configuring-cgal)
 * [Setting up a testsuite](#setting-up-a-testsuite)
 
@@ -64,6 +65,14 @@ In the MPFR sources dir, do the following:
 > make
 > make install
 ```
+##Building Boost (optionnal)
+Get the sources and go in the sources directory.
+in here, type those:
+- `./bootstrap.sh`
+- Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
+-  `./bjam install toolset=gcc-arm --prefix=--prefix=${Boost_DIR}`
+
+
 
 ## Configuring CGAL
 Now that we have the dependencies built, we can configure CGAL.
