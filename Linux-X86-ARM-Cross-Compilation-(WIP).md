@@ -122,12 +122,16 @@ First of all, setup ssh on the machine. From the [official RPi manual](https://w
 - Click OK
 
 or in a shell:
-- `sudo systemctl enable ssh`
-- `sudo systemctl start ssh`
+```bash
+sudo systemctl enable ssh
+sudo systemctl start ssh
+```
 From now on, everything should be done on the x86 machine. To set it up:
-- `cd ~/.ssh`
-- `ssh-keygen -o`
-- `ssh-copy-id -i [your generated key] [user@hostname]`
+```bash
+cd ~/.ssh
+ssh-keygen -o
+ssh-copy-id -i [your generated key] [user@hostname]
+```
 
 You can test it by running `ssh [user@hostname]` to see if you can connect.
 
