@@ -113,6 +113,8 @@ Notes:
 
 ## Setting up a testsuite
 This section explains how to set up a testsuite that will cross-compile the tests on an x86 machine and run them on an arm machine (a Raspberry Pi 3B running on Raspbian) via ssh.
+
+### Setup sshd
 First of all, setup ssh on the machine. From the [official RPi manual](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md), you can do it graphically :
 - Launch Raspberry Pi Configuration from the Preferences menu
 - Navigate to the Interfaces tab
@@ -130,4 +132,8 @@ From now on, everything should be done on the x86 machine. To set it up:
 You can test it by running `ssh [user@hostname]` to see if you can connect.
 
 
+### Install CGAL dependencies
+```bash
+sudo apt-get install cmake libboost1.62-all-dev libgmp-dev libmpfr-dev
 
+```
