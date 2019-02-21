@@ -65,7 +65,8 @@ In the MPFR sources dir, do the following:
 > make
 > make install
 ```
-##Building Boost (optionnal)
+##Building Boost
+You only need this if you intend to use CGAL_Core, otherwise the header only version of boost is sufficient.
 Get the sources and go in the sources directory.
 in here, type those:
 - `./bootstrap.sh`
