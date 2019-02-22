@@ -145,7 +145,7 @@ Existing CGAL components will be used internally to perform the various operatio
 
 **Required Skills:** Geometry Processing, C++, generic programming
 
-**Contacts:** sebastien.loriot@gmail.com
+**Contacts:** sebastien.loriot@cgal.org
 
 
 
