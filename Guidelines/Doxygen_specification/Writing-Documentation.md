@@ -9,6 +9,7 @@
     * [Automatic Equation Numbering](#automatic-equation-numbering)
     * [How to Write a Good User Manual](#how-to-write-a-good-user-manual)
   * [Reference Manual](#reference-manual)
+    * [Classified Reference Manual](#classified-reference-manual)
     * [Class Documentation](#class-documentation)
     * [Function Documentation](#function-documentation)
     * [Global function overloads](#global-function-overloads)
@@ -19,6 +20,7 @@
     * [Examples and Figures (User Manual)](#examples-and-figures-user-manual)
     * [Concepts and Models (Reference Manual)](#concepts-and-models-reference-manual)
     * [Package Descriptions (used in PackageDescription.txt)](#package-descriptions-used-in-packagedescriptiontxt)
+    * [Classified Reference Manual (used in PackageDescription.txt)](#classified-reference-manual-used-in-packagedescriptiontxt)
     * [Miscellaneous Macros](#miscellaneous-macros)
   * [New Packages and Doxygen Configuration](#new-packages-and-doxygen-configuration)
     * [Package Overview](#package-overview)
@@ -191,7 +193,7 @@ namespace CGAL { // provide a scope for references inside our text to reduce ver
 
 \image html tr1dt1.png
 
-This chapter describes the two dimensional triangulations of \cgal. 
+This chapter describes the two dimensional triangulations of \cgal.
 Section \ref Section_2D_Triangulations_Definitions recalls the
 main definitions about triangulations.
 
@@ -200,7 +202,7 @@ main definitions about triangulations.
 
 An introductory section.
 
-\subsection Subsection_2D_Triangulations_Basic_Description Description 
+\subsection Subsection_2D_Triangulations_Basic_Description Description
 
 The class `Triangulation_2<Traits,Tds>` serves as a base class for the other  2D triangulations classes and ....   
 Figure \ref Triangulation_2D_Fig_infinite_vertex  illustrates the *infinite vertex*, which serves as....
@@ -210,16 +212,16 @@ Figure \ref Triangulation_2D_Fig_infinite_vertex  illustrates the *infinite vert
 
 As we have seen in Section \ref Subsection_2D_Triangulations_Basic_Description ....
 
-The empty circle property (see \cite d-vrtdd-09) guarantees that... 
+The empty circle property (see \cite d-vrtdd-09) guarantees that...
 
 
-\subsection Subsection_2D_Triangulations_Delaunay_Terrain Example: a Delaunay Terrain 
+\subsection Subsection_2D_Triangulations_Delaunay_Terrain Example: a Delaunay Terrain
 
-The following code creates a Delaunay triangulation with 
-the usual Euclidean metric for the vertical projection of a 
+The following code creates a Delaunay triangulation with
+the usual Euclidean metric for the vertical projection of a
 terrain model. The points have elevation, that is they are 3D points,
 but the predicates used to build the Delaunay triangulation
-are computed using only the `x` and `y` coordinates 
+are computed using only the `x` and `y` coordinates
 of these points.
 
 The class `Projection_traits_xy_3<K>` is part of the 2D and 3D Linear Geometric Kernel,
@@ -313,9 +315,9 @@ by `\cgalFigureCaptionBegin{ref_id}` and `\cgalFigureCaptionEnd`.
 </table>
 </center>
 \cgalFigureCaptionBegin{mink_figpgn_offset}
-(a) Offsetting a convex polygon. 
-(b) Computing the offset of a non-convex polygon by decomposing it to convex sub-polygons. 
-(c) Offsetting a non-convex polygon by computing its convolution with a disc. 
+(a) Offsetting a convex polygon.
+(b) Computing the offset of a non-convex polygon by decomposing it to convex sub-polygons.
+(c) Offsetting a non-convex polygon by computing its convolution with a disc.
 The convolution cycle induces an arrangement with three faces, whose winding numbers are shown enclosed in dashed circles.
 \cgalFigureCaptionEnd
 */
@@ -487,6 +489,45 @@ requirements is given by the concept `HundinkConeTraits_6`. The class
 
 The Reference Manual documents classes, concepts and functions.
 
+#### Classified Reference Manual
+In order to present the various classes, functions, and concepts of a package
+the landing page of the reference manual contains a manually created list of what
+is provided by the package. The macro `\cgalClassifedRefPages` is used to indicate
+that this part will begin. Then the macros `\cgalCRPSection{Section}` and
+`\cgalCRPSubsection{SubSection}` have to be used in order to present the content
+as bullet lists.
+
+Example:
+``` {.cpp}
+/*!
+\cgalClassifedRefPages
+
+\cgalCRPSection{Concepts}
+
+\cgalCRPSubsection{Traits}
+- `TriangulationTraits_2`
+- `DelaunayTriangulationTraits_2`
+- `RegularTriangulationTraits_2`
+- `ConstrainedTriangulationTraits_2`
+- `ConstrainedDelaunayTriangulationTraits_2`
+
+\cgalCRPSubsection{Simplices}
+- `TriangulationFaceBase_2`
+- `TriangulationVertexBase_2`
+- `ConstrainedTriangulationFaceBase_2`
+- `RegularTriangulationFaceBase_2`
+- `RegularTriangulationVertexBase_2`
+- `TriangulationHierarchyVertexBase_2`
+- `TriangulationVertexBaseWithInfo_2`
+
+\cgalCRPSection{Classes}
+
+- `CGAL::Triangulation_2<Traits,Tds>`
+- `CGAL::Delaunay_triangulation_2<Traits,Tds>`
+- `CGAL::Regular_triangulation_2<Traits,Tds>`
+*/
+```
+
 #### Class Documentation
 
 A few additional macros are provided to make documentation more uniform
@@ -498,47 +539,47 @@ namespace CGAL{
 /*!
 \ingroup PkgTriangulation2TriangulationClasses
 
-\brief The class `Triangulation_2` is the basic class 
-designed to handle triangulations 
-of set of points \f$ { A}\f$ in the plane. 
+\brief The class `Triangulation_2` is the basic class
+designed to handle triangulations
+of set of points \f$ { A}\f$ in the plane.
 
-\details Such a triangulation has vertices at the points of \f$ { A}\f$ 
-and its domain covers the convex hull of \f$ { A}\f$. 
-It can be viewed as a planar partition of the plane 
-whose bounded faces are triangular and cover 
-the convex hull of \f$ { A}\f$. The single unbounded face of this partition 
-is the complementary of the convex hull of \f$ { A}\f$. 
+\details Such a triangulation has vertices at the points of \f$ { A}\f$
+and its domain covers the convex hull of \f$ { A}\f$.
+It can be viewed as a planar partition of the plane
+whose bounded faces are triangular and cover
+the convex hull of \f$ { A}\f$. The single unbounded face of this partition
+is the complementary of the convex hull of \f$ { A}\f$.
 
-\tparam Traits is the geometric traits, it is to be instantiated by 
-a model of the concept `TriangulationTraits_2`. 
+\tparam Traits is the geometric traits, it is to be instantiated by
+a model of the concept `TriangulationTraits_2`.
 
-\tparam Tds is the triangulation data structure, 
-it has to be instantiated by a model of the concept `TriangulationDataStructure_2`. 
-By default, the triangulation data structure is instantiated by 
-`CGAL::Triangulation_data_structure_2 < CGAL::Triangulation_vertex_base_2<Gt>, CGAL::Triangulation_face_base_2<Gt> >`. 
+\tparam Tds is the triangulation data structure,
+it has to be instantiated by a model of the concept `TriangulationDataStructure_2`.
+By default, the triangulation data structure is instantiated by
+`CGAL::Triangulation_data_structure_2 < CGAL::Triangulation_vertex_base_2<Gt>, CGAL::Triangulation_face_base_2<Gt> >`.
  */
 
 template< typename Traits, typename Tds >
 class Triangulation_2 : public Triangulation_cw_ccw_2 {
 
 public:
-// This is a comment with only two slashes. 
-// Those as well as /* .. */ are ignored by doxygen. 
+// This is a comment with only two slashes.
+// Those as well as /* .. */ are ignored by doxygen.
 // Doxygen parses ///  and /*!   See the doxygen manual for details.
 // Doxygen provides default grouping by types, constructors and access right, but member groups are often helpful.
 
-/// \name Types 
+/// \name Types
 /// @{
 
-/*! 
-the traits class. 
-*/ 
-typedef Traits Geom_traits; 
+/*!
+the traits class.
+*/
+typedef Traits Geom_traits;
 
-/*! 
-iterator over finite vertices. 
-*/ 
-typedef unspecified_type Finite_vertices_iterator; 
+/*!
+iterator over finite vertices.
+*/
+typedef unspecified_type Finite_vertices_iterator;
 
 /// @}
 
@@ -550,17 +591,17 @@ typedef unspecified_type Finite_vertices_iterator;
   int& get() {}
 
   /// @}
-  
+
   /// \name Operations
   /// The triangulation offers several functions that allow to ...
 
   /// @{
-  
+
   /*!
      \brief writes the vertices incident to `v` into `out`.
-     
+
      \details This function is a convenience function for people who do not feel comfortable with circulators.
-     
+
      \tparam OutputIterator  must be a model of `CopyConstructible`.
   */
   template<typename OutputIterator>
@@ -569,10 +610,10 @@ typedef unspecified_type Finite_vertices_iterator;
 
 #ifdef DOXYGEN_RUNNING
   typedef unspecified_type iterator;
-#else 
+#else
   typedef boost::boing_iterator<Gnus,Gnats> iterator;
 #endif
-  
+
   /// @}
 };
 }
@@ -651,37 +692,37 @@ or `\cgalRefines`.
 \ingroup PkgTriangulation2Concepts
 \cgalConcept
 
-The concept `TriangulationVertexBase_2` describes the requirements for the 
-vertex base class of a triangulation data structure  to be plugged in a basic, 
-Delaunay or constrained triangulation. 
+The concept `TriangulationVertexBase_2` describes the requirements for the
+vertex base class of a triangulation data structure  to be plugged in a basic,
+Delaunay or constrained triangulation.
 
-The concept `TriangulationVertexBase_2` refines the concept 
-`TriangulationDSVertexBase_2` adding geometric information: 
-the vertex base of a triangulation stores a point. 
+The concept `TriangulationVertexBase_2` refines the concept
+`TriangulationDSVertexBase_2` adding geometric information:
+the vertex base of a triangulation stores a point.
 
-\cgalRefines `TriangulationDSVertexBase_2` 
+\cgalRefines `TriangulationDSVertexBase_2`
 
 \cgalHasModel `CGAL::Triangulation_vertex_base_2<Traits,Vb>`
 
-\sa `TriangulationDataStructure_2` 
-\sa `TriangulationDataStructure_2::Vertex` 
-\sa `CGAL::Triangulation_vertex_base_2<Traits>` 
+\sa `TriangulationDataStructure_2`
+\sa `TriangulationDataStructure_2::Vertex`
+\sa `CGAL::Triangulation_vertex_base_2<Traits>`
 
 */
 
 class TriangulationVertexBase_2 {
 public:
 
-/// \name Types 
+/// \name Types
 /// @{
 
-/*! 
-Must be the same as the point type `TriangulationTraits_2::Point_2` 
-defined by the geometric traits class of the triangulation. 
-*/ 
-typedef unspecified_type Point; 
+/*!
+Must be the same as the point type `TriangulationTraits_2::Point_2`
+defined by the geometric traits class of the triangulation.
+*/
+typedef unspecified_type Point;
 
-/// @} 
+/// @}
 
 .
 .
@@ -791,6 +832,11 @@ The following commands should be used in the order presented here.
 - `\cgalPkgShortInfoEnd` : End of the short info section.
 - `\cgalPkgDescriptionEnd` : End of the package description
 - `\cgalPkgManuals{2}` : The arguments are the anchors of the user and reference manual.
+
+#### Classified Reference Manual (used in PackageDescription.txt)
+- `\cgalClassifedRefPages` : Adds a title indicating the begin of the classified reference manual.
+- `\cgalCRPSection{1}` : Creates a section of the classified reference manual.
+- `\cgalCRPSubsection{1}` : Creates a subsection of the classified reference manual.
 
 #### Miscellaneous Macros
 
@@ -907,7 +953,7 @@ INPUT += ${CGAL_PACKAGE_INCLUDE_DIR}/CGAL/boost/graph/Euler_operations.h \
 ```
 or simply
 ```{.bash}
-INPUT += ${CGAL_PACKAGE_INCLUDE_DIR} 
+INPUT += ${CGAL_PACKAGE_INCLUDE_DIR}
 ```
 if all headers must be considered.
 The `doc` directory is always added in `INPUT`.
@@ -918,7 +964,7 @@ The base configuration provides defaults that will work if the package
 sticks to normal CGAL conventions.
 
 * `IMAGE_PATH` : `My_package/doc/My_package/fig`
-* `EXAMPLE_PATH` : `My_package/examples` 
+* `EXAMPLE_PATH` : `My_package/examples`
   * if you need to add the example path of another package you must use `CGAL_PKG_EXAMPLE_DIR` like in the BGL package:
 ```
 EXAMPLE_PATH            =  ${CGAL_Surface_mesh_skeletonization_EXAMPLE_DIR} \
@@ -976,7 +1022,7 @@ latexdiff finds "false positive" differences in the links (because link
 solved setting PDF\_HYPERLINKS to NO in the Doxyfile, at the expense of
 loosing the links.
 
-For some problems with the current output, please see here 
+For some problems with the current output, please see here
 **[Standalone Problems](Standalone-Problems)**
 
 ## Resources
