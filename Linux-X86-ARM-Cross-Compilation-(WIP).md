@@ -141,3 +141,50 @@ You can test it by running `ssh [user@hostname]` to see if you can connect.
 sudo apt-get install cmake libboost1.62-all-dev libgmp-dev libmpfr-dev
 
 ```
+
+### The toolchain to use
+The toolchain that we use for a testsuite contains more information than the one use donly for cross-compilation :
+```cmake
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_SYSTEM_PROCESSOR arm)
+
+set(CMAKE_C_COMPILER /usr/bin/arm-linux-gnueabihf-gcc)
+set(CMAKE_CXX_COMPILER /usr/bin/arm-linux-gnueabihf-g++)
+
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+
+set(CMAKE_CXX_FLAGS "-Wno-psabi -std=c++11 -DCGAL_DO_NOT_USE_BOOST_MP" CACHE STRING "")
+
+set(CGAL_test_cpp_version_RUN_RES 0)
+set(CGAL_test_cpp_version_RUN_RES__TRYRUN_OUTPUT 201103L)
+
+set(SSH TRUE)
+set(SSH_HOST user@host)
+
+set(Boost_INCLUDE_DIR ${BOOST_PATH})
+set(Boost_THREAD_LIBRARY_RELEASE ${BOOST_LIB_PATH}/libboost_thread.so)
+
+set(BUILD_TESTING ON CACHE BOOL "")
+
+#set(WITH_tests ON CACHE BOOL "")
+set(WITH_CGAL_Qt5 OFF CACHE BOOL "")
+
+set(CGAL_DISABLE_GMP ON CACHE BOOL "")
+set(CGAL_HEADER_ONLY ON CACHE BOOL "")
+set(CMAKE_BUILD_TYPE Release CACHE STRING "")
+
+set(WITH_LEDA ON CACHE BOOL ON)
+set(LEDA_INCLUDE_DIR ${LEDA_PATH}/incl/)
+set(LEDA_LIBRARIES ${LEDA_LIB_PATH}/libleda_numbers.so)
+
+```
+Notes :
+ - `-Wno-psabi` is used to silent a warning in GCC 7 about a depreciation.
+ - `set(SSH TRUE)` will tell the tests to execute remotely. 
+ - in `set(SSH_HOST user@host)`, `user` is the remote user and host the IP of the host.
+ - ${BOOST_LIB_PATH} is the path to the cross-compiled libraries of BOOST
+ - `set(CGAL_DISABLE_GMP ON CACHE BOOL "")` is needed to use LEDA instead of GMP+MPFR. We use LEDA in this testsuite by choice, it is not a requirement.
+ - ${LEDA_LIB_PATH} the path to the cross-compiled libraries of LEDA
