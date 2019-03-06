@@ -15,7 +15,8 @@
   * [List of miscellaneous configurable variables](#list-of-miscellaneous-configurable-variables)
   * [Testing with Visual Studio on cygwin](#testing-with-visual-studio-on-cygwin)
 * [`add_toc_to_github_wiki_page.py`](#add_toc_to_github_wiki_pagepy)
-
+* [`global_testsuite.sh`](#global_testsuitesh)
+  * [The CGAL_ROOT directory](#the-cgal_root-directory)
 <!--TOC-->
 
 There are a number of tools that automate some of the tedious and
