@@ -686,3 +686,70 @@ command:
 ```
 find . -name '*.md' -exec python add_toc_to_github_wiki_page.py {} \;
 ```
+
+
+## global_testsuite.sh
+This script can be found in the developer_scripts and is used to run a testsuite similarely to autotest_cgal, but using ctest. It needs a specific environment to work. This section will explain which one.
+
+### The CGAL_ROOT directory
+This script needs to be ran from a directory referred to as ${CGAL_ROOT}. This directory must contain a file named .autocgalrc that is exactly the same as for autotest_cgal, except it is not located in $HOME.
+.autocgalrc must also define a variable called INIT_FILE that reffers to a cmake script file (*.cmake) that contains the values needed by cmake for the configuration of CGAL. See for example:
+
+init.cmake:
+```
+SET(Boost_INCLUDE_DIR "/home/3rdPartyLibs/boost_1_65_1" CACHE PATH "")
+
+SET(Qt5Svg_DIR "/home/3rdPartyLibs/Qt/5.11.1/gcc_64/lib/cmake/Qt5Svg" CACHE PATH "")
+
+SET(Qt5OpenGL_DIR "/home/3rdPartyLibs/Qt/5.11.1/gcc_64/lib/cmake/Qt5OpenGL" CACHE PATH "")
+
+SET(Qt5_DIR "/home/3rdPartyLibs/Qt/5.11.1/gcc_64/lib/cmake/Qt5" CACHE PATH "")
+
+SET(CGAL_HEADER_ONLY ON CACHE BOOL "")
+
+SET(CMAKE_BUILD_TYPE "Release" CACHE STRING "")
+
+SET(CMAKE_CXX_FLAGS "-std=c++11" CACHE STRING "")
+
+SET(CMAKE_CXX_FLAGS_DEBUG "-g" CACHE STRING "")
+
+SET(CMAKE_CXX_FLAGS_RELEASE "-O3 -DNDEBUG" CACHE STRING "")
+
+SET(WITH_CGAL_Core ON CACHE BOOL "")
+
+SET(WITH_CGAL_ImageIO ON CACHE BOOL "")
+
+SET(WITH_CGAL_Qt5 ON CACHE BOOL "")
+
+SET(WITH_GMP ON CACHE BOOL "")
+
+SET(WITH_GMPXX OFF CACHE BOOL "")
+
+SET(WITH_MPFR ON CACHE BOOL "")
+
+SET(WITH_NTL OFF CACHE BOOL "")
+
+SET(WITH_demos OFF CACHE BOOL "")
+
+SET(WITH_examples OFF CACHE BOOL "")
+
+SET(WITH_tests ON CACHE BOOL "")
+
+SET(BUILD_TESTING ON CACHE BOOL "")
+
+```
+and .autocgalrc:
+```
+REFERENCE_PLATFORMS_DIR="~/CGAL_autotest/CGAL-I-REF/cmake/platforms"
+BUILD_HOSTS="papillon electra winmachine localhost"
+COMPILERS_papillon="mips_IRIX64-6.5_CC-n32-7.30 mips_IRIX-6.5_g++-fsquangle-2.95.2"
+COMPILERS_electra="sparc_SunOS-5.6_g++-2.95.2"
+BUILD_ON_electra="sparc_SunOS-5.6_g++-2.95.2 sparc_SunOS-5.6_CC-5.80"
+COMPILERS_winmachine="i686_CYGWINNT-5.0-1.3.22_CL.EXE-1300"
+COMPILERS_localhost="i686_Linux-2.4.17_g++-3.4.0"
+PROCESSORS_papillon="3"
+INIT_FILE="~/CGAL_ROOT/init.cmake"
+```
+
+This replaces the CMakeCache.txt of the autotest_cgal mechanism, so that the user doesn't have to pre-compile cgal.
+For the rest, this script acts just like autotest_cgal, and has the same options. The only difference is that once the results uploaded, there won't be any blue square, they will simply be empty.
