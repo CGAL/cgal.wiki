@@ -15,7 +15,7 @@
   * [List of miscellaneous configurable variables](#list-of-miscellaneous-configurable-variables)
   * [Testing with Visual Studio on cygwin](#testing-with-visual-studio-on-cygwin)
 * [`add_toc_to_github_wiki_page.py`](#add_toc_to_github_wiki_pagepy)
-* [`global_testsuite.sh`](#global_testsuitesh)
+* [`global_run_testsuite.sh`](#global_run_testsuitesh)
   * [The CGAL_ROOT directory](#the-cgal_root-directory)
 <!--TOC-->
 
@@ -689,7 +689,7 @@ find . -name '*.md' -exec python add_toc_to_github_wiki_page.py {} \;
 ```
 
 
-## global_testsuite.sh
+## global_run_testsuite.sh
 This script can be found in the developer_scripts and is used to run a testsuite similarely to autotest_cgal, but using ctest. It needs a specific environment to work. This section will explain which one.
 
 ### The CGAL_ROOT directory
