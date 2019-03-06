@@ -188,3 +188,69 @@ Notes :
  - ${BOOST_LIB_PATH} is the path to the cross-compiled libraries of BOOST
  - `set(CGAL_DISABLE_GMP ON CACHE BOOL "")` is needed to use LEDA instead of GMP+MPFR. We use LEDA in this testsuite by choice, it is not a requirement.
  - ${LEDA_LIB_PATH} the path to the cross-compiled libraries of LEDA
+
+### Use the script
+You can use [the global_testsuite script](https://github.com/CGAL/cgal/wiki/Scripts#global_testsuitesh) to run a testsuite on a remote ARM machine. 
+If you pass the option `-d` to the script, it will use a docker container based on Debian stable to cross compile the testsuite and execute it remotely. You need some more elements in your CGAL_ROOT directory to achieve that:
+- Your .autocgalrc file must declare a variable called `DEPS_DIR` that leads to the directory containing all the cross compiled dependencies of CGAL.
+- Your INIT_FILE must also declare the toolchain for cross-compilation, and every path must be from the docker point of view. the dependencies are loaded as /deps, your cgal_root is loaded as /cgal_root.
+
+example:
+- init.cmake
+```
+SET(CMAKE_TOOLCHAIN_FILE "/cgal_root/toolchain.cmake" CACHE PATH  "")
+
+SET(CGAL_HEADER_ONLY ON CACHE BOOL "")
+
+SET(CMAKE_BUILD_TYPE "Release" CACHE STRING "")
+
+SET(SSH TRUE  CACHE BOOL "")
+SET(SSH_HOST [user@host]  CACHE STRING "")
+
+SET(Boost_INCLUDE_DIR /deps/include CACHE STRING "")
+SET(Boost_THREAD_LIBRARY_RELEASE /deps/lib/libboost_thread.so CACHE STRING "")
+
+SET(BUILD_TESTING ON CACHE BOOL "")
+
+SET(WITH_tests ON CACHE BOOL "")
+SET(WITH_CGAL_Qt5 OFF CACHE BOOL "")
+
+SET(CGAL_DISABLE_GMP ON CACHE BOOL "")
+
+SET(WITH_LEDA ON CACHE BOOL "")
+SET(LEDA_INCLUDE_DIR /deps/include CACHE STRING "")
+SET(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STING "")
+
+
+SET(WITH_CGAL_Core OFF CACHE BOOL "")
+
+SET(WITH_CGAL_ImageIO ON CACHE BOOL "")
+
+SET(WITH_GMP OFF CACHE BOOL "")
+
+SET(WITH_GMPXX OFF CACHE BOOL "")
+
+SET(WITH_MPFR OFF CACHE BOOL "")
+
+SET(WITH_NTL OFF CACHE BOOL "")
+
+```
+
+- .autocgalrc:
+```
+CGAL_TESTER="Tester"
+CGAL_TESTER_NAME="Tester"
+REFERENCE_PLATFORMS_DIR="~/CGAL_ROOT/CGAL-I-REF/cmake/platforms"
+BUILD_HOSTS="raspberry"
+COMPILERS_raspberry="arm-linux-gnu-32bits"
+PROCESSORS_raspberry="3"
+INIT_FILE="/cgal_root/init.cmake"
+DEPS_DIR="/~/3rdPartyLibs/RPi_libs"
+```
+
+once this is set, you can call 
+```bash
+cd CGAL_ROOT
+bash CGAL/Scripts/developer_scripts/global_run_testsuite.sh -d
+```
+It get the latest cgal, run the testsuite and upload the results. The autotest_cgal options can be used (-c, -n, -s etc.)
