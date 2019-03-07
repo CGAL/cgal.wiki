@@ -190,7 +190,7 @@ Notes :
  - ${LEDA_LIB_PATH} the path to the cross-compiled libraries of LEDA
 
 ### Use the script
-You can use [the global_testsuite script](https://github.com/CGAL/cgal/wiki/Scripts#global_testsuitesh) to run a testsuite on a remote ARM machine. 
+You can use [the global_testsuite script](https://github.com/CGAL/cgal/wiki/Scripts#global_run_testsuitesh) to run a testsuite on a remote ARM machine. 
 If you pass the option `-d` to the script, it will use a docker container based on Debian stable to cross compile the testsuite and execute it remotely. You need some more elements in your CGAL_ROOT directory to achieve that:
 - Your .autocgalrc file must declare a variable called `DEPS_DIR` that leads to the directory containing all the cross compiled dependencies of CGAL.
 - Your INIT_FILE must also declare the toolchain for cross-compilation, and every path must be from the docker point of view. the dependencies are loaded as /deps, your cgal_root is loaded as /cgal_root.
