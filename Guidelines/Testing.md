@@ -9,6 +9,7 @@
   * [`*.cmd` files](#*cmd-files)
   * [Command-line arguments](#command-line-arguments)
 * [Using CTest](#using-ctest)
+  * [Use with multiple build configurations (Release/Debug)](#use-with-multiple-build-configurations-releasedebug)
   * [Run Tests of all CGAL](#run-tests-of-all-cgal)
   * [Run only Specific Tests](#run-only-specific-tests)
     * [With the `-R` Option](#with-the--r-option)
@@ -25,7 +26,9 @@
   * [Running the testsuite locally on a single package](#running-the-testsuite-locally-on-a-single-package)
   * [Running the test suite on a branch](#running-the-test-suite-on-a-branch)
   * [Custom test script](#custom-test-script)
-* [Automated Testing](#automated-testing)
+* [Automated testing](#automated-testing)
+  * [Travis](#travis)
+  * [Nightly test suite](#nightly-test-suite)
 * [Using the code coverage tool gcov](#using-the-code-coverage-tool-gcov)
   * [CMake](#cmake)
 * [Using the CGAL Docker images](#using-the-cgal-docker-images)
@@ -207,6 +210,17 @@ ctest -j4
 There are test lines that build the executable, and others that execute the
 actual tests. There are dependencies that ensure the binaries are built
 before they are tested.
+
+### Use with multiple build configurations (Release/Debug)
+
+If your CMake build directory uses a [multi-configuration generator],
+then CTest needs to know with which configuration you want to run the
+tests. In that case, in all the following command line examples, you
+need to add the `-C` option, that way:
+```shell
+ctest -j4 -C Release
+```
+[multi-configuration generator]: https://cmake.org/cmake/help/latest/prop_gbl/GENERATOR_IS_MULTI_CONFIG.html
 
 ### Run Tests of all CGAL
 
