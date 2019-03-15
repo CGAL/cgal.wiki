@@ -16,6 +16,7 @@
     -   [CGAL-I](#cgal-i)
     -   [CGAL-git](#cgal-git)
     -   [REALEASE_NR and last_release_id](#release_nr-and-last_release_id)
+    -   [list_test_packages](#list_test_packages)
     -   [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
 
 <!--TOC-->
@@ -159,6 +160,7 @@ a directory (here we call it called CGAL_ROOT) contains
 - a directory called `ssh` 
 - a directory called `AUTOTEST_LOGS`
 - 2 files called `RELEASE_NR` and `last_release_id`
+- an optional file called list_test_packages
 - a shell script called `autotest_cgal_with_ctest`
 
 The following sections will detail the use for all those things. 
@@ -260,6 +262,20 @@ to get back the updated known hosts to your local machine.
 #### RELEASE_NR and last_release_id
 - `RELEASE_NR` contains the name of the last downloaded release archive. it is used internally. When `autotest_cgal_with_ctest` tries to download the last release, it will compare its name with RELEASE_NR. If they match, it will stop and say that this release has already been tested.
 - `last_release_id` contains the same name without .tar.gz, and must exist to define some needed variables in the script. It is essentially here to be easily edited by a user that doesn't want to download the last release.
+
+#### list_test_packages
+This file looks like this:
+```
+echo PACKAGE_1
+echo PACKAGE_2
+echo PACKAGE_3
+.
+.
+.
+echo PACKAGE_4
+```
+with PACKAGE_n the name of a package that will be tested, like AABB_tree or Polyhedron.
+If the file is present, only those packages will be tested.
 #### autotest_cgal_with_ctest
 This is the script that leads everything. Possible options are
 - -c  : Use the latest unzipped release instead of getting a new one from the server
