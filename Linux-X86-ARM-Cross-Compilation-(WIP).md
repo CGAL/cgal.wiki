@@ -212,10 +212,19 @@ This replaces the use of a CMakeCache.
 
 If you are setting up a remote host, some options must be in the file for the SSH system to work:
 ```
+SET(CMAKE_TOOLCHAIN_FILE "/cgal_root/toolchain.cmake" CACHE PATH  "")
+.
+.
+.
 set(CGAL_RUN_TESTS_THROUGH_SSH TRUE  CACHE BOOL "")
 set(SSH_HOST user@address  CACHE STRING "")
 ```
 The value of SSH_HOST is what is used for the scp and ssh calls during the tests. This is why we need the `ssh` directory explained later.
+Note that in that case, CGAL_ROOT will be mounted as a volume in the docker container at /cgal_root, and therefore every path should be absolute path from /cgal_root. Symlinks won't work in here, except for CGAL-git because it is expected and managed internally, so to set a path to CGAL_ROOT/path/to/file, in the init file, you should write 
+```
+SET(PATH_TO_FILE /cgal_root/path/to/file CACHE FILEPATH "")
+```
+
 
 Note that you only need to set WITH_tests=ON, and not WITH_examples and WITH_demos. In the case of a "release testsuite", setting more than WITH_tests will lead to cmake errors, and they are automatically added by the script in the case of a "branch testsuite".
 
