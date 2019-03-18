@@ -249,6 +249,7 @@ This is the symbolic link that leads to the CGAL git branch you wish to test. Cr
 ln -s path/to/CGAL/branch CGAL_ROOT/CGAL-git
 ```
 This is only used if the option `-g` is given to `autotest_cgal_with_ctest`.
+**Note:** if there are build directories under CGAL/PKG/[demo/test/example]/build, CMake will fail to configure, because those build directories will be considered like a package and conflicts about naming will be detected.
 
 #### The ssh directory
 This directory is only used for remote testsuites. It should contain a copy of all the ssh keys you need to contact the host that will run the tests and the upload destination, the associated known_hosts, and a `config` file to configure which key should be used for which host.
