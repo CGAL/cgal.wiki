@@ -52,7 +52,8 @@ For 64bit:
 > sudo apt-get install gcc-aarch64-linux-gnu g++-aarch64-linux-gnu
 ```
 
-In the rest of this walkthrough, we will use the 32bit tools. For 64bit do the exact same thing but replacing arm with aarch64.
+In the rest of this walkthrough, we will use the 32bit tools. For 64bit do the exact same thing but replacing `arm-linux-gnueabihf` with `aarch64-linux-gnu`.
+
 ## Building GMP
 In the GMP sources dir, do the following:
 ```bash
@@ -61,9 +62,11 @@ In the GMP sources dir, do the following:
 > make
 > make install
 ```
-- `${TARGET_TRIPLET}` represents the machine you are targeting. It is of the form cpu-company-system. basically,
+- `${TARGET_TRIPLET}` [represents the platform on which the code will eventually run][triplets]. It is of the form machine-vendor-os. basically,
   - `aarch64-linux-gnu` for a 64bit arm Linux device, or
-  - `arm-linux-gnu` for a 32bit arm Linux device.
+  - `arm-linux-gnueabihf` for a 32bit arm Linux device.
+
+[triplets]: https://wiki.osdev.org/Target_Triplet
 
 ## Building MPFR
 This is very similar to building GMP. 
@@ -78,8 +81,7 @@ In the MPFR sources dir, do the following:
 ## Building Boost (Optional)
 You only need this if you intend to use CGAL_Core, otherwise the header only version of boost is sufficient.
 
-Get the sources and go in the sources directory.
-in here, type those:
+Get the sources and go in the sources directory. In here, type those:
 - `./bootstrap.sh`
 - Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
 -  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR}`
@@ -89,7 +91,7 @@ in here, type those:
 ## Configuring CGAL
 Now that we have the dependencies built, we can configure CGAL.
 First we will create a `toolchain.cmake` file, containing the paths needed by CMake.
-Create this file at ${TOOLCHAIN_FILE_PATH}:
+Create this file at `${TOOLCHAIN_FILE_PATH}`:
 ```cmake
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_SYSTEM_PROCESSOR arm)
@@ -152,16 +154,18 @@ sudo apt-get install cmake libboost1.62-all-dev libgmp-dev libmpfr-dev
 
 ```
 ### The infrastructure
-To set up the testsuite, you will need an infrastructure similar to the one used with autotest_cgal : 
-a directory (here we call it called CGAL_ROOT) contains 
+To set up the testsuite, you will need an infrastructure similar to the one used with [`autotest_cgal`]: 
+a directory (here we call it called `CGAL_ROOT`) contains 
 - a configuration file named `.autocgalrc`
 - a symbolic link named `CGAL-I`
 - a symbolic link named `CGAL-git`
 - a directory called `ssh` 
 - a directory called `AUTOTEST_LOGS`
 - 2 files called `RELEASE_NR` and `last_release_id`
-- an optional file called list_test_packages
+- an optional file called `list_test_packages`
 - a shell script called `autotest_cgal_with_ctest`
+
+[`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
 
 The following sections will detail the use for all those things. 
 
@@ -205,12 +209,12 @@ DEPS_DIR="/home/3rdPartyLibs/RPi_libs"
 UPLOAD_RESULT_DESTINATION="user@host:incoming"
 ```
 #### The cmake initialization scripts
-In ${REFERENCE_PLATFORMS_DIR}, there must be one file per platform tested (understand each processor of each host). Each file is called ${PLATFORM}.cmake, and contains the cmake initialization for the associated platform.
-In it, you can set the values for the interesting Cmake variables with this syntax:
+In `${REFERENCE_PLATFORMS_DIR},` there must be one file per platform tested (understand each processor of each host). Each file is called `${PLATFORM}.cmake`, and contains the cmake initialization for the associated platform.
+In it, you can set the values for the interesting CMake variables with this syntax:
 ```
 SET(variable value CACHE type "")
 ```
-This replaces the use of a CMakeCache.
+This file is used to populate the cache (`CMakeCache.txt`).
 
 If you are setting up a remote host, some options must be in the file for the SSH system to work:
 ```
@@ -221,14 +225,14 @@ SET(CMAKE_TOOLCHAIN_FILE "/cgal_root/toolchain.cmake" CACHE PATH  "")
 set(CGAL_RUN_TESTS_THROUGH_SSH TRUE  CACHE BOOL "")
 set(SSH_HOST user@address  CACHE STRING "")
 ```
-The value of SSH_HOST is what is used for the scp and ssh calls during the tests. This is why we need the `ssh` directory explained later.
-Note that in that case, CGAL_ROOT will be mounted as a volume in the docker container at /cgal_root, and therefore every path should be absolute path from /cgal_root. Symlinks won't work in here, except for CGAL-git because it is expected and managed internally, so to set a path to CGAL_ROOT/path/to/file, in the init file, you should write 
+The value of `SSH_HOST` is what is used for the scp and ssh calls during the tests. This is why we need the `ssh` directory explained later.
+Note that in that case, `CGAL_ROOT` will be mounted as a volume in the docker container at `/cgal_root`, and therefore every path should be absolute path from `/cgal_root`. Symlinks won't work in here, except for `CGAL-git` because it is expected and managed internally, so to set a path to `CGAL_ROOT/path/to/file`, in the init file, you should write 
 ```
 SET(PATH_TO_FILE /cgal_root/path/to/file CACHE FILEPATH "")
 ```
 
 
-Note that you only need to set WITH_tests=ON, and not WITH_examples and WITH_demos. In the case of a "release testsuite", setting more than WITH_tests will lead to cmake errors, and they are automatically added by the script in the case of a "branch testsuite".
+Note that you only need to set `WITH_tests=ON`, and not `WITH_examples` and `WITH_demos`. In the case of a "release testsuite", setting more than `WITH_tests` will lead to cmake errors, and they are automatically added by the script in the case of a "branch testsuite".
 
 Also note that if you want to use LEDA, you need this:
 ```
@@ -240,7 +244,7 @@ set(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STING "")
 ```
 
 #### CGAL-I
-This is the symbolic link that leads to the last unzipped testsuite. It should be created automatically by the script when downloading the release, but if you use the option `-c` you should be careful that CGAL-I exists and points where you want it. 
+This is the symbolic link that leads to the last unzipped testsuite. It should be created automatically by the script when downloading the release, but if you use the option `-c` you should be careful that `CGAL-I` exists and points where you want it. 
 It will not be used if the option `-g` is given to `autotest_cgal_with_ctest`
 
 #### CGAL-git
@@ -249,10 +253,10 @@ This is the symbolic link that leads to the CGAL git branch you wish to test. Cr
 ln -s path/to/CGAL/branch CGAL_ROOT/CGAL-git
 ```
 This is only used if the option `-g` is given to `autotest_cgal_with_ctest`.
-**Note:** if there are build directories under CGAL/PKG/[demo/test/example]/build, CMake will fail to configure, because those build directories will be considered like a package and conflicts about naming will be detected.
+**Note:** if there are build directories under `CGAL-git/PKG/[demo/test/example]/build`, CMake will fail to configure, because those build directories will be considered like a package and conflicts about naming will be detected.
 
 #### The ssh directory
-This directory is only used for remote testsuites. It should contain a copy of all the ssh keys you need to contact the host that will run the tests and the upload destination, the associated known_hosts, and a `config` file to configure which key should be used for which host.
+This directory is only used for remote testsuites. It should contain a copy of all the ssh keys you need to contact the host that will run the tests and the upload destination, the associated `known_hosts`, and a `config` file to configure which key should be used for which host.
 
 **Trick**: to get the known host, yoou can modify the docker run call in `autotest_cgal_with_ctest` by adding -i and /bin/bash to access the configured docker container, connect by ssh to each of the mentionned hosts, and once all of them has been added to the known hosts, you can call
 ```
@@ -277,11 +281,12 @@ echo PACKAGE_4
 ```
 with PACKAGE_n the name of a package that will be tested, like AABB_tree or Polyhedron.
 If the file is present, only those packages will be tested.
+
 #### autotest_cgal_with_ctest
 This is the script that leads everything. Possible options are
-- -c  : Use the latest unzipped release instead of getting a new one from the server
-- -l  : Do not upload the results.
-- -n  : Don't execute the tests, only compile.
-- -s  : Show progress. Verbose mode.
-- -k  : Keep the compiled results.
-- -g  : Run from a git branch
+- `-c`  : Use the latest unzipped release instead of getting a new one from the server
+- `-l`  : Do not upload the results.
+- `-n`  : Don't execute the tests, only compile.
+- `-s`  : Show progress. Verbose mode.
+- `-k`  : Keep the compiled results.
+- `-g`  : Run from a git branch
