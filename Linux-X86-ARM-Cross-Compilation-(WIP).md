@@ -5,19 +5,20 @@
 * [Getting the Compilator tools](#getting-the-compilator-tools)
 * [Building GMP](#building-gmp)
 * [Building MPFR](#building-mpfr)
-* [Building Boost](#building-boost-optional)
+* [Building Boost (Optional)](#building-boost-optional)
 * [Configuring CGAL](#configuring-cgal)
 * [Setting up a testsuite](#setting-up-a-testsuite)
-    -   [Setup sshd](#setup-sshd)
-    -   [Install CGAL dependencies](#install-cgal-dependencies)
-    -   [The infrastructure](#the-infrastructure)
-    -   [The autocgalrc File](#the-autocgalrc-file)
-    -   [The Cmake Initialization Scripts](#the-cmake-initialization-scripts)
-    -   [CGAL-I](#cgal-i)
-    -   [CGAL-git](#cgal-git)
-    -   [REALEASE_NR and last_release_id](#release_nr-and-last_release_id)
-    -   [list_test_packages](#list_test_packages)
-    -   [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
+  * [Setup sshd](#setup-sshd)
+  * [Install CGAL dependencies](#install-cgal-dependencies)
+  * [The infrastructure](#the-infrastructure)
+    * [The .autocgalrc file](#the-autocgalrc-file)
+    * [The CMake initialization scripts](#the-cmake-initialization-scripts)
+    * [CGAL-I](#cgal-i)
+    * [CGAL-git](#cgal-git)
+    * [The ssh directory](#the-ssh-directory)
+    * [RELEASE_NR and last_release_id](#release_nr-and-last_release_id)
+    * [list_test_packages](#list_test_packages)
+    * [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
 
 <!--TOC-->
 
@@ -208,7 +209,7 @@ PROCESSORS_raspberry="3"
 DEPS_DIR="/home/3rdPartyLibs/RPi_libs"
 UPLOAD_RESULT_DESTINATION="user@host:incoming"
 ```
-#### The cmake initialization scripts
+#### The CMake initialization scripts
 In `${REFERENCE_PLATFORMS_DIR},` there must be one file per platform tested (understand each processor of each host). Each file is called `${PLATFORM}.cmake`, and contains the cmake initialization for the associated platform.
 In it, you can set the values for the interesting CMake variables with this syntax:
 ```
