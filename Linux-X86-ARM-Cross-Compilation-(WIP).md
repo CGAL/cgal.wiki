@@ -10,7 +10,8 @@
 * [Setting up a testsuite](#setting-up-a-testsuite)
   * [Setup sshd](#setup-sshd)
   * [Install CGAL dependencies](#install-cgal-dependencies)
-  * [The infrastructure](#the-infrastructure)
+* [The Infrastructure](#the-infrastructure)
+
 <!--TOC-->
 
 ## Requirements

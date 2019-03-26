@@ -15,7 +15,7 @@
   * [List of miscellaneous configurable variables](#list-of-miscellaneous-configurable-variables)
   * [Testing with Visual Studio on cygwin](#testing-with-visual-studio-on-cygwin)
 * [`add_toc_to_github_wiki_page.py`](#add_toc_to_github_wiki_pagepy)
- * [Setup a testsuite with ctest ](#setup-a-testsuite-with-ctest)
+* [Setup a testsuite with ctest](#setup-a-testsuite-with-ctest)
     * [The .autocgalrc file](#the-autocgalrc-file)
       * [The CMake initialization scripts](#the-cmake-initialization-scripts)
     * [CGAL-I](#cgal-i)
@@ -24,6 +24,7 @@
     * [RELEASE_NR and last_release_id](#release_nr-and-last_release_id)
     * [list_test_packages](#list_test_packages)
     * [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
+
 <!--TOC-->
 
 There are a number of tools that automate some of the tedious and
