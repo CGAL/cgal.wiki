@@ -698,18 +698,20 @@ find . -name '*.md' -exec python add_toc_to_github_wiki_page.py {} \;
 ## Setup a testsuite with ctest
 To set up the testsuite that uses ctest, you will need an infrastructure similar to the one used with [`autotest_cgal`]: 
 a directory (here we call it called `CGAL_ROOT`) that contains the following structure:
-+---CGAL_ROOT/
-             +-[.autocgalrc](#the-autocgalrc-file)
-             +-[CGAL-I](#cgal-i)
-             +-[CGAL-git](#cgal-git)
-             +-[ssh/](#the-ssh-directory)
-                   +-key_rsa_with_no_pass
-                   +-known_hosts
-                   +-config
-             +-[RELEASE_NR](#release_nr-and-last_release_id)
-             +-[last_release_id](#release_nr-and-last_release_id)
-             +-[list_test_packages](#list_test_packages)
-             +-[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
+
++---CGAL_ROOT/  
++-------------[.autocgalrc](#the-autocgalrc-file)  
++-------------[CGAL-I](#cgal-i)  
++-------------[CGAL-git](#cgal-git)  
++-------------[ssh/](#the-ssh-directory)  
++--------------------key_rsa_with_no_pass  
++--------------------known_hosts  
++--------------------config  
++--------------[RELEASE_NR](#release_nr-and-last_release_id)  
++--------------[last_release_id](#release_nr-and-last_release_id)  
++--------------[list_test_packages](#list_test_packages)  
++--------------[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)  
+
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
 
