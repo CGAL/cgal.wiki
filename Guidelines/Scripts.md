@@ -17,7 +17,7 @@
 * [`add_toc_to_github_wiki_page.py`](#add_toc_to_github_wiki_pagepy)
  * [Setup a testsuite with ctest ](#setup-a-testsuite-with-ctest)
     * [The .autocgalrc file](#the-autocgalrc-file)
-    * [The CMake initialization scripts](#the-cmake-initialization-scripts)
+      * [The CMake initialization scripts](#the-cmake-initialization-scripts)
     * [CGAL-I](#cgal-i)
     * [CGAL-git](#cgal-git)
     * [The ssh directory](#the-ssh-directory)
@@ -695,17 +695,21 @@ command:
 find . -name '*.md' -exec python add_toc_to_github_wiki_page.py {} \;
 ```
 
-### Setup a testsuite with ctest
+## Setup a testsuite with ctest
 To set up the testsuite that uses ctest, you will need an infrastructure similar to the one used with [`autotest_cgal`]: 
-a directory (here we call it called `CGAL_ROOT`) contains 
-- a configuration file named `.autocgalrc`
-- a symbolic link named `CGAL-I`
-- a symbolic link named `CGAL-git`
-- a directory called `ssh` 
-- a directory called `AUTOTEST_LOGS`
-- 2 files called `RELEASE_NR` and `last_release_id`
-- an optional file called `list_test_packages`
-- a shell script called `autotest_cgal_with_ctest`
+a directory (here we call it called `CGAL_ROOT`) that contains the following structure:
++---CGAL_ROOT/
+             +-[.autocgalrc](#the-autocgalrc-file)
+             +-[CGAL-I](#cgal-i)
+             +-[CGAL-git](#cgal-git)
+             +-[ssh/](#the-ssh-directory)
+                   +-key_rsa_with_no_pass
+                   +-known_hosts
+                   +-config
+             +-[RELEASE_NR](#release_nr-and-last_release_id)
+             +-[last_release_id](#release_nr-and-last_release_id)
+             +-[list_test_packages](#list_test_packages)
+             +-[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
 
@@ -750,7 +754,7 @@ PROCESSORS_raspberry="3"
 DEPS_DIR="/home/3rdPartyLibs/RPi_libs"
 UPLOAD_RESULT_DESTINATION="user@host:incoming"
 ```
-#### The CMake initialization scripts
+##### The CMake initialization scripts
 In `${REFERENCE_PLATFORMS_DIR},` there must be one file per platform tested (understand each processor of each host). Each file is called `${PLATFORM}.cmake`, and contains the cmake initialization for the associated platform.
 In it, you can set the values for the interesting CMake variables with this syntax:
 ```
