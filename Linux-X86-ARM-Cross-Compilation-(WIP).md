@@ -78,6 +78,7 @@ Get the sources and go in the sources directory. In here, type those:
 - `./bootstrap.sh`
 - Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
 -  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR} -s ZLIB_SOURCE=/path/to/zlib/ -s ZLIB_INCLUDE=/path/to/zlib/ -s ZLIB_LIBPATH=/path/to/zlib/build/dir` 
+If you don't want Classification, forget all about ZLIB.
 
 ## Configuring CGAL
 Now that we have the dependencies built, we can configure CGAL.
