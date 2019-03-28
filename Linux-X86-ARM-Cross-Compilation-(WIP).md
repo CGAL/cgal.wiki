@@ -72,14 +72,12 @@ In the MPFR sources dir, do the following:
 > make install
 ```
 ## Building Boost (Optional)
-You only need this if you intend to use CGAL_Core, otherwise the header only version of boost is sufficient.
-
+You only need this if you intend to use CGAL_Core and/or Classification, otherwise the header only version of boost is sufficient.
+For Classification, you will need the zlib sources. You can easily cross-compile it using the toolchain seen below.
 Get the sources and go in the sources directory. In here, type those:
 - `./bootstrap.sh`
 - Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
--  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR}`
-
-
+-  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR} -s ZLIB_SOURCE=/path/to/zlib/ -s ZLIB_INCLUDE=/path/to/zlib/ -s ZLIB_LIBPATH=/path/to/zlib/build/dir` 
 
 ## Configuring CGAL
 Now that we have the dependencies built, we can configure CGAL.
