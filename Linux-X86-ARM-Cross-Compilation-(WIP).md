@@ -77,7 +77,7 @@ For Classification, you will need the zlib sources. You can easily cross-compile
 Get the sources and go in the sources directory. In here, type those:
 - `./bootstrap.sh`
 - Edit *project-config.jam* and replace `using gcc` by: `using gcc : arm : arm-linux-gnueabihf-g++ ;`
--  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR} -s ZLIB_SOURCE=/path/to/zlib/ -s ZLIB_INCLUDE=/path/to/zlib/ -s ZLIB_LIBPATH=/path/to/zlib/build/dir` 
+-  `./bjam install toolset=gcc-arm --prefix=${Boost_DIR} -s ZLIB_SOURCE=/path/to/zlib/ -s ZLIB_INCLUDE=/path/to/zlib/ -s ZLIB_LIBPATH=/path/to/zlib/build/dir`  
 If you don't want Classification, forget all about ZLIB.
 
 ## Configuring CGAL
