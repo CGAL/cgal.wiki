@@ -1,4 +1,4 @@
-# List of Pull Requests Merge in 4.13.1
+# List of Pull Requests Merged in 4.13.1
 
 * [#3172](https://github.com/CGAL/cgal/pull/3172) **Fix vertex istream operator**
 * [#3345](https://github.com/CGAL/cgal/pull/3345) **Improve Projection of 2D point on line**
