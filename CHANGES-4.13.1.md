@@ -66,7 +66,7 @@
 * [#3653](https://github.com/CGAL/cgal/pull/3653) **Classification: Remove useless full find_package for OpenCV**
 * [#3675](https://github.com/CGAL/cgal/pull/3675) **fix navtree hack**
 * [#3678](https://github.com/CGAL/cgal/pull/3678) **Add an important note in the doc**
-* [#3701](https://github.com/CGAL/cgal/pull/3701) **PMP: Fix incorrect named parameters **
+* [#3701](https://github.com/CGAL/cgal/pull/3701) **PMP: Fix incorrect named parameters**
 * [#3703](https://github.com/CGAL/cgal/pull/3703) **Point Set Processing: Fix PLY FT type detection**
 * [#3705](https://github.com/CGAL/cgal/pull/3705) **add missing function required by the concept**
 * [#3725](https://github.com/CGAL/cgal/pull/3725) **TDS_2: Fix Default_vertex_converter**
