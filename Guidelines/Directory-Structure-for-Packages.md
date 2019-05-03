@@ -22,6 +22,9 @@ described here. Only the files `copyright`, `description.txt`,
 `license.txt` and `maintainer` are obligatory, see
 [below](#obligatory).
 
+A simple way to create such a directory structure is to call the script
+[cgal_create_package_dir](https://github.com/CGAL/cgal/wiki/Scripts#cgal_create_package_dirpy).
+
 Submissions should not contain files in other places than described
 here. Make sure your package does not have any file clashing with 
 any other packages (for example two files named `simple_example.cpp`
