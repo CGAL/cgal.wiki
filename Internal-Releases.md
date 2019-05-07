@@ -27,4 +27,4 @@ have a look at the results **the following day**.
   -------------------------------
 
 **This page is unfortunately not always updated when the configuration
-of the test suite is changed. Last change:** **2017-06-09**
+of the test suite is changed. Last change:** **2019-05-07**
