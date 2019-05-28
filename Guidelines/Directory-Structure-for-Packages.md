@@ -287,11 +287,9 @@ gathered elsewhere, so as not to bloat the SCM repository.
 Requirements:
 
 -   The directory structure outlined here must be followed exactly.
--   After adding a new package, the script `$CGAL_ROOT/.travis/generate_travis.sh`
-    must be called from the `$CGAL_ROOT/.travis/` directory in order for the
-    new package to be correctly tested by Travis. The script will modify
-    files in the `$CGAL_ROOT/.travis/` sub-directory, and the changes must be
-    committed and pushed.
+-   After adding a new package, some files must be added / updated for
+    the automated testing on Github to function. See the following page:
+    [Travis CI Explained and Check List for a New Package](https://github.com/CGAL/cgal/wiki/Travis-CI-Explained-and-Check-List-for-a-New-Package).
 
 Recommendations:
 
