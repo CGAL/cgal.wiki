@@ -647,8 +647,8 @@ tests, and demos of CGAL are compiled (but not executed).
 
 Note that if a pull request is adding a new package to CGAL, the Travis
 configuration must also be updated: see 
-[this wiki page](Directory-Structure-for-Packages#requirements-and-recommendations)
-for more information.
+[this wiki page](#Travis-CI-Explained-and-Check-List-for-a-New-Package)
+for more information. 
 
 ### Nightly test suite
 Every day, at 9pm, Paris local time, which is either CET (winter) or
