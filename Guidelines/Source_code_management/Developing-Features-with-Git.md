@@ -63,7 +63,6 @@ the beginning Jenny enters her local Git repository.
 ```
 ## Opening a feature branch
 
-
 Assume that Jenny would like to develop a new package named
 `Kinetic_arrangement_2`.
 
@@ -95,7 +94,6 @@ release branch, instead of `master`. For example:
 ```
 
 ## Coding
-
 
 Now, Jenny can implement the package. She is iterating the following
 commands until the package is implemented.
@@ -178,11 +176,19 @@ the right and obligation to test her feature on various platforms and to
 ensure the interoperability with other parts of the library. The
 [Testing](Testing) chapter explains how to test code.
 
+### Continuous Integration
+Github uses a continuous integration process to swiftly notice errors in a pull request 
+without having to wait for the nightly batch. This process requires a few related files to
+be set up correctly, especially when introducing a new package. Read more on the following
+wiki page: [Travis CI Explained and Check List for a New Package](https://github.com/CGAL/cgal/wiki/Travis-CI-Explained-and-Check-List-for-a-New-Package)
+
+### Integration Branch
+
 Note that on Saturday nights, the internal releases are usually created
 from `master` only. That means that the Saturdays versions of the
 `integration` branch are not tested.
 
-Before merging her branch to `integration`, Jenny has to shortly
+Before merging her branch into `integration`, Jenny has to shortly
 describe the changes she is making to CGAL in the file
 `Installation/CHANGES.md` and commit it.
 
