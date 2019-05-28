@@ -641,7 +641,7 @@ programs are also independently and automatically tested
 - when a pull request is opened, using [Travis](https://travis-ci.org/);
 - every day, using nightly builds.
 
-### Travis
+### Travis Continuous Integration
 Travis is a quick way to check the sanity of a pull request: all examples,
 tests, and demos of CGAL are compiled (but not executed).
 
