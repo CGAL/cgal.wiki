@@ -37,4 +37,4 @@ Every file needs to have a license header stating the intellectual owner, the au
 ## Package Structure
 Make sure that the [package directory structure](https://github.com/CGAL/cgal/wiki/Directory-Structure-for-Packages) has been respected, especially the `package_info` part: the file PACKAGE/package_info/PACKAGE/dependencies must be up to date. To find all the needed dependencies, you can use the travis report, that will state which dependencies are missing or which ones are not needed. You can also call the script yourself before pushing the PR. To do so, run cmake(using the CGAL's CMakeLists) with options CGAL_ENABLE_CHECK_HEADERS and CGAL_COPY_DEPENDENCIES ON, and make the target packages_dependencies. It will report the problems.
 
-If you still have trouble with errors in Travis, feel free to ask for help in your PR.
+If you still have trouble with errors in Travis, feel free to ask for help in your pull request.
