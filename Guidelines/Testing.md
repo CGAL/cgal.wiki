@@ -28,7 +28,7 @@
   * [Running the test suite on a branch](#running-the-test-suite-on-a-branch)
   * [Custom test script](#custom-test-script)
 * [Automated testing](#automated-testing)
-  * [Travis](#travis)
+  * [Travis](#travis-continuous-integration)
   * [Nightly test suite](#nightly-test-suite)
 * [Using the code coverage tool gcov](#using-the-code-coverage-tool-gcov)
   * [CMake](#cmake)
