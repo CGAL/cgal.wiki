@@ -30,12 +30,12 @@ If a new package is being added, the following steps must be performed:
 Note that if the .travis.yml logic has to be modified (unlikely), edit the template.txt file instead, and run genereate_travis.sh again.
 
 ## Permissions
-3) If you are working on windows, the permissions of your new files will probably be wrong. You can run `cgal_root/Scripts/developer_scripts/detect_wrong_permissions` to find out which files are concerned, and correct it with chmod. On windows it will probably mean run `chmod -x` on all new files.
+If you are working on windows, the permissions of your new files will probably be wrong. You can run `cgal_root/Scripts/developer_scripts/detect_wrong_permissions` to find out which files are concerned, and correct it with chmod. On windows it will probably mean run `chmod -x` on all new files.
 
 ## Licenses
-4) Every file needs to have a license header stating the intellectual owner, the authors and most of all the `SPDX-License-Identifier`. You can take any CGAL header as example and adapt to your situation. Files under the GPL-3+ license will need to include a specific header, as explained [here](https://github.com/CGAL/cgal/wiki/License#including-license-headers-in-package-header-files).
+Every file needs to have a license header stating the intellectual owner, the authors and most of all the `SPDX-License-Identifier`. You can take any CGAL header as example and adapt to your situation. Files under the GPL-3+ license will need to include a specific header, as explained [here](https://github.com/CGAL/cgal/wiki/License#including-license-headers-in-package-header-files).
 
 ## Package Structure
-5) The file PACKAGE/package_info/PACKAGE/dependencies must be up to date. To find all the needed dependencies, you can use the travis report, that will state which dependencies are missing or which ones are not needed. You can also call the script yourself before pushing the PR. To do so, run cmake(using the CGAL's CMakeLists) with options CGAL_ENABLE_CHECK_HEADERS and CGAL_COPY_DEPENDENCIES ON, and make the target packages_dependencies.  It will report the problems.
+The file PACKAGE/package_info/PACKAGE/dependencies must be up to date. To find all the needed dependencies, you can use the travis report, that will state which dependencies are missing or which ones are not needed. You can also call the script yourself before pushing the PR. To do so, run cmake(using the CGAL's CMakeLists) with options CGAL_ENABLE_CHECK_HEADERS and CGAL_COPY_DEPENDENCIES ON, and make the target packages_dependencies.  It will report the problems.
 
 If you still have trouble with errors in Travis, feel free to ask for help in your PR.
