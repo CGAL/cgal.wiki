@@ -18,7 +18,7 @@ have a look at the results **the following day**.
   ----------| ----------------
   Monday    |  `integration`
   Tuesday   |  `integration`
-  Wednesday |  `CGAL-4.13-branch` (temporarily)
+  Wednesday |  `integration`
   Thursday  |  `integration`
   Friday    |  `integration`
   Saturday  |  `CGAL-4.14-branch`
