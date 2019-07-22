@@ -159,13 +159,16 @@ Assuming you are currently working on a branch called `my-branch`.
 ``` {.bash}
 # Checkout to your branch if not already done
 > git checkout my-branch
+
 #fetch the cgal repository to get it up to date
 > git fetch cgal
+
 # Merge the cgal/master branch into your own. It will
 # rapatriate all new commits into yout branch, and github
 # will be able to make the difference between your commits 
 # and the ones from master.
 > git merge cgal/master 
+
 # Then resolve conflicts, if there are any. You can also review the changes
 # made by the merge with the following command:
 > git diff --staged
