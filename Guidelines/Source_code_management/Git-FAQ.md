@@ -154,25 +154,18 @@ See that page: <https://git.wiki.kernel.org/index.php/Aliases>.
 
 ## My branch is really old. I would like to update it to get latest update from master.
 
-Assuming you are currently working on a branch called
-`my-ancient-feature` and you have **not** created a pull request yet.
+Assuming you are currently working on a branch called `my-branch`.
 
 ``` {.bash}
-> git branch -m my-ancient-feature my-ancient-feature-old 
-# Rename your branch to a temporary name.
-# Please use the same name with an -old suffix, because that temporary name
-# will be seen in the commit log message later.
- 
+# Checkout to your branch if not already done
+> git checkout my-branch
+#fetch the cgal repository to get it up to date
 > git fetch cgal
-> git checkout -b my-ancient-feature --no-track cgal/master
-# Creates a branch from master with the same old name and switch to it.
-# The --no-track option is in order to avoid accidental pushes to master. 
-# It tells git that the new branch must not track 
-# the remote branch cgal/master
- 
-> git merge --no-commit my-ancient-feature-old
-# Merge the old branch into the newly created one.
- 
+# Merge the cgal/master branch into your own. It will
+# rapatriate all new commits into yout branch, and github
+# will be able to make the difference between your commits 
+# and the ones from master.
+> git merge cgal/master 
 # Then resolve conflicts, if there are any. You can also review the changes
 # made by the merge with the following command:
 > git diff --staged
@@ -180,26 +173,18 @@ Assuming you are currently working on a branch called
 # Once you resolved everything, you can commit that merge:
 > git commit
  
-# Now you are ready to specify the -u cgal-public-dev option
-# which is needed because the branch, even if it has the same name as before, 
-# is a new branch that does not track any remote branch.
-> git push -u cgal-public-dev my-ancient-feature
-# That update is a regular fast-forward push, that other developers will be able
-# to pull without issues.
+# If your branch does not track any remote branch yet, you need to use the 
+# -u option when you push. If it is already done, you don't nee dit anymore.
+> git push -u cgal-public-dev my-branch
 # note -u is equivalent to --set-upstream
  
-# Then delete your old local branch
-> git branch -D my-ancient-feature-old
 ```
-
-Note that if you have a [special working directory for this branch](#what-if-i-want-to-work-on-multiple-branches-in-parallel),
-you will need to erase it and recreate it.
 
 ### Simpler alternative if you have not shared your branch with others
 
 If your branch hasn't been shared with others (e.g. you have not pushed it to a remote
 or you are absolutely sure that no one has done any work based on your
-branch), you can forgo the above procedure and rebase your branch from an
+branch), you can forget the above procedure and rebase your branch from an
 updated master. Rebasing is the process of replaying your commits on top
 of an updated upstream.
 
