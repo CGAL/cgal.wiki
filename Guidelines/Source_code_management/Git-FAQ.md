@@ -11,7 +11,7 @@
 * [How to create aliases for Git commands?](#how-to-create-aliases-for-git-commands)
 * [How to search for the commits of a certain author?](#how-to-search-for-the-commits-of-a-certain-author)
 * [My branch is really old. I would like to update it to get latest update from master.](#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-master)
-  * [Simpler alternative if you have not shared your branch with others](#simpler-alternative-if-you-have-not-shared-your-branch-with-others)
+  * [Other alternative if you have not shared your branch with others](#other-alternative-if-you-have-not-shared-your-branch-with-others)
 * [I want to rename a local branch, without renaming the upstream branch (in cgal-public-dev)](#i-want-to-rename-a-local-branch-without-renaming-the-upstream-branch-in-cgal-public-dev)
 * [I see remote branches in my repository that have been removed on the server. How do I update my local clone?](#i-see-remote-branches-in-my-repository-that-have-been-removed-on-the-server-how-do-i-update-my-local-clone)
 * [SSH and Tortoise-Git on Windows](#ssh-and-tortoise-git-on-windows)
@@ -183,7 +183,7 @@ Assuming you are currently working on a branch called `my-branch`.
  
 ```
 
-### Simpler alternative if you have not shared your branch with others
+### Other alternative if you have not shared your branch with others
 
 If your branch hasn't been shared with others (e.g. you have not pushed it to a remote
 or you are absolutely sure that no one has done any work based on your
