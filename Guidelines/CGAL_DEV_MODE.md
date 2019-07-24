@@ -8,3 +8,10 @@ The CMake option `CGAL_DEV_MODE` currently has two effects:
    configured in `CGAL_DIR` are copied to the current CMake project.
 
 [`CMAKE_NO_SYSTEM_FROM_IMPORTED`]: https://cmake.org/cmake/help/v3.10/variable/CMAKE_NO_SYSTEM_FROM_IMPORTED.html
+
+The default variable of the CMake option is taken from the environment variable of the same name. Developers are advised to have:
+```shell
+    CGAL_DEV_MODE=ON
+    export CGAL_DEV_MODE
+```
+in their `$HOME/.bash_profile` or equivalent.
