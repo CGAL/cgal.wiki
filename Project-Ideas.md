@@ -1,138 +1,20 @@
 <!--TOC-->
 
 # Table of Contents
-* [GSoC 2019 Projects](#gsoc-2019-projects)
-  * [Vector Heat Method](#vector-heat-method)
-  * [kDOP Tree](#kdop-tree)
-  * [Make OpenGR able to work directly with CGAL point clouds.](#make-opengr-able-to-work-directly-with-cgal-point-clouds)
-  * [Compute a shortest non-contractible cycle on a surface](#compute-a-shortest-non-contractible-cycle-on-a-surface)
-  * [Basic viewers in CGAL](#basic-viewers-in-cgal)
-  * [Generalized Global Regularization](#generalized-global-regularization)
-  * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
-  * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
-  * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
+* [GSoC 2020 Projects](#gsoc-2020-projects)
   * [Implementing a Fast Distance Computation between Triangle Meshes](#implementing-a-fast-distance-computation-between-triangle-meshes)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
 <!--TOC-->
 
-The CGAL Project is a mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2019.
+The CGAL Project is applying as a mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2020.
 On this page we present some project ideas as well the [information](#information-candidates-should-supply) applicants have to provide us.
 GSoC applicants are welcome to propose other ideas and check if a mentor is interested in supervising it. For new project
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
-## GSoC 2019 Projects
+## GSoC 2020 Projects
 
-### Vector Heat Method
-**Mentor(s)**: Keenan Crane and Jane Tournois
-
-This project is the follow up project of the GSoC 2018 project [The Heat Method](https://www.cgal.org/2019/01/23/Heat_Method/).
-You should only apply if you are a student in geometry processing and can read [this paper](https://arxiv.org/abs/1805.09170).
-The project is about implementing this publication, so you should also be fluent
-in C++ and have used CGAL in any of your student projects.
-
-**Contact:** kmcrane@cs.cmu.edu and  jane.tournois@geometryfactory.com
-
-### kDOP Tree
-**Mentor(s)**: Fehmi Cirak and Andreas Fabri
-
-**Project description:**
-The CGAL library offers an axis-aligned bounding box tree as search structure.
-Axis aligned bounding boxes (AABB) can be generalized  to discrete oriented polytopes
-with k-directions (k-DOP), and the AABB Tree can be generalized to a k-DOP Tree.
-The goal of this project is to take an implementation developed at the CSMLab
-of Cambridge University, and to integrate it into the CGAL library.
-This integration is a transformation  of an existing data structure, so that it has the
-look and feel of CGAL components.
-
-**Required Skills:** C++, generic programming
-
-**Contact:** fc286@cam.ac.uk and andreas.fabri@geometryfactory.com
-
-### Make OpenGR able to work directly with CGAL point clouds.
-**Mentor(s)**: Nicolas Mellado and Simon Giraudot
-
-**Project description:**
-A wrapper to the [OpenGR](https://github.com/STORM-IRIT/OpenGR) for global registration of point clouds was recently added in the CGAL library. In the current version, the memory for storing the point has to be duplicated due to the current API of OpenGR. The goal of this project is to integrate into OpenGR an abstraction layer around the point and normal type so that the CGAL types (among other) can be directly used. The second objective is to have a new wrapper to the [pointmatcher](https://github.com/ethz-asl/libpointmatcher) library that will provide an ICP method that can be applied after the global registration to a CGAL point cloud.
-
-**Required Skills:** C++, generic programming
-
-**Contact:** simon.giraudot@geometryfactory.com
-
-### Compute a shortest non-contractible cycle on a surface
-**Mentors**: Guillaume Damiand and Francis Lazarus
-
-**Project description:**
-A new package about computation of some topological invariants on surfaces is under development in CGAL. The goal of this project is to add a new method in this package in order to compute a shortest non-contractible cycle on a given surface. The goal is to implement the algorithm described in [this paper](http://monge.univ-mlv.fr/~colinde/pub/09edgewidth.pdf) (Algorithms for the edge-width of an embedded graph, Sergio Cabello, Éric Colin de Verdière, Francis Lazarus, Computational Geometry, Volume 45, Issues 5–6, 2012, Pages 215-224).
-
-**Required Skills:** Computational geometry, C++, generic programming
-
-**Contacts:** guillaume.damiand@liris.cnrs.fr and Francis.Lazarus@gipsa-lab.grenoble-inp.fr
-
-### Basic viewers in CGAL
-**Mentor**: Guillaume Damiand
-
-**Project description:**
-CGAL provides now basic viewers, i.e. global functions allowing to visualize in 3D some CGAL data-structures. These small viewers are very usefull in order to visualize the result of an algorithm, and can help to debug some code. For now, 5 basic viewers exist, for Polyhedron, Surface_mesh, Triangulation_2, Triangulation_3 and Linear_cell_complex. The goal of this project is to develop more basic viewers for other CGAL data-structures.
-
-**Required Skills:** C++, generic programming
-
-**Contact:** guillaume.damiand@liris.cnrs.fr
-
-### Generalized Global Regularization
-**Mentor**: Dmitry Anisimov
-
-**Project description:**
-The goal of this project is to create a new CGAL package that combines the global regularization algorithm from Section 3 [in this paper](https://hal.inria.fr/hal-01740958/file/kippi.pdf) and all other regularization techniques already available in CGAL.
-
-The main task is to create a generic API for the global algorithm above such that it can handle arbitrary input items, connectivity among items, and regularization conditions. When this API is ready, the 2D instance of this algorithm for regularizing 2D lines in a plane should be implemented. If time allows, the student can also work on a 3D version for regularizing planes.
-
-_Input:_ As a starting point for the student, I already have the 2D working and quite well-tested version of the algorithm to use it as a reference when working on the new code.
-
-_Support:_ Concerning me as a mentor, I have some experience with applying different regularization techniques, including the one discussed. I also implemented this algorithm in 2D and have some ideas on how to improve its API. This is my second GSoC as a mentor and so I know the process quite well.
-
-_Impact:_ By implementing this change, the student will make a great impact onto current geometry processing pipelines and, in particular, it will be very useful in the urban reconstruction topic.
-
-**Required Skills:** C++, generic programming, quadratic programming, basic geometry
-
-**Contact:** dmitry.anisimov@inria.fr
-
-### Enhancing the 2D Arrangement Demo (1)
-**Mentor**: Efi Fogel
-
-**Project description:**
-Currently the demo supports (linear) segments, polylines, conic arcs, linear curves, circular arcs, and algebraic curves to some extent. The goal of this project is to enhance the 2D arrangement demo to support additional types of curves, namely, Bezier curves and algebraic curves.
-
-This is a perfect project for GSoC. A developer that commits to pursue the goals of this project will learn to use the "2D Arrangement" package, other components of CGAL, and other libraries, such as QT. The purpose of the CGAL demos is to demonstrate the potential of the various components of CGAL using visual effects. The excitement and satisfaction, a developer of an application experience, are always enhances when visual effects are exploited. Demo programs of CGAL show the capabilities of the library and help the community evaluating it. A potential user can quickly determine whether a specific component of CGAL can be used to solve a problem she or he may have and how to go about it.
-
-**Required Skills:** Computational geometry, C++, generic programming, 3D Graphics.
-
-**Contacts:** efifogel@gmail.com
-
-### Enhancing the 2D Arrangement Demo (2)
-**Mentor**: Efi Fogel
-
-**Project description:**
-Currently the demo supports only arrangements in the plane. The goal of this project is to enhance the 2D arrangement demo to support 2D arrangements not only embedded in the plane, but also embedded in certain surfaces in space, e.g., arrangements of arcs of great circles embedded in the sphere. This is an upcoming feature of the "2D Arrangements" package.
-
-Like the project above, this is also a perfect project for GSoC. A developer that commits to pursue the goals of this project will learn to use a significant upcoming feature of the "2D Arrangements" package that supports 2D arrangements on 3D surfaces. Similar to the project above, the developer will learn to use other components of CGAL, and other libraries, such as QT. The purpose of the CGAL demos is to demonstrate the potential of the various components of CGAL using visual effects—an enjoyable side effect of developing such applications especially when 3D graphics is involved. Demo programs of CGAL show the capabilities of the library and help the community evaluating it. A potential user can quickly determine whether a specific component of CGAL can be used to solve a problem she or he may have and perhaps how to go about it.
-
-**Required Skills:** Computational geometry, C++, generic programming
-
-**Contacts:** efifogel@gmail.com
-
-### Enhancing the 2D Regularized Boolean Set Operations Demo
-**Mentor**: Efi Fogel
-
-**Project description:**
-The "2D Regularized Boolean Set Operations" package consists of the implementation of Boolean set-operations on point sets bounded by x-monotone curves in 2-dimensional Euclidean space. In particular, it contains the implementation of regularized Boolean set-operations, intersection predicates, and point containment predicates. The demo program demonstrates all operations of this package and later on of the 2D Minkowski sum package as well.
-
-This project is an excellent project for a brilliant student who wishes to gain experience with developing applications from an early stage using CGAL, Boost, and Qt5 (among the other). The demo was developed as a project of GSoC last year, and it is in its diapers, sort of speaking, so there is plenty of room for forward thinking without to much uprooting.
-
-**Required Skills:** Computational geometry, C++, generic programming
-
-**Contacts:** efifogel@gmail.com
 
 ### Implementing a Fast Distance Computation between Triangle Meshes
 **Mentor**: Young J. Kim and Sebastien Loriot
@@ -176,6 +58,7 @@ the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inri
 
 
 ## Previous Year Project Ideas Pages
+* [2019](GSoC_2019)
 * [2018](GSoC_2018)
 * [2017](https://www.cgal.org/gsoc/2017.html)
 * [2016](https://www.cgal.org/gsoc/2016.html) (not accepted)
