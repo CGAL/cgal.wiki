@@ -2,7 +2,6 @@
 
 # Table of Contents
 * [GSoC 2020 Projects](#gsoc-2020-projects)
-  * [Implementing a Fast Distance Computation between Triangle Meshes](#implementing-a-fast-distance-computation-between-triangle-meshes)
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
@@ -17,20 +16,6 @@ GSoC applicants are welcome to propose other ideas and check if a mentor is inte
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2020 Projects
-
-
-### Implementing a Fast Distance Computation between Triangle Meshes
-**Mentor**: Young J. Kim and Sebastien Loriot
-
-**Project description:**
-Based on [`TANG, Min, LEE, Minkyoung, et KIM, Young J. Interactive Hausdorff distance computation for general polygonal models. In : ACM Transactions on Graphics (TOG). ACM, 2009. p. 74.`](http://graphics.ewha.ac.kr/HDIST/HDIST_Sig09.pdf),
-this project consists in implement a fast and bounded error of the Hausdorff distance between two triangle meshes.
-As an extension, the minimal distance between two triangle meshes will also be implemented using the same method.
-Existing CGAL components will be used internally to perform the various operations described in the research article ([AABB-Tree](https://doc.cgal.org/latest/AABB_tree), [BGL](https://doc.cgal.org/latest/BGL), ...). The function will ultimately replace/complement the existing one in the [Polygon Mesh Processing](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__distance__grp.html#ga2b28867dc150931b2f12d17b77d15266) package.
-
-**Required Skills:** Geometry Processing, C++, generic programming
-
-**Contacts:** sebastien.loriot@cgal.org
 
 ### Enhancing the 2D Arrangement Demo (1)
 **Mentor**: Efi Fogel
