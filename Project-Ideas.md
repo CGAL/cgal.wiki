@@ -17,6 +17,16 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2020 Projects
 
+### Use Embree for Ray Shooting ###
+
+**Mentor**: Andreas Fabri 
+
+**Project description:**
+
+The Embree project has a low level API for ray shooting queries. First benchmarks show that Embree is faster than the CGAL AABB Tree. This is partially due to the use of vector operations. The goal of this GSoC project is twofold. First, we want to allow to use Embree, for example in the mesh generator. Second the student should introduce vector operations in the AABB Tree.
+
+**Required Skills:** parallel vector operations, C++ templates 
+
 ### Enhancing the 2D Arrangement Demo (1)
 **Mentor**: Efi Fogel
 
