@@ -6,6 +6,7 @@
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
+  * [Test of Simplicity for a Cycle on a Surface](#test-of-simplicity-for-a-cycle-on-a-surface)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -62,7 +63,21 @@ This project is an excellent project for a brilliant student who wishes to gain 
 
 **Contacts:** efifogel@gmail.com
 
+### Test of Simplicity for a Cycle on a Surface
+**Mentor**: Guillaume Damiand, Francis Lazarus
 
+**Project description:**
+The new package "Surface mesh topology" will be available in the next CGAL release. It is concerned with the computation of topological invariants of curves on surfaces. The goal of this project is to add a new functionality to this package in order to decide if an input cycle on a given surface can be continuously deformed to a simple curve, i.e. a curve without self-intersection. The goal is to implement the algorithm described in this paper https://arxiv.org/pdf/1511.09327 (Computing the Geometric Intersection Number of Curves.
+Vincent Despré and Francis Lazarus. Journal of the ACM 66(6), Article 45, Nov. 2019.). The implementation will strongly rely on the current package functionality for the homotopy test.
+
+Another interesting possibility could be to add a new functionality to this package in order to repair mesh surfaces that contain undesired non-trivial topology (small handles or tunnels). A first step is to compute a shortest cycle that is essential on a given surface, i.e. that is neither deformable to a point nor to a boundary cycle of the surface. An algorithm for this task in this paper http://people.cs.uchicago.edu/~pworah/essential.pdf  (Computing the shortest Essential Cycle. P. Worah and J. Erickson. Discrete and Computational Geometry, 2010.).
+
+See also: Removing excess topology from isosurfaces,
+Z Wood, H Hoppe, M Desbrun, P Schröder - ACM Transactions on Graphics, Vol. 23, No. 2, April 2004, Pages 190–208. 
+
+**Required Skills:** Computational geometry, C++, generic programming
+
+**Contacts:** guillaume.damiand@liris.cnrs.fr Francis.Lazarus@gipsa-lab.grenoble-inp.fr
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
