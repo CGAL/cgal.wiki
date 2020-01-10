@@ -7,6 +7,7 @@
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
   * [Test of Simplicity for a Cycle on a Surface](#test-of-simplicity-for-a-cycle-on-a-surface)
+  * [Improve CGAL basic viewer](#improve-cgal-basic-viewer)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -78,6 +79,25 @@ Z Wood, H Hoppe, M Desbrun, P Schröder - ACM Transactions on Graphics, Vol. 23,
 **Required Skills:** Computational geometry, C++, generic programming
 
 **Contacts:** guillaume.damiand@liris.cnrs.fr Francis.Lazarus@gipsa-lab.grenoble-inp.fr
+
+### Improve CGAL basic viewer
+**Mentor**: Guillaume Damiand
+
+**Project description:**
+Since CGAL 4.13, a basic viewer is provided in CGAL in order to visualize different CGAL data structures. For now, this viewer is available for Polyhedral Surface, Surface Mesh, Linear Cell Complex, 2D Triangulations, 3D Triangulations, 3D point set, 2D polygon, 2D polygon with hole, Voronoi Diagram, Periodic 2 Triangulation 2, Nef Polyhedron, Arrangement 2 (only for traits classes segment, linear arc, circular arc and conic).
+
+The goal of this project is to improve this basic viewer and improve its integration in CGAL.
+For that, the following possibilities are considered:
+<ul>
+<li>when the viewer is in 3D, add a possibility to add and move a clipping plane in order to visualize the intertior of 3D objets;
+<li>allow to add transparent faces in the viewer;
+<li>improve the viewer for Arrangement 2 to deal with all the possible traits classes;
+<li>improve the documentation of the basic viewer in the user manual and add one example for draw in all (?) cgal packages.
+</ul>
+
+**Required Skills:** C++, generic programming
+
+**Contacts:** guillaume.damiand@liris.cnrs.fr
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
