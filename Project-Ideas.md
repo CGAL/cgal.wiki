@@ -8,6 +8,8 @@
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
   * [Test of Simplicity for a Cycle on a Surface](#test-of-simplicity-for-a-cycle-on-a-surface)
   * [Improve CGAL basic viewer](#improve-cgal-basic-viewer)
+  * [New Octree Package ###](#new-octree-package)
+  * [SFCGAL Improvements ###](#sfcgal-improvements)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -20,13 +22,13 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2020 Projects
 
-### Use Embree for Ray Shooting ###
-**Mentor**: Andreas Fabri 
+### Use Embree for Ray Shooting
+**Mentor**: Andreas Fabri
 
 **Project description:**
 The Embree project has a low level API for ray shooting queries. First benchmarks show that Embree is faster than the CGAL AABB Tree. This is partially due to the use of vector operations. The goal of this GSoC project is twofold. First, we want to allow to use Embree, for example in the mesh generator. Second the student should introduce vector operations in the AABB Tree.
 
-**Required Skills:** parallel vector operations, C++ templates 
+**Required Skills:** parallel vector operations, C++ templates
 
 ### Enhancing the 2D Arrangement Demo (1)
 **Mentor**: Efi Fogel
@@ -74,7 +76,7 @@ Vincent Despré and Francis Lazarus. Journal of the ACM 66(6), Article 45, Nov. 
 Another interesting possibility could be to add a new functionality to this package in order to repair mesh surfaces that contain undesired non-trivial topology (small handles or tunnels). A first step is to compute a shortest cycle that is essential on a given surface, i.e. that is neither deformable to a point nor to a boundary cycle of the surface. An algorithm for this task in this paper http://people.cs.uchicago.edu/~pworah/essential.pdf  (Computing the shortest Essential Cycle. P. Worah and J. Erickson. Discrete and Computational Geometry, 2010.).
 
 See also: Removing excess topology from isosurfaces,
-Z Wood, H Hoppe, M Desbrun, P Schröder - ACM Transactions on Graphics, Vol. 23, No. 2, April 2004, Pages 190–208. 
+Z Wood, H Hoppe, M Desbrun, P Schröder - ACM Transactions on Graphics, Vol. 23, No. 2, April 2004, Pages 190–208.
 
 **Required Skills:** Computational geometry, C++, generic programming
 
@@ -97,7 +99,47 @@ For that, the following possibilities are considered:
 
 **Required Skills:** C++, generic programming
 
-**Contacts:** guillaume.damiand@liris.cnrs.fr
+**Contact:** guillaume.damiand@liris.cnrs.fr
+
+### New Octree Package ###
+**Mentor**: Simon Giraudot
+
+**Project description:**
+The efficient RANSAC algorithm from the [Shape Detection package](https://doc.cgal.org/latest/Shape_detection/)
+is internally using an octree. The first goal of this project is to extract this implementation details
+into its own package. While doing this, the code will have to be extended to handle different kind of primitives,
+like the [AABB-tree package](https://doc.cgal.org/latest/AABB_tree/) does. In practice, surface meshes and
+points/segments/triangles soups has to be handled by default.
+The second part of this project is to identify alternative existing implementation (OpenVDB, PCL, ...)
+and evaluate them against the new CGAL octree package. Finally, if it make senses, wrappers to
+the best existing implementation can be written to make it available through a similar API as the package.
+
+**Required Skills:** C++, generic programming
+
+**Contact:** simon.giraudot@geometryfactory.com
+
+
+### SFCGAL Improvements ###
+**Mentors**: Hugo Mercier and Sébastien Loriot
+
+**Project description:**
+SFCGAL is a C++ wrapper library around CGAL with the aim of supporting ISO 19107:2013 and
+[OGC Simple Features Access 1.2](http://www.opengeospatial.org/standards/sfa) for 3D operations.
+The purpose of this project is to globally improve the code:
+-  improve the compatibility with recent versions of CGAL. This includes
+updating the cmake script, replacing the usage of deprecated features,...
+- speeding up validity checks, this tests being called before any function
+call in PostGIS in order to check the validity of input.
+- replace wherever it is possible `Exact_predicates_exact_constructions_kernel`
+with `Exact_predicates_inexact_constructions_kernel`. A first good candidate is
+triangulations.
+
+The particularity of this project is that it involves two different libraries
+but the student will mainly contribute to SFCGAL.
+
+**Required Skills:** C++, PostGIS
+
+**Contact:** hugo.mercier@oslandia.com and sebastien.loriot@cgal.org
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
