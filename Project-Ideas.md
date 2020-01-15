@@ -8,8 +8,8 @@
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
   * [Test of Simplicity for a Cycle on a Surface](#test-of-simplicity-for-a-cycle-on-a-surface)
   * [Improve CGAL basic viewer](#improve-cgal-basic-viewer)
-  * [New Octree Package ###](#new-octree-package)
-  * [SFCGAL Improvements ###](#sfcgal-improvements)
+  * [New Octree Package](#new-octree-package)
+  * [SFCGAL Improvements](#sfcgal-improvements)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -101,7 +101,7 @@ For that, the following possibilities are considered:
 
 **Contact:** guillaume.damiand@liris.cnrs.fr
 
-### New Octree Package ###
+### New Octree Package
 **Mentor**: Simon Giraudot
 
 **Project description:**
@@ -119,7 +119,7 @@ the best existing implementation can be written to make it available through a s
 **Contact:** simon.giraudot@geometryfactory.com
 
 
-### SFCGAL Improvements ###
+### SFCGAL Improvements
 **Mentors**: Hugo Mercier and Sébastien Loriot
 
 **Project description:**
