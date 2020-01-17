@@ -94,7 +94,8 @@ For that, the following possibilities are considered:
 <li>when the viewer is in 3D, add a possibility to add and move a clipping plane in order to visualize the intertior of 3D objets;
 <li>allow to add transparent faces in the viewer;
 <li>improve the viewer for Arrangement 2 to deal with all the possible traits classes;
-<li>improve the documentation of the basic viewer in the user manual and add one example for draw in all (?) cgal packages.
+<li>improve the documentation of the basic viewer in the user manual and add one example for draw in all (?) cgal packages;
+<li>start to develop an external basic viewer in a client browser which will communicate to a CGAL server.
 </ul>
 
 **Required Skills:** C++, generic programming
