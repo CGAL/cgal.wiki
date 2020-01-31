@@ -24,7 +24,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2020 Projects
 
-### More C++11 in CGAL
+### [More C++11 in CGAL](#more-c++11-in-cgal)
 **Mentor**: Dmitry Anisimov
 
 **Project description:**
