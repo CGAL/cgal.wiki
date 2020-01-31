@@ -32,6 +32,7 @@ Starting with the latest release we can introduce C++11 features such as move se
 
 **Required Skills:** C++11, C++11, C++11
 
+**Contact:** dmitry.anisimov@geometryfactory.com
 
 
 ### Enhancing the 2D Arrangement Demo (1)
