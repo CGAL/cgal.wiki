@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [GSoC 2020 Projects](#gsoc-2020-projects)
-  * [More C++11 in CGAL](#more-C++11-in-cgal)
+  * [More C++11 in CGAL](#more-c++11-in-cgal)
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
@@ -28,9 +28,9 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 **Mentor**: Dmitry Anisimov
 
 **Project description:**
-Starting with the latest release we can introduce C++11 features such as move semantics into CGAL. We will prioritize on the packages as well on which feature to introduce, and it has to be done in a way that avoids breaking backward compatibility. This project does need a fair understanding what geometric algorithms are about, but you must master C++11 already, and experience in geometric computing is only a plus.
+Starting with the latest release we can introduce C++11 and C++14 features such as move semantics into CGAL. We will prioritize on the packages as well on which feature to introduce, and it has to be done in a way that avoids breaking backward compatibility. This project does need a fair understanding what geometric algorithms are about, but you must master C++11 already, and experience in geometric computing is only a plus.
 
-**Required Skills:** C++11, C++11, C++11
+**Required Skills:** C++11, C++14
 
 **Contact:** dmitry.anisimov@geometryfactory.com
 
