@@ -167,6 +167,8 @@ The Embree project has a low level API for ray shooting queries. First benchmark
 
 **Required Skills:** parallel vector operations, C++ templates
 
+**Contact:** andreas.fabri@geometryfactory.com
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
