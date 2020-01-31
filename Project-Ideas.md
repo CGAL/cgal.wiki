@@ -143,7 +143,7 @@ but the student will mainly contribute to SFCGAL.
 **Contact:** hugo.mercier@oslandia.com and sebastien.loriot@cgal.org
 
 
-### Extend CGAL point cloud registration to parts-in-whole.
+### Extend CGAL point cloud registration to multiple objects.
 
 **Mentor(s):** Nicolas Mellado and Simon Giraudot
 
