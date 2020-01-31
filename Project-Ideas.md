@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [GSoC 2020 Projects](#gsoc-2020-projects)
-  * [More C++11 in CGAL](#more-c++11-in-cgal)
+  * [More C++11 in CGAL](#more-c11-in-cgal)
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
@@ -36,7 +36,7 @@ This is a perfect project for GSoC. A developer that commits to pursue the goals
 
 **Contacts:** efifogel@gmail.com
 
-### [More C++11 in CGAL](#more-c++11-in-cgal)
+### [More C++11 in CGAL](#more-c11-in-cgal)
 **Mentor**: Dmitry Anisimov
 
 **Project description:**
