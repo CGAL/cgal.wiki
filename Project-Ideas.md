@@ -10,6 +10,7 @@
   * [Improve CGAL basic viewer](#improve-cgal-basic-viewer)
   * [New Octree Package](#new-octree-package)
   * [SFCGAL Improvements](#sfcgal-improvements)
+  * [Extend CGAL Point Cloud Registration to Multiple Objects.](#extend-cgal-point-cloud-registration-to-multiple-objects)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -143,12 +144,12 @@ but the student will mainly contribute to SFCGAL.
 **Contact:** hugo.mercier@oslandia.com and sebastien.loriot@cgal.org
 
 
-### Extend CGAL point cloud registration to multiple objects.
+### Extend CGAL Point Cloud Registration to Multiple Objects.
 
 **Mentor(s):** Nicolas Mellado and Simon Giraudot
 
 **Project description:** 
-Wrappers for global and local registration of point clouds were recently added in the CGAL library ([GSoC 2019](https://summerofcode.withgoogle.com/archive/2019/projects/6368652381650944/)). In the current version, registration can only be performed between two point-clouds. The goal of this project is to extend the package to multiple point clouds, by implementing into OpenGR the approach described in the following paper https://epubs.siam.org/doi/abs/10.1137/130935458 (Global Registration of Multiple Point Clouds Using Semidefinite Programming, K. N. Chaudhury, Y. Khoo, and A. Singer, SIAM J. Optim., 25(1), 468–501. (34 pages) ). 
+Wrappers for global and local registration of point clouds were recently added in the CGAL library ([GSoC 2019](https://summerofcode.withgoogle.com/archive/2019/projects/6368652381650944/)). In the current version, registration can only be performed between two point-clouds. The goal of this project is to extend the package to multiple point clouds, by implementing into OpenGR the approach described in the following paper: [*Global Registration of Multiple Point Clouds Using Semidefinite Programming, K. N. Chaudhury, Y. Khoo, and A. Singer, SIAM J. Optim., 25(1), 468–501. (34 pages)*](https://epubs.siam.org/doi/abs/10.1137/130935458).
 
 **Required Skills:** C++, generic programming
 
