@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [GSoC 2020 Projects](#gsoc-2020-projects)
-  * [Use Embree for Ray Shooting](#use-embree-for-ray-shooting)
+  * [More C++11 in CGAL](#more-C++11-in-cgal)
   * [Enhancing the 2D Arrangement Demo (1)](#enhancing-the-2d-arrangement-demo-1)
   * [Enhancing the 2D Arrangement Demo (2)](#enhancing-the-2d-arrangement-demo-2)
   * [Enhancing the 2D Regularized Boolean Set Operations Demo](#enhancing-the-2d-regularized-boolean-set-operations-demo)
@@ -11,6 +11,7 @@
   * [New Octree Package](#new-octree-package)
   * [SFCGAL Improvements](#sfcgal-improvements)
   * [Extend CGAL Point Cloud Registration to Multiple Objects.](#extend-cgal-point-cloud-registration-to-multiple-objects)
+  * [Use Embree for Ray Shooting](#use-embree-for-ray-shooting)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -23,13 +24,15 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2020 Projects
 
-### Use Embree for Ray Shooting
-**Mentor**: Andreas Fabri
+### More C++11 in CGAL
+**Mentor**: Dmitry Anisimov
 
 **Project description:**
-The Embree project has a low level API for ray shooting queries. First benchmarks show that Embree is faster than the CGAL AABB Tree. This is partially due to the use of vector operations. The goal of this GSoC project is twofold. First, we want to allow to use Embree, for example in the mesh generator. Second the student should introduce vector operations in the AABB Tree.
+Starting with the latest release we can introduce C++11 features such as move semantics into CGAL. We will prioritize on the packages as well on which feature to introduce, and it has to be done in a way that avoids breaking backward compatibility. This project does need a fair understanding what geometric algorithms are about, but you must master C++11 already, and experience in geometric computing is only a plus.
 
-**Required Skills:** parallel vector operations, C++ templates
+**Required Skills:** C++11, C++11, C++11
+
+
 
 ### Enhancing the 2D Arrangement Demo (1)
 **Mentor**: Efi Fogel
@@ -154,6 +157,14 @@ Wrappers for global and local registration of point clouds were recently added i
 **Required Skills:** C++, generic programming
 
 **Contact:** simon.giraudot@geometryfactory.com and nicolas.mellado@irit.fr
+
+### Use Embree for Ray Shooting
+**Mentor**: Andreas Fabri
+
+**Project description:**
+The Embree project has a low level API for ray shooting queries. First benchmarks show that Embree is faster than the CGAL AABB Tree. This is partially due to the use of vector operations. The goal of this GSoC project is twofold. First, we want to allow to use Embree, for example in the mesh generator. Second the student should introduce vector operations in the AABB Tree.
+
+**Required Skills:** parallel vector operations, C++ templates
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
