@@ -153,7 +153,7 @@ Wrappers for global and local registration of point clouds were recently added i
 
 **Required Skills:** C++, generic programming
 
-**Contact:** simon.giraudot@geometryfactory.com
+**Contact:** nicolas.mellado@irit.fr
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
