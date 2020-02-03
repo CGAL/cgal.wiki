@@ -28,7 +28,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 **Mentor**: Dmitry Anisimov
 
 **Project description:**
-Starting with the latest release we can introduce C++11 and C++14 features such as move semantics into CGAL. We will prioritize on the packages as well on which feature to introduce, and it has to be done in a way that avoids breaking backward compatibility. This project does need a fair understanding what geometric algorithms are about, but you must master C++11 already, and experience in geometric computing is only a plus.
+Starting with the latest release we can introduce C++11 and C++14 features such as move semantics into CGAL. We will prioritize on the packages as well on which features to introduce, and it has to be done in a way that avoids breaking backward compatibility. This project does need a fair understanding what geometric algorithms are about, but you must master C++11 already, and experience in geometric computing is only a plus.
 
 **Required Skills:** C++11, C++14
 
