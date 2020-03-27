@@ -14,7 +14,7 @@ In this tutorial, it is expected that you already know ssh and we will only focu
    [[images/tuto_scene_ssh_3.png]]
 ## Saving a scene to a server
 Once your scene is ready, to save it with ssh, do as follows: 
- - Go to the `File` menu and click on `Load a Scene from a Script File...`
+ - Go to the `File` menu and click on `Save a Scene from a Script File...`
 
 [[images/tuto_scene_ssh_save.png]]
  - Click `Yes`. If you click `No`, then your scene will be saved in a javascript file on your machine. 
