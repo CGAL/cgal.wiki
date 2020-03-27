@@ -1,5 +1,3 @@
-# Sharing a scene in the 3D Demo with SSH
-
 It is possible to save and load a whole scene from the 3D Demo with the help of SSH. It is mainly meant to help developpers that work far from each other to easily show content to another, and this page will help you use it.
 
 ## Configuring the demo
