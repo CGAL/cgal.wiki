@@ -2,13 +2,13 @@
 
 # How to use CGAL with CMake
 
-Since CGAL-4.12, linking with the CGAL libraries using the following syntax should be sufficient:
+Since CGAL-4.12, linking with the CGAL library using the following syntax is sufficient:
 ```cmake
 find_package(CGAL)
 add_executable(my_executable my_source_file.cpp)
 target_link_libraries(my_executable CGAL::CGAL)
 ```
-And for the other CGAL libraries, if they are needed, it is the same. For example, with CGAL_Core:
+Other CGAL librariesare linked similarly. For example, with CGAL_Core:
 ```cmake
 find_package(CGAL REQUIRED COMPONENTS Core)
 target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core)
@@ -40,7 +40,6 @@ test.cpp:
 #include <CGAL/boost/graph/helpers.h>
 #include <CGAL/draw_surface_mesh.h>
 
-#define CGAL_USE_BASIC_VIEWER 1
 typedef CGAL::Exact_predicates_exact_constructions_kernel_with_sqrt K;
 typedef K::Point_3 Point;
 typedef CGAL::Surface_mesh<Point> Mesh;
