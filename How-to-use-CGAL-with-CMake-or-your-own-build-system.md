@@ -13,6 +13,13 @@ Other CGAL librariesare linked similarly. For example, with CGAL_Core:
 find_package(CGAL REQUIRED COMPONENTS Core)
 target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core)
 ```
+There are also some cmake macros to link with CGAL dependency libraries. For example, to link with eigen, you can use
+
+```
+CGAL_target_use_Eigen(<target>)
+```
+see [this page](https://cgal.geometryfactory.com/CGAL/doc/master/Manual/thirdparty.html#title8) for a list of such macros.
+
 Minimal Example Using Qt5:
 
 CMakeLists.txt : 
