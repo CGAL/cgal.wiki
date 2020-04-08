@@ -8,7 +8,7 @@ find_package(CGAL)
 add_executable(my_executable my_source_file.cpp)
 target_link_libraries(my_executable CGAL::CGAL)
 ```
-Other CGAL librariesare linked similarly. For example, with CGAL_Core:
+Other CGAL libraries are linked similarly. For example, with CGAL_Core:
 ```cmake
 find_package(CGAL REQUIRED COMPONENTS Core)
 target_link_libraries(my_executable CGAL::CGAL CGAL::CGAL_Core)
