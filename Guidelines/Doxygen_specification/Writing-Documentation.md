@@ -21,6 +21,7 @@
     * [Concepts and Models (Reference Manual)](#concepts-and-models-reference-manual)
     * [Package Descriptions (used in PackageDescription.txt)](#package-descriptions-used-in-packagedescriptiontxt)
     * [Classified Reference Manual (used in PackageDescription.txt)](#classified-reference-manual-used-in-packagedescriptiontxt)
+    * [Named Parameters](#named-parameters-macros)
     * [Miscellaneous Macros](#miscellaneous-macros)
   * [New Packages and Doxygen Configuration](#new-packages-and-doxygen-configuration)
     * [Package Overview](#package-overview)
@@ -837,6 +838,43 @@ The following commands should be used in the order presented here.
 - `\cgalClassifedRefPages` : Adds a title indicating the begin of the classified reference manual.
 - `\cgalCRPSection{1}` : Creates a section of the classified reference manual.
 - `\cgalCRPSubsection{1}` : Creates a subsection of the classified reference manual.
+
+#### Named Parameters Macros
+
+[Named parameters](https://cgal.geometryfactory.com/CGAL/doc/master/BGL/group__bgl__namedparameters.html) are a mechanism to pass optional arguments to a function, in any order. The documentation of these parameters should be done as follows:
+
+```
+/// \tparam NamedParameters a sequence of \ref bgl_namedparameters "Named Parameters"
+///
+/// \param np an optional sequence of \ref bgl_namedparameters "Named Parameters" among the ones listed below
+///
+/// \cgalNamedParamsBegin
+///   \cgalParamNBegin{name_of_a_named_parameter}
+///     \cgalParamDescription{a short description of the purpose of the parameter}
+///     \cgalParamType{the type of the parameter (Boolean, int, etc.)}
+///     \cgalParamDefault{the default value of the parameter, used if not provided by the user}
+///     \cgalParamExtra{some extra details about this named parameter}
+///     \cgalParamExtra{some extra information, but independent from above}
+///   \cgalParamNEnd
+///
+///   \cgalParamNBegin{name_of_another_named_parameter}
+///     \cgalParamDescription{a short description of this named parameter}
+///     \cgalParamType{the type of the named parameter}
+///     \cgalParamDefault{the default value of the parameter, used if not provided by the user}
+///   \cgalParamNEnd
+/// \cgalNamedParamsEnd
+```
+For example:
+```
+/// \cgalNamedParamsBegin
+///   \cgalParamNBegin{face_index_map}
+///     \cgalParamDescription{a property map associating to each face of `pmesh` a unique index between `0` and `num_faces(pmesh) - 1`}
+///     \cgalParamType{a class model of `ReadablePropertyMap` with `boost::graph_traits<PolygonMesh>::%face_descriptor`
+///                    as key type and `std::size_t` as value type}
+///     \cgalParamDefault{an automatically indexed internal map}
+///   \cgalParamNEnd
+/// \cgalNamedParamsEnd
+```
 
 #### Miscellaneous Macros
 
