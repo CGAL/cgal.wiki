@@ -863,6 +863,10 @@ The following commands should be used in the order presented here.
 ///     \cgalParamDefault{the default value of the parameter, used if not provided by the user}
 ///   \cgalParamNEnd
 /// \cgalNamedParamsEnd
+template <..., typename NamedParameters>
+void your_function(..., const NamedParameters& np)
+{
+...
 ```
 For example:
 ```
