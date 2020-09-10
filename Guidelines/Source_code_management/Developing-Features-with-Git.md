@@ -72,7 +72,7 @@ Following the [naming recommendations](Naming-Recommendations),
 Jenny calls the branch `Kinetic_arrangement_2-jenny`.
 
 ``` bash session
-> git checkout -b Kinetic_arrangement_2-jenny --no-track cgal/master 
+> git checkout -b Kinetic_arrangement_2-jenny --no-track cgal/master
 ```
 
 This is a local branch, and not visible to anyone besides Jenny until
@@ -90,7 +90,9 @@ released version of CGAL, you may want to open the feature branch from a
 release branch, instead of `master`. For example:
 
 ``` bash session
-> git checkout -b  AABB_tree-bug_fix-jenny --no-track cgal/releases/CGAL-4.11-branch
+> git checkout -b  AABB_tree-bug_fix-jenny --no-track cgal/5.1.x-branch
+# or `git checkout -b  AABB_tree-bug_fix-jenny --no-track cgal/releases/CGAL-5.0-branch`
+# for CGAL-5.0.x or CGAL-4.14.x
 ```
 
 ## Coding
@@ -115,7 +117,7 @@ If she wants to share the new feature with others, or have a back-up,
 she can push the new commits to the remote repository:
 
 ``` bash session
- > git push -u cgal-public-dev Kinetic_arrangement_2-jenny 
+ > git push -u cgal-public-dev Kinetic_arrangement_2-jenny
 ```
 
 Now her branch is visible to everyone with access to the remote
@@ -124,7 +126,7 @@ following ones no longer need the `-u cgal-public-dev` option, and are done
 simply with
 
 ``` bash session
- > git push 
+ > git push
 ```
 
 Otherwise, she could postpone this step until major progress took place.
@@ -163,7 +165,7 @@ to integrate new features to the recent development that took place on
 integration until her feature has been accepted.
 
 To remember: In order to avoid unnecessary dependencies and to keep the
-shape of history simple, Jenny follows the procedure of section 
+shape of history simple, Jenny follows the procedure of section
 ["My branch is really old. I would like to update it to get latest update from master."](Git-FAQ#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-master)
 of [our Git FAQ](Git-FAQ) to update her feature branch.
 
@@ -177,7 +179,7 @@ ensure the interoperability with other parts of the library. The
 [Testing](Testing) chapter explains how to test code.
 
 ### Continuous Integration
-Github uses a continuous integration process to swiftly notice errors in a pull request 
+Github uses a continuous integration process to swiftly notice errors in a pull request
 without having to wait for the nightly batch. This process requires a few related files to
 be set up correctly, especially when introducing a new package. Read more on the following
 wiki page: [Travis CI Explained and Check List for a New Package](https://github.com/CGAL/cgal/wiki/Travis-CI-Explained-and-Check-List-for-a-New-Package)
@@ -193,11 +195,11 @@ describe the changes she is making to CGAL in the file
 `Installation/CHANGES.md` and commit it.
 
 ``` bash session
- # be sure to have a checkout of the right branch 
+ # be sure to have a checkout of the right branch
  > git checkout Kinetic_arrangement_2-jenny # commit CHANGES.md
- > git commit 
- # then push this commit to the branch Kinetic_arrangement_2-jenny 
- > git push 
+ > git commit
+ # then push this commit to the branch Kinetic_arrangement_2-jenny
+ > git push
 ```
 
 **Be careful** that the following commands will erase, in your working
@@ -205,7 +207,7 @@ directory, all *non-committed* modifications to files tracked by Git.
 The following command:
 
 ``` bash session
- > git status 
+ > git status
 ```
 
 must display either `nothing to commit (working directory clean)` or
@@ -224,7 +226,7 @@ steps:
 ``` bash session
 # update the local copies of the remote branches cgal-dev/*
 > git fetch cgal-dev
- 
+
 ## update the 'integration' branch, in two steps ##
 # First: checkout of the branch
 > git checkout integration
@@ -236,21 +238,21 @@ and have 1 and 31 different commit(s) each, respectively.
 Switched to branch 'integration'
 Your branch is ahead of 'cgal-dev/integration' by 285 commits.
   (use "git push" to publish your local commits)
- 
+
 # Second: one forces the update of the branch, that way:
 > git reset --hard cgal-dev/integration
- 
-# now, Jenny merges her own feature branch 
+
+# now, Jenny merges her own feature branch
 > git merge --no-ff --no-commit Kinetic_arrangement_2-jenny
 # --no-ff keeps the branch visible in the history
-# --no-commit does the merge but does not commit it. 
+# --no-commit does the merge but does not commit it.
 # You can thus look at the diff and see if all went as expected.
 ```
 
 The merge can only be aborted with an **empty** commit message! If you
 leave the editor *without* saving, the commit message is **not** empty.
 
-At this point, Jenny has to check the integrity of the merge: 
+At this point, Jenny has to check the integrity of the merge:
 - solve conflicts (hints might be given in
 [3](http://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Topic-to-Topic)
 and
@@ -276,7 +278,7 @@ of the remote updates, and then a new push attempt:
 
 ``` bash session
 > git pull
-> git push 
+> git push
 ```
 
 Please do not use `git rebase` or `git pull --rebase` in the
@@ -314,14 +316,14 @@ quickly merge into in the stable `master` branch.
 
 In order to check previous runs of the testsuite, the Git repository
 will keep a sort of "cyclic backup" of all branches that were tested
-during the last week, as branches: 
+during the last week, as branches:
 - `testsuite-Monday`
-- `testsuite-Tuesday` 
+- `testsuite-Tuesday`
 - and so on (seven such branches)
 
 ## Merging the feature branch to master
 
-Once a feature branch has been successfully tested 
+Once a feature branch has been successfully tested
 ([went through integration](#integrating-the-feature-branch-and-adding-it-to-the-testsuite)),
 then Jenny can ask her branch to be merged into master by opening a
 [Pull Request](Source-Code-Management-with-Git#pull-request).
@@ -333,9 +335,9 @@ has reached the end of its life-time with the merge into `master`.
 
 ``` bash session
 # change to the master-branch
-> git checkout master 
+> git checkout master
 # delete the local branch
-> git branch -d Kinetic_arrangement_2-jenny 
+> git branch -d Kinetic_arrangement_2-jenny
 # delete the branch on cgal-public-dev
 > git push cgal-public-dev --delete Kinetic_arrangement_2-jenny
 ```
@@ -399,7 +401,7 @@ To checkout her feature branch `Convex_hull_2-make_it_faster-jenny` she
 uses the following command:
 
 ``` bash session
- > git checkout Convex_hull_2-make_it_faster-jenny 
+ > git checkout Convex_hull_2-make_it_faster-jenny
 ```
 
 **NOTE: In contrast to SVN, Jenny is not required to be in the root of
@@ -423,7 +425,7 @@ uncertain which feature branch is currently checked out she can issue
 the following command:
 
 ``` bash session
- > git branch Kinetic_arrangement_2-jenny 
+ > git branch Kinetic_arrangement_2-jenny
 ```
 
 At this point, the repository's workspace contains a full checkout of
@@ -441,15 +443,15 @@ For now, it is compulsory to
 copy either is switched from one branch to another or if the branch is
 simply updated.
 
-Remarks: 
+Remarks:
 - In fact, rebuilding CGAL is only needed if a cpp file has
 been added, removed or altered or include dirs have been added or
-deleted during the switch/update 
+deleted during the switch/update
 - As CGAL mainly consists of
-header files, actual rebuilds are often not needed. 
+header files, actual rebuilds are often not needed.
 - For the same
 reason, it is actually not a big harm to rebuild, as this is done within
-less than a minute. 
+less than a minute.
 - There is a chance that in the future a
 warning/error is reported if build and working copy do not match.
 
@@ -478,7 +480,7 @@ and
 (note that their `next` is our `integration` branch):
 
 ``` bash session
- # update the local copies of the remote branches cgal-public-dev/* &gt; git fetch cgal-public-dev 
+ # update the local copies of the remote branches cgal-public-dev/* &gt; git fetch cgal-public-dev
 ```
 
 Use
@@ -493,7 +495,7 @@ message) is the end of Adam's feature branch, say 0a398e5. Next Jenny
 creates a branch from this commit
 
 ``` bash session
- > git branch STL_extension-new_iterator-adam 0a398e5 
+ > git branch STL_extension-new_iterator-adam 0a398e5
 ```
 
 Now Jenny can merge that branch into her feature branch
@@ -518,16 +520,16 @@ Downside: Jenny's feature is now dependent on Adam's.
 ## Developing and committing to several orthogonal feature branches
 
 There are scenarios where Jenny wants to compile programs with sources
-from several branches, like 
+from several branches, like
 - preparing some experiments for a paper
 - providing a demo or a web service with experimental code (e.g. for
 reviewers of papers)
 
-There are two ways: 
+There are two ways:
 - Checkout [several
 branches](Git-FAQ#What_if_I_want_to_work_on_multiple_branches_in_parallel.3F)
 and tweak `CMakeLists.txt` of your executable to collect the right
-includes from several checkouts. 
+includes from several checkouts.
 - Create a new local branch
 `Combined-jenny` and merge all relevant feature branches into it:
 `git merge branchA branchB [... branchG]`

@@ -233,8 +233,9 @@ branch then the pull-request is automatically updated as soon as you push your b
 
 If your branch is a bug-fix, this bug might have been introduced in an older
 release. There exists a corresponding branch for the most recent releases,
-for example `cgal/releases/CGAL-4.11-branch` for `CGAL 4.11`.
-These branches might still be used to publish bug-fix releases, for example `CGAL 4.11.1`.
+for example `cgal/releases/CGAL-4.14-branch` for `CGAL 4.14`, or
+`cgal/5.1.x-branch` for `CGAL 5.1` and later versions.
+These branches might still be used to publish bug-fix releases, for example `CGAL 4.14.1`.
 A bug must be fixed in the oldest release branch available where it appears
 and your branch must thus add commits to this release branch, and not to `master`.
 We say that the bug-fix branch *is based on* the release branch.
@@ -258,7 +259,9 @@ for example:
 
 ``` bash session
 > git fetch cgal
-> git checkout -b AABB_tree-bug_fix-jenny --no-track cgal/releases/CGAL-4.11-branch
+> git checkout -b AABB_tree-bug_fix-jenny --no-track cgal/releases/5.1.x-branch
+# (note that the release branches for 4.14.x and 5.0.x are named
+differently: cgal/releases/CGAL-4.14-branch)
 # edit files, use git-add and git-commit to create a commit with the modifications, then:
 > git push mine AABB_tree-bug_fix-jenny
 # and then create the pull-request in the web interface
@@ -275,16 +278,17 @@ cgal/master`, but adds an option:
 # Make sure that your current branch is the one you want to rebase
 > git checkout AABB_tree-bug_fix-jenny
 # Then rebase:
-> git rebase  --onto cgal/releases/CGAL-4.11-branch cgal/master
+> git rebase  --onto cgal/5.1.x-branch cgal/master
+# or `git rebase  --onto cgal/releases/CGAL-5.0-branch cgal/master` for previous versions
 ```
 
 That command will replay all commits of your branch that were not in
 `master` but, instead of replaying them on top of `master`, they are
-applied instead to a copy of `cgal/releases/CGAL-4.11-branch`.
+applied instead to a copy of `cgal/5.1.x-branch`.
 
 After the command has terminated, and maybe after you have resolved
 conflicts, the history of your local branch `AABB_tree-bug_fix-jenny` will
-be the history of `cgal/releases/CGAL-4.11-branch` *plus* the few commits
+be the history of `cgal/5.1.x-branch` *plus* the few commits
 of your branch, reapplied.
 
 If you have difficulties resolving the conflicts, you can abort the
@@ -323,7 +327,7 @@ An example from the Git project (commit 2b34e486bc):
 
 ```
 pack-objects: Fix compilation with NO_PTHREADS
-  
+
 It looks like commit 99fb6e04 (pack-objects: convert to use
 parse_options(), 2012-02-01) moved the #ifdef NO_PTHREADS around but
 hasn't noticed that the 'arg' variable no longer is available.
