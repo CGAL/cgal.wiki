@@ -20,8 +20,8 @@ have a look at the results **the following day**.
   Tuesday   |  `integration`
   Wednesday |  `integration`
   Thursday  |  `integration`
-  Friday    |  `integration`
-  Saturday  |  `CGAL-5.0-branch`
+  Friday    |  `CGAL-5.0-branch`
+  Saturday  |  `CGAL-5.1-branch`
   Sunday    |  `master`
               
   -------------------------------
