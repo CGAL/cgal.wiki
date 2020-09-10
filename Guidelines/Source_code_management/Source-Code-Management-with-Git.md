@@ -260,8 +260,7 @@ for example:
 ``` bash session
 > git fetch cgal
 > git checkout -b AABB_tree-bug_fix-jenny --no-track cgal/releases/5.1.x-branch
-# (note that the release branches for 4.14.x and 5.0.x are named
-differently: cgal/releases/CGAL-4.14-branch)
+# (note that the release branches for 4.14.x and 5.0.x are named differently: cgal/releases/CGAL-4.14-branch)
 # edit files, use git-add and git-commit to create a commit with the modifications, then:
 > git push mine AABB_tree-bug_fix-jenny
 # and then create the pull-request in the web interface
