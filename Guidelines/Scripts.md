@@ -662,7 +662,8 @@ export VC_VERSION="9"
 export VC_VERSION_YEAR="2008"
 export ARCH="64"
 export PLATFORM_REFERENCE="/cygdrive/e/CGAL/reference_platforms"
-#export environment variables that are needed and specific to this platform
+#export environment variables that are needed and specific to this platform, including the `init.cmake` file that contains the cmake 
+cache variables.
 source "${PLATFORM_REFERENCE}/setup_common"
 ```
 
