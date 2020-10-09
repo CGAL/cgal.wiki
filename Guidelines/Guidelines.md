@@ -22,6 +22,7 @@ and the [public developer manual](https://doc.cgal.org/latest/Manual/dev_manual.
     -   [ Writing Documentation](Writing-Documentation)
     -   [ Building the Documentation](Building-the-Documentation)
     -   [ Doxygen FAQ](Doxygen-FAQ)
+    -   [Triggering the build of a PR's documentation](Triggering-the-build-of-a-PR's-documentation)
 9.  [ Testing](Testing)
 10.  [ Scripts](Scripts) (for performing routine tasks)
 11.  [ Examples and Demo Programs](Examples-and-Demo-Programs)
