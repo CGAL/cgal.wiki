@@ -11,6 +11,8 @@ In this tutorial, it is expected that you already know ssh and we will only focu
    [[images/tuto_scene_ssh_2.png]]
  - Enter your ssh information and validate.
 
+ ATTENTION: the ssh2 format is not supported. More specifically, for windows users, Puttygen exports keys to the SSH2 format for OpenSSH, which is not supported by libssh (at least for version 0.9.5). 
+
    [[images/tuto_scene_ssh_3.png]]
 ## Saving a scene to a server
 Once your scene is ready, to save it with ssh, do as follows: 
