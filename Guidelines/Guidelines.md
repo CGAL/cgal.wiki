@@ -26,6 +26,7 @@ and the [public developer manual](https://doc.cgal.org/latest/Manual/dev_manual.
 9.  [ Testing](Testing)
 10.  [ Scripts](Scripts) (for performing routine tasks)
 11.  [ Examples and Demo Programs](Examples-and-Demo-Programs)
+     -   [ Sharing a Scene in the 3D Demo](https://github.com/CGAL/cgal/wiki/Sharing-a-scene-in-the-3D-Demo-with-SSH)
 12. [ Submitting new features](Submission)
 13. [ The CGAL web site](Tools#website)
 14. [ Android Cross-Compilation](https://github.com/CGAL/cgal/wiki/Cross-Compilation-of-CGAL-for-Android)
