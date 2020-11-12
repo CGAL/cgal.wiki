@@ -7,6 +7,8 @@
 * [Stay in contact](#stay-in-contact)
 
 <!--TOC-->
+:warning::warning::warning: **This page is only relevant to you if you have been accepted as a [developer](https://www.cgal.org/project_rules.html#developers) and in particular if you have a CGAL editor backing/mentoring you.**:warning::warning::warning:
+
 
 Once your mentor has introduced you on the [CGAL Editorial Board mailing list](Mailing-Lists), and once the [CGAL Editorial Board](https://www.cgal.org/people.html) has approved your participation in the CGAL project as a [CGAL developer](https://www.cgal.org/project_rules.html#developers), you should follow these guidelines. 
 
