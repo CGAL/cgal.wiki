@@ -24,6 +24,16 @@ Project description with link to publications if needed
 
 **Contact:** Put here the email address which should be used by applicants
 
+### 3D Barycentric Coordinates for Convex Polyhedra with Triangular Faces
+**Mentor**: Dmitry Anisimov
+
+**Project description:**
+The goal of this project is to implement the family of 3D barycentric coordinates for convex polyhedra with triangular faces. This family includes 3D Wachspress, mean value, and discrete harmonic coordinates. The whole family has a simple analytic expression based on local distances and angles and can be extended to higher dimensions. The applicant is required a good knowledge of math and geometry. The work will be based on the paper "A General Geometric Construction of Coordinates in a Convex Simplicial Polytope" by Tao Ju, Peter Liepa, and Joe Warren, which provides all necessary implementation details. This work extends the current CGAL package "2D Generalized Barycentric Coordinates". The 3D coordinates can then be used in real-life applications such as surface deformation and boundary value interpolation.
+
+**Required Skills:** C++14, generic programming, calculus
+
+**Contact:** dmitry.anisimov@geometryfactory.com
+
 ## Previous Year Project Ideas Pages
 * [2020](GSoC_2020)
 * [2019](GSoC_2019)
