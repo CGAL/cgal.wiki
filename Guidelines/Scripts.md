@@ -745,6 +745,9 @@ This is only useful if you specified a host not called `localhost`. `dir` is the
 
 `dest` is the address that will be used to publish the results through SSH. If you omit this line, it will default to the usual destination on the GeometryFactory server.
 
+- export INIT_FILE="file"
+
+`file` is the absolute path to the cmkae initialization file containing all cmake information. Note that it needs to be exported.
 example:
 
 ```
@@ -757,6 +760,7 @@ PROCESSORS_localhost="6"
 PROCESSORS_raspberry="3"
 DEPS_DIR="/home/3rdPartyLibs/RPi_libs"
 UPLOAD_RESULT_DESTINATION="user@host:incoming"
+export INIT_FILE="/home/cgal_root/CGAL-REF/my_patform.cmake"
 ```
 ##### The CMake initialization scripts
 In `${REFERENCE_PLATFORMS_DIR},` there must be one file per platform tested (understand each processor of each host). Each file is called `${PLATFORM}.cmake`, and contains the cmake initialization for the associated platform.
