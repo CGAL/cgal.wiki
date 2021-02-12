@@ -48,6 +48,24 @@ The goal of this project is to implement the family of 3D barycentric coordinate
 
 **Contact:** dmitry.anisimov@geometryfactory.com
 
+### Enhancing basic viewers in CGAL
+
+**Mentor**: Guillaume Damiand, Monique Teillaud
+
+**Project description:**
+CGAL provides several basic viewers, i.e., global functions allowing to visualize some CGAL data structures in 3D. These small viewers are very useful in order to visualize the result of an algorithm, and can help to debug code. 
+
+The goal of this project is to improve the current mechanism in order to allow users:
+1. to visualize the color attribute, if any, of a geometric object (vertex, edge, facet), and choose the appearance (e.g., solid or wireframe) of each object independently; 
+2. to use a 3D viewer interactively, i.e., to add points, segments and facets directly in the viewer;
+3. to mix different viewers in a same application; for example to vizualize simultaneously a point clound and a surface mesh;
+4. to use a viewer based on other technology than Qt and QGlViewer; we can for example use SDL or Ogre.
+
+**Required Skills:** C++, generic programming
+
+**Contact:** guillaume.damiand@liris.cnrs.fr
+              monique.teillaud@inria.fr
+
 ## Previous Year Project Ideas Pages
 * [2020](GSoC_2020)
 * [2019](GSoC_2019)
