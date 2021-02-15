@@ -3,6 +3,15 @@
 # Table of Contents
 * [GSoC 2021 Projects](#gsoc-2021-projects)
   * [Project Ideas Template Title](#project-ideas-template-title)
+  * [Moving Least Squares for point set smoothing and differential properties estimation](#moving-least-squares-for-point-set-smoothing-and-differential-properties-estimation)
+  * [3D Barycentric Coordinates for Convex Polyhedra with Triangular Faces](#3d-barycentric-coordinates-for-convex-polyhedra-with-triangular-faces)
+  * [Enhancing basic viewers in CGAL](#enhancing-basic-viewers-in-cgal)
+  * [Add Curvature Adaptative Remeshing](#add-curvature-adaptative-remeshing)
+  * [Update the Polyhedron Demo to Qt6](#update-the-polyhedron-demo-to-qt6)
+  * [Arrangement of Planes](#arrangement-of-planes)
+  * [Parallel Mesh Simplification](#parallel-mesh-simplification)
+  * [Finalization of Reconstruction from Parallel Slices](#finalization-of-reconstruction-from-parallel-slices)
+  * [Mesh Decimation using Probabilistic Quadrics](#mesh-decimation-using-probabilistic-quadrics)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
 <!--TOC-->
@@ -30,7 +39,7 @@ Project description with link to publications if needed
 **Project description:**
 The goal of this project is to add Moving Least Squares surface reconstruction algorithms to the point set processing component. This family of algorithms reconstruct an implicit surface from a point set by fitting and projecting each point on a primitive (plane, sphere) fitting its neighborhood. The resulting surface is a smooth approximation of the input point cloud (smoothing degree is controlled by the primitive type and neighborhood size). Depending on the used primitive, several differential properties of the surface can be estimated.
 This work will be split in two parts. First, implement a wrapper to the [Ponca library](https://github.com/poncateam/ponca/tree/master), a lightweight library for point-based primitive fitting. Second, add algorithms exploiting this wrapper: e.g., smoothing, and differential estimators.
-Related packages: 
+Related packages:
  - point set smoothing: https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing
  - differential estimators: https://doc.cgal.org/latest/Jet_fitting_3/index.html
 
@@ -53,10 +62,10 @@ The goal of this project is to implement the family of 3D barycentric coordinate
 **Mentor**: Guillaume Damiand, Monique Teillaud
 
 **Project description:**
-CGAL provides several basic viewers, i.e., global functions allowing to visualize some CGAL data structures in 3D. These small viewers are very useful in order to visualize the result of an algorithm, and can help to debug code. 
+CGAL provides several basic viewers, i.e., global functions allowing to visualize some CGAL data structures in 3D. These small viewers are very useful in order to visualize the result of an algorithm, and can help to debug code.
 
 The goal of this project is to improve the current mechanism in order to allow users:
-1. to visualize the color attribute, if any, of a geometric object (vertex, edge, facet), and choose the appearance (e.g., solid or wireframe) of each object independently; 
+1. to visualize the color attribute, if any, of a geometric object (vertex, edge, facet), and choose the appearance (e.g., solid or wireframe) of each object independently;
 2. to use a 3D viewer interactively, i.e., to add points, segments and facets directly in the viewer;
 3. to mix different viewers in a same application; for example to vizualize simultaneously a point clound and a surface mesh;
 4. to use a viewer based on other technology than Qt and QGlViewer; we can for example use SDL or Ogre.
@@ -65,6 +74,75 @@ The goal of this project is to improve the current mechanism in order to allow u
 
 **Contact:** guillaume.damiand@liris.cnrs.fr
               monique.teillaud@inria.fr
+
+
+### Add Curvature Adaptative Remeshing
+**Mentor**: Jane Tournois and Sébastien Loriot
+
+**Project description:**
+CGAL provides a way to isotropically remesh a triangle mesh using the function [`isotropic_remeshing()`](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#gad3d03890515ae8103bd32a30a3486412)
+based on [1] (+ some internal enhancement to handle constrained edges, constrained vertices, ...). The goal of this project is to extend the function to incorporate curvature adaptative edge length as described in [2]
+
+- [1] M. Botsch and L. Kobbelt. A remeshing approach to multiresolution modeling. In Proceedings of the 2004 Eurographics/ACM SIGGRAPH symposium on Geometry processing, pages 185–192. ACM, 2004.
+- [2] [Dunyach M, Vanderhaeghe D, Barthe L, Botsch M. Adaptive Remeshing for Real-Time Mesh Deformation. In: Eurographics Short Papers. 2013: 29-32.](https://hal.archives-ouvertes.fr/hal-01295339/document)
+
+**Required Skills:** C++14, Geometry Processing
+
+**Contact:** jane.tournois@geometryfactory.com
+
+### Update the Polyhedron Demo to Qt6
+**Mentor**: Maxime Gimeno and Laurent Rineau
+
+**Project description:**
+The GUI to test most of the 3D CGAL algorithms are gathered into the CGAL Polyhedron demo (available in `demo/Polyhedron` directory of a CGAL release of `Polyhedron/demo/Polyhedron` in the git source tree). The demo is currently relying on Qt5. The goal of this project is to update the demo to use Qt6 instead of Qt5. In particular, the use of [Qt Shader Tools](https://doc.qt.io/qt-6/qtshadertools-index.html) are particularly interesting to have a multi-plaform rendering (as for example OpenGL is deprecated in recent versions of MacOS).
+
+**Required Skills:** C++14, Qt5, Qt6, 3D Vector Graphics
+
+**Contact:** maxime.gimeno@geometryfactory.com
+
+### Arrangement of Planes
+**Mentor**: Simon Giraudot and Dmitry Anisimov
+
+**Project description:**
+In the context of urban reconstruction from point cloud acquired through LiDAR, an essential step of the process is to compute the decomposition of the 3D space induced by support planes estimated from the input point cloud. Such a decomposition is called an arrangement in the computational geometry community. The goal of this project is to add a method to compute an arrangement of planes as described in the [PhD thesis of Patrick Labatut](https://tel.archives-ouvertes.fr/tel-00844020/document).
+
+**Required Skills:** Geometry Processing, Computation Geometry, C++14
+
+**Contact:** simon.giraudot@geometryfactory.com and dmitry.anisimov@geometryfactory.com
+
+### Parallel Mesh Simplification
+**Mentor**: Mael Rouxel-Labbé
+
+**Project description:**
+CGAL provides a [triangle mesh simplification package](https://doc.cgal.org/latest/Surface_mesh_simplification/index.html) through edge collapses. Following the work [started in 2019](http://baskin.me/cgal-gsoc-2019.html), the goal of this project is to finalize the implementation of the parallel version of the edge collapse algorithm by removing the current limitation of the priority queue.
+
+**Required Skills:** Geometry Processing, C++14
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
+
+### Finalization of Reconstruction from Parallel Slices
+**Mentor**: Sébastien Loriot
+
+**Project description:**
+Starting from a working implementation of [1], the goal of this project is to clean a development version so that is it ready to be integrated into CGAL. The first part of the project will consists in upgrading the code as it was written before some major update of CGAL. In particular, the parallel version of the Delaunay triangulation should be used. After cleaning the code, the documentation as well as test should be written so that it can be officially submitted for inclusion into the library.
+
+- [1] J.-D. Boissonnat, B. Geiger. Three dimensional reconstruction of complex shapes based on the Delaunay triangulation, Biomedical Image Processing and Biomedical Visualization, 964 (1993)
+
+**Required Skills:** C++14, Doc writing
+
+**Contact:** sebastien.loriot@cgal.org
+
+### Mesh Decimation using Probabilistic Quadrics
+**Mentor**: Mael Rouxel-Labbé
+
+**Project description:**
+CGAL provides a [triangle mesh simplification package](https://doc.cgal.org/latest/Surface_mesh_simplification/index.html) through edge collapses. Based on [1], the goal on this project is to implement a new simplification cost/placement. If time allows it, quadric-based mesh smoothing can also be addressed.
+
+- [1] [Philip Trettner, Leif Kobbelt Computer Graphics Forum (Proc. EUROGRAPHICS 2020)](https://www.graphics.rwth-aachen.de/media/papers/308/probabilistic-quadrics.pdf)
+
+**Required Skills:** Geometry Processing, C++14
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
 
 ## Previous Year Project Ideas Pages
 * [2020](GSoC_2020)
