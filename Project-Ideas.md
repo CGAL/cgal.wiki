@@ -12,6 +12,7 @@
   * [Parallel Mesh Simplification](#parallel-mesh-simplification)
   * [Finalization of Reconstruction from Parallel Slices](#finalization-of-reconstruction-from-parallel-slices)
   * [Mesh Decimation using Probabilistic Quadrics](#mesh-decimation-using-probabilistic-quadrics)
+  * [SIMD Optimized AABB Tree](#simd-aabb-tree)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
 <!--TOC-->
@@ -152,7 +153,7 @@ CGAL provides a [triangle mesh simplification package](https://doc.cgal.org/late
 **Project description:**
 CGAL provides a pliant [AABB tree component](https://doc.cgal.org/latest/AABB_tree/) for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate computations with a certain method for parallel computation, referred to as SIMD. The idea is that a single instruction operates on different input data values (e.g. 8 or 16 floating point values) simultaneously. We will also consider other splitting criteria and other ideas to improve the performance of tree construction and traversal.
 
-- [1] SIMD Optimized Bounding Volume Hierarchiesfor Fast Proximity Queries.  ROBIN YTTERLID. 2013.
+- [1] SIMD Optimized Bounding Volume Hierarchies for Fast Proximity Queries.  ROBIN YTTERLID. 2013.
 - [2] SIMDop: SIMD optimized Bounding Volume Hierarchies for Collision Detection. T Tan, R Weller, G Zachmann - IROS, 2019. 
 
 **Required Skills:** Geometry Processing, C++14
