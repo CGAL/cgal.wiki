@@ -81,7 +81,7 @@ The goal of this project is to improve the current mechanism in order to allow u
 
 **Project description:**
 CGAL provides a way to isotropically remesh a triangle mesh using the function [`isotropic_remeshing()`](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#gad3d03890515ae8103bd32a30a3486412)
-based on [1] (+ some internal enhancement to handle constrained edges, constrained vertices, ...). The goal of this project is to extend the function to incorporate curvature adaptative edge length as described in [2]
+based on [1] (+ some internal enhancement to handle constrained edges, constrained vertices, ...). The goal of this project is to extend the function to incorporate curvature adaptative edge length as described in [2]. [#4891](https://github.com/CGAL/cgal/pull/4891) is the initial step containing the update of the API of the remeshing function to implement the new functionality.
 
 - [1] M. Botsch and L. Kobbelt. A remeshing approach to multiresolution modeling. In Proceedings of the 2004 Eurographics/ACM SIGGRAPH symposium on Geometry processing, pages 185–192. ACM, 2004.
 - [2] [Dunyach M, Vanderhaeghe D, Barthe L, Botsch M. Adaptive Remeshing for Real-Time Mesh Deformation. In: Eurographics Short Papers. 2013: 29-32.](https://hal.archives-ouvertes.fr/hal-01295339/document)
