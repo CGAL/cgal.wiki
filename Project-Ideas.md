@@ -116,7 +116,7 @@ In the context of urban reconstruction from point cloud acquired through LiDAR, 
 **Project description:**
 CGAL provides a [triangle mesh simplification package](https://doc.cgal.org/latest/Surface_mesh_simplification/index.html) through edge collapses. Following the work [started in 2019](http://baskin.me/cgal-gsoc-2019.html), the goal of this project is to finalize the implementation of the parallel version of the edge collapse algorithm by removing the current limitation of the priority queue.
 
-**Required Skills:** Geometry Processing, C++14
+**Required Skills:** Geometry Processing, C++14, TBB
 
 **Contact:** mael.rouxel.labbe@geometryfactory.com
 
