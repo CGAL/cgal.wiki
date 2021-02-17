@@ -13,6 +13,7 @@
   * [Finalization of Reconstruction from Parallel Slices](#finalization-of-reconstruction-from-parallel-slices)
   * [Mesh Decimation using Probabilistic Quadrics](#mesh-decimation-using-probabilistic-quadrics)
   * [SIMD Optimized AABB Tree](#simd-aabb-tree)
+  * [Finalize the 2D Regularized Boolean Oeration Demo](#finalize-the-2d-regularized-boolean-oeration-demo)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
 <!--TOC-->
@@ -159,6 +160,17 @@ CGAL provides a pliant [AABB tree component](https://doc.cgal.org/latest/AABB_tr
 **Required Skills:** Geometry Processing, C++14
 
 **Contact:** pierre.alliez@inria.fr
+
+### Finalize the 2D Regularized Boolean Oeration Demo
+**Mentor**: Efi Fogel
+
+**Project description:**
+The new demonstration program of the "2D Regularized Boolean Oerations" package demonstrates various operations on polygons, such as, union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fasion. The demo has not been published yet; it requires a few improvements and modifications. If time allows it can also be enhanced with the support of Boolean operations on general polygons bounded by non-linear curves.
+
+
+**Required Skills:** C++14, Qt5, geometry, and code development tools (e.g., git). Due to the change to 175-hour project over a 10-week coding period instead of the previous 350-hour projects, I will only consider candidates that are profound in C++14.
+
+**Contact:** efifogel@gmail.com
 
 ## Previous Year Project Ideas Pages
 * [2020](GSoC_2020)
