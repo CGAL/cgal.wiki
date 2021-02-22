@@ -13,7 +13,7 @@
   * [Finalization of Reconstruction from Parallel Slices](#finalization-of-reconstruction-from-parallel-slices)
   * [Mesh Decimation using Probabilistic Quadrics](#mesh-decimation-using-probabilistic-quadrics)
   * [SIMD Optimized AABB Tree](#simd-aabb-tree)
-  * [Finalize the 2D Regularized Boolean Oeration Demo](#finalize-the-2d-regularized-boolean-oeration-demo)
+  * [Finalize the 2D Regularized Boolean Operation Demo](#finalize-the-2d-regularized-boolean-oeration-demo)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -162,7 +162,7 @@ CGAL provides a pliant [AABB tree component](https://doc.cgal.org/latest/AABB_tr
 
 **Contact:** pierre.alliez@inria.fr
 
-### Finalize the 2D Regularized Boolean Oeration Demo
+### Finalize the 2D Regularized Boolean Operation Demo
 **Mentor**: Efi Fogel
 
 **Project description:**
