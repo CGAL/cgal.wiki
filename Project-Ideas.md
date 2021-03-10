@@ -12,8 +12,8 @@
   * [Parallel Mesh Simplification](#parallel-mesh-simplification)
   * [Finalization of Reconstruction from Parallel Slices](#finalization-of-reconstruction-from-parallel-slices)
   * [Mesh Decimation using Probabilistic Quadrics](#mesh-decimation-using-probabilistic-quadrics)
-  * [SIMD Optimized AABB Tree](#simd-aabb-tree)
-  * [Finalize the 2D Regularized Boolean Operation Demo](#finalize-the-2d-regularized-boolean-oeration-demo)
+  * [SIMD Optimized AABB Tree](#simd-optimized-aabb-tree)
+  * [Finalize the 2D Regularized Boolean Operation Demo](#finalize-the-2d-regularized-boolean-operation-demo)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
