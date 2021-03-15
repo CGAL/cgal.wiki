@@ -26,18 +26,8 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2021 Projects
 
-### Project Ideas Template Title
-**Mentor**: Mentor Name
-
-**Project description:**
-Project description with link to publications if needed
-
-**Required Skills:** List of keywords (C++11, C++14, Triangulation, Arrangement, OpenGL, ...)
-
-**Contact:** Put here the email address which should be used by applicants
-
 ### Moving Least Squares for point set smoothing and differential properties estimation
-**Mentor**: MELLADO Nicolas, GIRAUDOT Simon
+**Mentor**: Nicolas Mellado, Simon Giraudot
 
 **Project description:**
 The goal of this project is to add Moving Least Squares surface reconstruction algorithms to the point set processing component. This family of algorithms reconstruct an implicit surface from a point set by fitting and projecting each point on a primitive (plane, sphere) fitting its neighborhood. The resulting surface is a smooth approximation of the input point cloud (smoothing degree is controlled by the primitive type and neighborhood size). Depending on the used primitive, several differential properties of the surface can be estimated.
@@ -172,6 +162,16 @@ The new demonstration program of the "2D Regularized Boolean Oerations" package 
 **Required Skills:** C++14, Qt5, geometry, and code development tools (e.g., git). Due to the change to 175-hour project over a 10-week coding period instead of the previous 350-hour projects, I will only consider candidates that are profound in C++14.
 
 **Contact:** efifogel@gmail.com
+
+### Project Ideas Template Title
+**Mentor**: Mentor Name
+
+**Project description:**
+Project description with link to publications if needed
+
+**Required Skills:** List of keywords (C++11, C++14, Triangulation, Arrangement, OpenGL, ...)
+
+**Contact:** Put here the email address which should be used by applicants
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
