@@ -27,7 +27,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 ## GSoC 2021 Projects
 
 ### Moving Least Squares for point set smoothing and differential properties estimation
-**Mentor**: Nicolas Mellado, Simon Giraudot
+**Mentor**: Nicolas Mellado
 
 **Project description:**
 The goal of this project is to add Moving Least Squares surface reconstruction algorithms to the point set processing component. This family of algorithms reconstruct an implicit surface from a point set by fitting and projecting each point on a primitive (plane, sphere) fitting its neighborhood. The resulting surface is a smooth approximation of the input point cloud (smoothing degree is controlled by the primitive type and neighborhood size). Depending on the used primitive, several differential properties of the surface can be estimated.
@@ -38,7 +38,7 @@ Related packages:
 
 **Required Skills:** C++14, Point Sets, Surface Fitting
 
-**Contact:** nicolas.mellado@irit.fr, simon.giraudot@geometryfactory.com
+**Contact:** nicolas.mellado@irit.fr
 
 ### 3D Barycentric Coordinates for Convex Polyhedra with Triangular Faces
 **Mentor**: Dmitry Anisimov
@@ -94,14 +94,14 @@ The GUI to test most of the 3D CGAL algorithms are gathered into the CGAL Polyhe
 **Contact:** maxime.gimeno@geometryfactory.com
 
 ### Arrangement of Planes
-**Mentor**: Simon Giraudot and Dmitry Anisimov
+**Mentor**: Dmitry Anisimov
 
 **Project description:**
 In the context of urban reconstruction from point cloud acquired through LiDAR, an essential step of the process is to compute the decomposition of the 3D space induced by support planes estimated from the input point cloud. Such a decomposition is called an arrangement in the computational geometry community. The goal of this project is to add a method to compute an arrangement of planes as described in the [PhD thesis of Patrick Labatut](https://tel.archives-ouvertes.fr/tel-00844020/document).
 
 **Required Skills:** Geometry Processing, Computation Geometry, C++14
 
-**Contact:** simon.giraudot@geometryfactory.com and dmitry.anisimov@geometryfactory.com
+**Contact:** dmitry.anisimov@geometryfactory.com
 
 ### Parallel Mesh Simplification
 **Mentor**: Mael Rouxel-Labbé
