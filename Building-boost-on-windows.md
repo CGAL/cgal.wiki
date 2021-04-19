@@ -1,10 +1,10 @@
 # Abstract
 If you are trying to use some features of the Classification package, you might encounter some CMake messages saying that "This project requires Boost ZLIB and Boost BZIP2, and will not be compiled."
-The reason for that is that the IO features in Classification require Boost IOStream to be compiled with bzip2 and zlib, and to insure that it is the case, we chek for the existance of boost_bzip2 and boozt_zlib, which are bzip2 and zlib built by boost during the Boost Build process. 
+The reason for that is that the IO features in Classification require Boost IOStream to be compiled with `bzip2` and `zlib`, and to ensure that it is the case, we check for the existence of `boost_bzip2` and `boost_zlib`, which are `bzip2` and `zlib` built by `boost` during the `boost` Build process. 
 This page intends to explain how to produce those dependencies on Windows.
 
 # BZIP2 et ZLIB
-You will need the sources for bzip2 et zlib before building boost. They can be found at the following places : 
+You will need the sources for `bzip2` et `zlib` before building boost. They can be found at the following places : 
 - https://www.sourceware.org/bzip2/downloads.html
 - https://zlib.net/
 
