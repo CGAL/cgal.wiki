@@ -797,6 +797,7 @@ set(LEDA_INCLUDE_DIR /deps/include CACHE STRING "")
 set(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STING "")
 ```
 
+On Windows, in the `REFERENCE_PLATFORMS_DIR`, you can also have a directory per platform, named `${PLATFORM}`, containing a setup file, defining the environment of the platform. This setup file **must** define the variable `CONFIG_TYPE` and export it. This variable can be `Release` or `Debug`, and is used in the script `autotest_cgal_with_ctest` to correctly run ctest.
 #### CGAL-I
 This is the symbolic link that leads to the last unzipped testsuite. It should be created automatically by the script when downloading the release, but if you use the option `-c` you should be careful that `CGAL-I` exists and points where you want it. 
 It will not be used if the option `-g` is given to `autotest_cgal_with_ctest`
