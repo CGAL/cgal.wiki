@@ -747,7 +747,7 @@ This is only useful if you specified a host not called `localhost`. `dir` is the
 
 - export INIT_FILE="file"
 
-`file` is the absolute path to the cmkae initialization file containing all cmake information. Note that it needs to be exported.
+`file` is the absolute path to the cmake initialization file containing all cmake information. Note that it needs to be exported.
 example:
 
 ```
@@ -768,7 +768,7 @@ In it, you can set the values for the interesting CMake variables with this synt
 ```
 SET(variable value CACHE type "")
 ```
-This file is used to populate the cache (`CMakeCache.txt`).
+This file is used to populate the cache (`CMakeCache.txt`). Note that you should leave the content of `CMAKE_CXX_FLAGS_DEBUG` empty for a Release platform, or `CMAKE_CXX_FLAGS_Release` for a Debug platform, to prevent false information to end up in the testusite page.
 
 If you are setting up a remote host, some options must be in the file for the SSH system to work:
 ```
