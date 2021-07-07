@@ -716,6 +716,7 @@ a directory (here we call it called `CGAL_ROOT`) that contains the following str
 
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
+Please note that on a Windows machine, this will not work unless the language of the OS is English. (Accents and special characters make the Visual compiler crash)
 
 The following sections will detail the use for all those things. 
 
