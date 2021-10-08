@@ -282,6 +282,18 @@ Some data sets can be placed under the `data` subdirectory of
 files go there. Extensive benchmarks data sets should probably be
 gathered elsewhere, so as not to bloat the SCM repository.
 
+## Data directory
+Since CGAL 5.4, to avoid the need to duplicate data files amongst example and test
+directories of packages, the function `CGAL::data_file_path()` has been introduced.
+This function appends a prefix to a file so as to point to the `data` directory
+at the root of a release of to the `Data/data` directory of a git branch checkout.
+At the time these lines are written, the `data` directory contains meshes, 3D point sets,
+and 3D images. The rule used for the migration of those files is the following:
+Any such data from an example or a demo directory is moved in the data directory, a data
+file from a test will be moved only if it is duplicated in several test directories.
+Any file that is of general intersect and that is used in a single test can be moved
+into the data directory. New categories can be created if relevant (2D polygons, ...)
+
 ## Requirements and recommendations
 
 Requirements:
