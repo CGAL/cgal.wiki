@@ -168,7 +168,7 @@ package name.
     suite.
 -   `include/`
      is a subdirectory that contains local include files for the test
-    suite.
+    suite. See also <a href="#Shared-data-directory ">this section</a>
 -   `cgal_test`
      is the script that will be called when the entire test suite is
     run. As this file is created automatically during the release
@@ -282,7 +282,7 @@ Some data sets can be placed under the `data` subdirectory of
 files go there. Extensive benchmarks data sets should probably be
 gathered elsewhere, so as not to bloat the SCM repository.
 
-## Data directory
+## Shared data directory
 Since CGAL 5.4, to avoid the need to duplicate data files amongst example and test
 directories of packages, the function `CGAL::data_file_path()` has been introduced.
 This function appends a prefix to a file so as to point to the `data` directory
