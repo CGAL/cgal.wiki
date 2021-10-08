@@ -293,7 +293,7 @@ At the time these lines are written, the `data` directory contains meshes, 3D po
 and 3D images. The rule used for the migration of those files is the following:
 any such data from an example or a demo directory is moved in the data directory, a data
 file from a test will be moved only if it is duplicated in several test directories.
-Any file that is of general interrest and that is used in a single test can be moved
+Any file that is of general interest and that is used in a single test can be moved
 into the data directory. New categories can be created if relevant (2D polygons, ...).
 
 ## Requirements and recommendations
