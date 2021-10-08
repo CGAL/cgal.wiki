@@ -288,7 +288,7 @@ See also [this section](#shared-data-directory).
 Since CGAL 5.4, to avoid the need to duplicate data files amongst example and test
 directories of packages, the function `CGAL::data_file_path()` has been introduced.
 This function appends a prefix to a file so as to point to the `data` directory
-at the root of a release of to the `Data/data` directory of a git branch checkout.
+at the root of a release or to the `Data/data` directory of a git branch checkout.
 At the time these lines are written, the `data` directory contains meshes, 3D point sets,
 and 3D images. The rule used for the migration of those files is the following:
 any such data from an example or a demo directory is moved in the data directory, a data
