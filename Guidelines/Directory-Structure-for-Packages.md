@@ -7,6 +7,7 @@
   * [`examples` subdirectory](#examples-subdirectory)
   * [`demo` subdirectory](#demo-subdirectory)
   * [`benchmark` subdirectory](#benchmark-subdirectory)
+* [Shared data directory](#shared-data-directory)
 * [Requirements and recommendations](#requirements-and-recommendations)
 
 <!--TOC-->
@@ -168,7 +169,7 @@ package name.
     suite.
 -   `include/`
      is a subdirectory that contains local include files for the test
-    suite. See also <a href="#Shared-data-directory ">this section</a>
+    suite. See also [this section](#shared-data-directory)
 -   `cgal_test`
      is the script that will be called when the entire test suite is
     run. As this file is created automatically during the release
@@ -281,6 +282,7 @@ Some data sets can be placed under the `data` subdirectory of
 `<benchmarkdir>`, but we recommend that only a small number of small
 files go there. Extensive benchmarks data sets should probably be
 gathered elsewhere, so as not to bloat the SCM repository.
+See also [this section](#shared-data-directory).
 
 ## Shared data directory
 Since CGAL 5.4, to avoid the need to duplicate data files amongst example and test
