@@ -712,7 +712,7 @@ a directory (here we call it called `CGAL_ROOT`) that contains the following str
 
 More files will be automatically added by the scripts :  
 +------------------------[CGAL-I](#cgal-i)
-+------------------------[RELEASE_NR](#release_nr-and-last_release_id)  
++------------------------[RELEASE_NR](#release_nr-and-last_release_id)
 +------------------------[last_release_id](#release_nr-and-last_release_id)
 
 
