@@ -711,10 +711,15 @@ a directory (here we call it called `CGAL_ROOT`) that contains the following str
 +------------------------[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
 
 More files will be automatically added by the scripts :  
-+------------------------[CGAL-I](#cgal-i)
-+------------------------[RELEASE_NR](#release_nr-and-last_release_id)
-+------------------------[last_release_id](#release_nr-and-last_release_id)
-
++------------------------[CGAL-I](#cgal-i)  
++------------------------[RELEASE_NR](#release_nr-and-last_release_id)  
++------------------------[last_release_id](#release_nr-and-last_release_id)  
+Optional :  
++------------------------[CGAL-git](#cgal-git)  
++------------------------[ssh/](#the-ssh-directory)  
++-------------------------------key_rsa_with_no_pass  
++-------------------------------known_hosts  
++-------------------------------config  
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
 Please note that on a Windows machine, this will not work unless the language of the OS is English. (Accents and special characters make the Visual compiler crash)
@@ -747,10 +752,6 @@ This is only useful if you specified a host not called `localhost`. `dir` is the
 
 `dest` is the address that will be used to publish the results through SSH. If you omit this line, it will default to the usual destination on the GeometryFactory server.
 
-- export INIT_FILE="file"
-
-`file` is the absolute path to the cmake initialization file containing all cmake information. Note that it needs to be exported.
-example:
 
 ```
 CGAL_TESTER="testmachine"
@@ -762,7 +763,6 @@ PROCESSORS_localhost="6"
 PROCESSORS_raspberry="3"
 DEPS_DIR="/home/3rdPartyLibs/RPi_libs"
 UPLOAD_RESULT_DESTINATION="user@host:incoming"
-export INIT_FILE="/home/cgal_root/CGAL-REF/my_patform.cmake"
 ```
 ##### The CMake initialization scripts
 In `${REFERENCE_PLATFORMS_DIR},` there must be one file per platform tested (understand each processor of each host). Each file is called `${PLATFORM}.cmake`, and contains the cmake initialization for the associated platform.
@@ -771,6 +771,10 @@ In it, you can set the values for the interesting CMake variables with this synt
 SET(variable value CACHE type "")
 ```
 This file is used to populate the cache (`CMakeCache.txt`). Note that you should leave the content of `CMAKE_CXX_FLAGS_DEBUG` empty for a Release platform, or `CMAKE_CXX_FLAGS_Release` for a Debug platform, to prevent false information to end up in the testusite page.
+
+`file` is the absolute path to the cmake initialization file containing all cmake information. Note that it needs to be exported.
+example:
+
 
 If you are setting up a remote host, some options must be in the file for the SSH system to work:
 ```
@@ -799,7 +803,9 @@ set(LEDA_INCLUDE_DIR /deps/include CACHE STRING "")
 set(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STING "")
 ```
 
-On Windows, in the `REFERENCE_PLATFORMS_DIR`, you can also have a directory per platform, named `${PLATFORM}`, containing a setup file, defining the environment of the platform. This setup file **must** define the variable `CONFIG_TYPE` and export it. This variable can be `Release` or `Debug`, and is used in the script `autotest_cgal_with_ctest` to correctly run ctest.
+On Windows, in the `REFERENCE_PLATFORMS_DIR`, you can also have a directory per platform, named `${PLATFORM}`, containing a setup file, defining the environment of the platform, including the export of the `PATH` variable, making all the needed dlls available. This setup file **must** define the variable `CONFIG_TYPE` and export it. This variable can be `Release` or `Debug`, and is used in the script `autotest_cgal_with_ctest` to correctly run ctest.
+
+
 #### CGAL-I
 This is the symbolic link that leads to the last unzipped testsuite. It should be created automatically by the script when downloading the release, but if you use the option `-c` you should be careful that `CGAL-I` exists and points where you want it. 
 It will not be used if the option `-g` is given to `autotest_cgal_with_ctest`
@@ -807,12 +813,12 @@ It will not be used if the option `-g` is given to `autotest_cgal_with_ctest`
 #### CGAL-git
 This is the symbolic link that leads to the CGAL git branch you wish to test. Create it with the following command:
 ```
-ln -s path/to/CGAL/branch CGAL_ROOT/CGAL-git
+ln -s path/to/CGAL/branch $CGAL_ROOT/CGAL-git
 ```
 This is only used if the option `-g` is given to `autotest_cgal_with_ctest`.
 **Note:** if there are build directories under `CGAL-git/PKG/[demo/test/example]/build`, CMake will fail to configure, because those build directories will be considered like a package and conflicts about naming will be detected.
 
-#### The ssh directory
+#### The ssh directory (remote testsuites)
 This directory is only used for remote testsuites. It should contain a copy of all the ssh keys you need to contact the host that will run the tests and the upload destination, the associated `known_hosts`, and a `config` file to configure which key should be used for which host.
 
 **Tip**: to get the known host, you can modify the docker run call in `autotest_cgal_with_ctest` by adding -i and /bin/bash to access the configured docker container, connect by ssh to each of the mentionned hosts, and once all of them has been added to the known hosts, you can call
@@ -821,8 +827,11 @@ cp ~/.ssh/known_hosts /tmp_ssh
 ```
 to get back the updated known hosts to your local machine.
 
+#### .ssh for local testsuites
+For local testsuites, the `home` directory should contain a `.ssh` folder, that contains a private key generated with `ssh-keygen`. The associated public key must be uploaded to the list of authorized keys. 
+
 #### RELEASE_NR and last_release_id
-- `RELEASE_NR` contains the name of the last downloaded release archive. it is used internally. When `autotest_cgal_with_ctest` tries to download the last release, it will compare its name with RELEASE_NR. If they match, it will stop and say that this release has already been tested.
+- `RELEASE_NR` contains the name of the last downloaded release archive. It is used internally. When `autotest_cgal_with_ctest` tries to download the last release, it will compare its name with RELEASE_NR. If they match, it will stop and say that this release has already been tested.
 - `last_release_id` contains the same name without .tar.gz, and must exist to define some needed variables in the script. It is essentially here to be easily edited by a user that doesn't want to download the last release.
 
 #### list_test_packages
