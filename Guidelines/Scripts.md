@@ -703,16 +703,15 @@ a directory (here we call it called `CGAL_ROOT`) that contains the following str
 
 +---CGAL_ROOT/  
 +------------------------[.autocgalrc](#the-autocgalrc-file)  
-+------------------------[CGAL-I](#cgal-i)  
-+------------------------[CGAL-git](#cgal-git)  
 +------------------------[ssh/](#the-ssh-directory)  
 +-------------------------------key_rsa_with_no_pass  
 +-------------------------------known_hosts  
 +-------------------------------config  
-+-------------------------[RELEASE_NR](#release_nr-and-last_release_id)  
-+-------------------------[last_release_id](#release_nr-and-last_release_id)  
-+-------------------------[list_test_packages](#list_test_packages)  
-+-------------------------[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)  
++------------------------[list_test_packages](#list_test_packages)  
++------------------------[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)  
++------------------------[CGAL-I](#cgal-i)  (will be automatically added by the scripts)
++------------------------[RELEASE_NR](#release_nr-and-last_release_id) (will be automatically added by the scripts)  
++------------------------[last_release_id](#release_nr-and-last_release_id)  (will be automatically added by the scripts)
 
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
