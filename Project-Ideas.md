@@ -199,6 +199,7 @@ the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inri
   * What are your long-term wishes in terms of job?
 
 ## Previous Year Project Ideas Pages
+* [2021](GSoC_2021)
 * [2020](GSoC_2020)
 * [2019](GSoC_2019)
 * [2018](GSoC_2018)
