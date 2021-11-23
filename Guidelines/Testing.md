@@ -659,7 +659,7 @@ also [this wiki page](Internal-Releases) for more information.
 The results of the test suites are available on the
 [test suite results](https://cgal.geometryfactory.com/CGAL/Members/testsuite/) page.
 Differences between two test suites can be obtained using
-[this page](https://cgal.geometryfactory.com/~mgimeno/testsuite_comparison/diff_testsuites.html).
+[this page](https://cgal.geometryfactory.com/~cgaltest/testsuite_comparison/diff_testsuites.html).
 
 ## Using the code coverage tool gcov
 
