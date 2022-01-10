@@ -25,6 +25,8 @@ Project description with link to publications if needed
 
 **Contact:** Put here the email address which should be used by applicants
 
+**Duration:** 175h/350h
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
