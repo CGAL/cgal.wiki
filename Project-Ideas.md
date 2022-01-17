@@ -27,6 +27,21 @@ Project description with link to publications if needed
 
 **Duration:** 175h/350h
 
+### AABB tree: Improving performances
+
+**Mentor:** Pierre Alliez
+
+**Project description:** CGAL provides a pliant AABB tree component for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate the computations along two lines of ideas: (1) rasterizing queries and primitives, and (2) prediction using machine learning. For (1) the idea is to cover each query with an AABB tree, so as to perform only bbox-bbox intersections when descending the two trees (for query and input primitives). The input primitives can also been discretized further than their leaf boxes, so that costly intersections computations (query against primitives) are postponed as later as possible, and avoided if possible. For (2) the idea is to identify the optimal meta-parameters of the AABB tree (N-tree vs binary tree, precision of the above rasterization, order of tree traversal, etc.) and learn to predict the optimal parameters, on training data generated using procedural approaches. 
+
+Publications: 
+* A surface-to-surface contact search method enhanced by deep learning. Computational Mechanics 2020. 65(2):1-23.
+
+**Required Skills:** Computational Geometry, Geometry Processing, C++14
+
+**Contact:** pierre.alliez@inria.fr
+
+**Duration:** 350h
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
