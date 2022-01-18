@@ -62,7 +62,7 @@ Publications:
 
 **Contact:** pierre.alliez@inria.fr
 
-**Duration:** 350h
+**Duration:** 175h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
