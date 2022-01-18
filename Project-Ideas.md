@@ -33,12 +33,14 @@ Project description with link to publications if needed
 **Mentors**: Pierre Alliez and Kacper Pluta
 
 **Project description:**
-An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive and better preserve sharp features. 
-In this project, we will implement state-of-the art methods for uniform grids, adaptive octree grids (see recent CGAL orthtree component), and unstructured simplicial meshes (3D triangulations). We will seek for a generic design, for both the input function and output meshes.
+An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive (via octrees or unstructured meshes) and better preserve sharp features. 
+In this project, we will implement state-of-the art methods for uniform grids, adaptive octree grids (see recent CGAL orthtree component), and unstructured simplicial meshes (3D triangulations). We will seek for a generic design, for both the input function and output meshes. Time permitting, we will also implement methods that improve over the quality of the mesh elements.
 
 References: 
 * Construction of Topologically Correct and Manifold Isosurfaces. R. Grosso. Computer Graphics Forum 2016. https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12975
 * Manifold Dual Contouring. IEEE Transactions on Visualization and Computer Graphics. J. Warren et al. 2007, pp. 610-619, vol. 13. https://people.engr.tamu.edu/schaefer/research/dualsimp_tvcg.pdf
+* An extended triangulation to the Marching Cubes 33 algorithm. L. Custodio et al. Journal of the Brazilian Computer Society. 2019.
+* Approximating isosurfaces by guaranteed-quality triangular meshes. J. Hass and M. Trnkova. Computer Graphics Forum 2020.
 
 **Required Skills:** C++, geometric modeling, geometry processing, algorithms. 
 
