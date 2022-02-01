@@ -3,6 +3,9 @@
 # Table of Contents
 * [GSoC 2022 Projects](#gsoc-2022-projects)
   * [Project Ideas Template Title](#project-ideas-template-title)
+  * [Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring](#isosurfacing-marching-cubes-marching-tets-and-dual-contouring)
+  * [AABB tree: Improving performances](#aabb-tree-improving-performances)
+  * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -33,16 +36,16 @@ Project description with link to publications if needed
 **Mentors**: Pierre Alliez and Kacper Pluta
 
 **Project description:**
-An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive (via octrees or unstructured meshes) and better preserve sharp features. 
+An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive (via octrees or unstructured meshes) and better preserve sharp features.
 In this project, we will implement state-of-the art methods for uniform grids, adaptive octree grids (see recent CGAL orthtree component), and unstructured simplicial meshes (3D triangulations). We will seek for a generic design, for both the input function and output meshes. Time permitting, we will also implement methods that improve over the quality of the mesh elements.
 
-References: 
+References:
 * Construction of Topologically Correct and Manifold Isosurfaces. R. Grosso. Computer Graphics Forum 2016. https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12975
 * Manifold Dual Contouring. IEEE Transactions on Visualization and Computer Graphics. J. Warren et al. 2007, pp. 610-619, vol. 13. https://people.engr.tamu.edu/schaefer/research/dualsimp_tvcg.pdf
 * An extended triangulation to the Marching Cubes 33 algorithm. L. Custodio et al. Journal of the Brazilian Computer Society. 2019.
 * Approximating isosurfaces by guaranteed-quality triangular meshes. J. Hass and M. Trnkova. Computer Graphics Forum 2020.
 
-**Required Skills:** C++, geometric modeling, geometry processing, algorithms. 
+**Required Skills:** C++, geometric modeling, geometry processing, algorithms.
 
 **Contact:** pierre.alliez@inria.fr
 
@@ -53,9 +56,9 @@ References:
 
 **Mentor:** Pierre Alliez
 
-**Project description:** CGAL provides a pliant AABB tree component for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate the computations along two lines of ideas: (1) rasterizing queries and primitives, and (2) prediction using machine learning. For (1) the idea is to cover each query with an AABB tree, so as to perform only bbox-bbox intersections when descending the two trees (for query and input primitives). The input primitives can also been discretized further than their leaf boxes, so that costly intersections computations (query against primitives) are postponed as later as possible, and avoided if possible. For (2) the idea is to identify the optimal meta-parameters of the AABB tree (N-tree vs binary tree, precision of the above rasterization, order of tree traversal, etc.) and learn to predict the optimal parameters, on training data generated using procedural approaches. 
+**Project description:** CGAL provides a pliant AABB tree component for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate the computations along two lines of ideas: (1) rasterizing queries and primitives, and (2) prediction using machine learning. For (1) the idea is to cover each query with an AABB tree, so as to perform only bbox-bbox intersections when descending the two trees (for query and input primitives). The input primitives can also been discretized further than their leaf boxes, so that costly intersections computations (query against primitives) are postponed as later as possible, and avoided if possible. For (2) the idea is to identify the optimal meta-parameters of the AABB tree (N-tree vs binary tree, precision of the above rasterization, order of tree traversal, etc.) and learn to predict the optimal parameters, on training data generated using procedural approaches.
 
-Publications: 
+Publications:
 * A surface-to-surface contact search method enhanced by deep learning. Computational Mechanics 2020. 65(2):1-23.
 
 **Required Skills:** Computational Geometry, Geometry Processing, C++14
@@ -63,6 +66,25 @@ Publications:
 **Contact:** pierre.alliez@inria.fr
 
 **Duration:** 175h
+
+### Interpolated Corrected Curvature Measures for Polygonal Surfaces
+**Mentor**: David CœurJolly, Jacques-Olivier Lachaud, Sébastien Loriot
+
+**Project description:**
+Starting from the prototype code of the authors of the research article, the goal of this project is to add into CGAL a new function able to compute curvature measures on triangle meshes, that is robust to noise in vertex positions and normals.
+If time allows, extensions to quad meshes will be added. Implementation will be independent from the mesh data structure by relying on the extension of the BGL introduced in CGAL.
+
+References:
+* <i>Lachaud, J.-O., Romon, P., Thibert, B. and Coeurjolly, D. (2020), Interpolated corrected curvature measures for polygonal surfaces. Computer Graphics Forum, 39: 41-54. https://doi.org/10.1111/cgf.14067</i>
+* [Project page](https://perso.liris.cnrs.fr/david.coeurjolly/publication/lachaud2020/)
+* https://doc.cgal.org/latest/BGL/index.html#title1
+
+**Required Skills:** C++14, Geomtry Processing, Mesh Processing
+
+**Contact:** sebastien.loriot@cgal.org
+
+**Duration:** 350h
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
