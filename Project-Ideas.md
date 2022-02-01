@@ -6,6 +6,7 @@
   * [Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring](#isosurfacing-marching-cubes-marching-tets-and-dual-contouring)
   * [AABB tree: Improving performances](#aabb-tree-improving-performances)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
+  * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -85,6 +86,17 @@ References:
 
 **Duration:** 350h
 
+### Introduction of FaceGraph API in Directional
+**Mentor**: Amir Vaxman, Andreas Fabri
+
+**Project description:**
+The [Directional](https://avaxman.github.io/Directional/) library allows users to create, manipulate and visualize directional fields on 3D surface meshes. Currently, the library is based on a matrix format to represent meshes. The goal of this project is to use [the extension of the graph concepts](https://doc.cgal.org/latest/BGL/index.html#title1) of the BGL done by CGAL to allow various mesh data structures to be used as input by Directional. If the candidate opts for a 350h project, the second part of the project will be adding in the CGAL Polyhedron demo a plugin interfacing  the Directional library to display directional fields.
+
+**Required Skills:** Geometry Processing, C++14
+
+**Contact:** andreas.fabri@geometryfactory.com
+
+**Duration:** 175h or 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
