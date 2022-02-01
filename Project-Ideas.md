@@ -79,7 +79,7 @@ References:
 * [Project page](https://perso.liris.cnrs.fr/david.coeurjolly/publication/lachaud2020/)
 * https://doc.cgal.org/latest/BGL/index.html#title1
 
-**Required Skills:** C++14, Geomtry Processing, Mesh Processing
+**Required Skills:** C++14, Geometry Processing, Mesh Processing
 
 **Contact:** sebastien.loriot@cgal.org
 
