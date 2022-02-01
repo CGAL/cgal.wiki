@@ -106,6 +106,7 @@ The [Directional](https://avaxman.github.io/Directional/) library allows users t
 The package [*3D Mesh Generation*](https://doc.cgal.org/latest/Mesh_3/index.html) is using [The Boost Parameter Library](https://www.boost.org/doc/libs/1_78_0/libs/parameter/doc/html/index.html) so as to provide a convenient way to users to pass parameters. CGAL is also using [function named parameters](https://doc.cgal.org/latest/BGL/index.html#title6) (a rewriting of the one from boost BGL) in many other packages like in [PMP](https://doc.cgal.org/latest/Polygon_mesh_processing/). With the evolution of the c++ standard, the Boost Parameter Library no longer seems to be essential for our API and we would like to get rid of this dependency. To do so, we would like on the one hand to introduce an API using function named parameter, and on the other hand preserve the current API (to avoid breaking user code) with our own solution (variadic template and some generic wrapper class with internal tags seems to be a possible solution). The documentation will also have to be updated. This project does not require any geometric notion.
 
 https://doc.cgal.org/latest/Mesh_3/group__PkgMesh3Functions.html#ga1ee73dc372985c6aeef85f2415fac0ba
+
 **Required Skills:** C++14
 
 **Contact:** sebastien.loriot@gmail.com
