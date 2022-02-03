@@ -70,7 +70,7 @@ Publications:
 **Duration:** 175h
 
 ### Interpolated Corrected Curvature Measures for Polygonal Surfaces
-**Mentor**: David CœurJolly, Jacques-Olivier Lachaud, Sébastien Loriot
+**Mentor**: David Cœurjolly, Jacques-Olivier Lachaud, Sébastien Loriot
 
 **Project description:**
 Starting from the prototype code of the authors of the research article, the goal of this project is to add into CGAL a new function able to compute curvature measures on triangle meshes, that is robust to noise in vertex positions and normals.
