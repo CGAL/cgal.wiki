@@ -8,7 +8,7 @@
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
-  * [CGAL Python Bindings: type-annotations and examples](#CGAL-Python-Bindings:-type-annotations-and-examples)
+  * [CGAL Python Bindings: type-annotations and examples](#CGAL-Python-Bindings-type-annotations-and-examples)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
