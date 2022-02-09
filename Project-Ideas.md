@@ -8,6 +8,7 @@
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
+  * [CGAL Python Bindings: type-annotations and examples](#CGAL-Python-Bindings:-type-annotations-and-examples)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -113,7 +114,7 @@ https://doc.cgal.org/latest/Mesh_3/group__PkgMesh3Functions.html#ga1ee73dc372985
 
 **Duration:** 175h
 
-### Type Annotation for CGAL Python Bindings and examples.
+### CGAL Python Bindings: type annotations and examples
 **Mentor**: Efi Fogel
 
 **Project description:**
