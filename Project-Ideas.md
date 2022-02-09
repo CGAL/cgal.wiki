@@ -9,6 +9,7 @@
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
   * [CGAL Python Bindings: type-annotations and examples](#CGAL-Python-Bindings-type-annotations-and-examples)
+  * [Enhancing the 2D Regularized Boolean Operation Demo] (Enhancing-the-2D-Regularized-Boolean-Operation-Demo)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -131,6 +132,18 @@ This project consists of two parts:
 **Contact:** efifogel@gmail.com
 
 **Duration:** 175h/350h
+
+### Enhancing the 2D Regularized Boolean Operation Demo
+**Mentor**: Efi Fogel
+
+**Project description:**
+The new demonstration program of the "2D Regularized Boolean Oprations" package demonstrates various operations on polygons, such as, union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves.
+
+**Required Skills:** Qt5, geometry, code development tools (e.g., git), and C++14 proficiency
+
+**Contact:** proficiency
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
