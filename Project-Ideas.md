@@ -150,8 +150,8 @@ The new demonstration program of the "2D Regularized Boolean Oprations" package 
 
 **Project description:**
 Recently the "2D Arrangement" package of CGAL has been enhanced with the support of 2D arrangement of geodesic arcs embedded on the sphere. Demonstrating such an arrangement graphically requires rendering in three dimensions, a.k.a. 3D graphics. This project consists of two parts:
-1. Implementing a simple drawing program that displays any arrangement
-2. Enhancing the 2D Arrangement demo programing with arrangements on the sphere
+1. Implementing a simple drawing program that displays any given arrangement
+2. Enhancing the 2D Arrangement demo program to display arrangements on the sphere
 
 **Required Skills:** Qt5, geometry, 3D graphics, code development tools (e.g., git), and C++14 proficiency
 
