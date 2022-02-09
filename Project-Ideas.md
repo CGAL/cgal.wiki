@@ -125,7 +125,7 @@ the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inri
   * Provide a proposal of a technical solution with your envisioned methodology. The more detailed the better.
   * Explain how the solution will be available to the user, in which form. Do not forget the documentation, unitary tests and cross-platform aspects.
   * Provide a realistic schedule with objectives (one every two weeks for example) and deadlines. Focus on mid-term objectives as well as on the final evaluation.
-  * Provide a formal commitment that you will be involved full time on the GSoC. This is absolutely mandatory.
+
 
 * Personal data:
   * First name, last name, affiliation and geographical location.
