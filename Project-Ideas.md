@@ -38,7 +38,7 @@ Project description with link to publications if needed
 
 ### Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring
 
-**Mentors**: Pierre Alliez and Kacper Pluta
+**Mentors**: Pierre Alliez and Daniel Zint
 
 **Project description:**
 An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive (via octrees or unstructured meshes) and better preserve sharp features.
@@ -59,7 +59,7 @@ References:
 
 ### AABB tree: Improving performances
 
-**Mentor:** Pierre Alliez
+**Mentor:** Pierre Alliez and Kacper Pluta
 
 **Project description:** CGAL provides a pliant AABB tree component for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate the computations along two lines of ideas: (1) rasterizing queries and primitives, and (2) prediction using machine learning. For (1) the idea is to cover each query with an AABB tree, so as to perform only bbox-bbox intersections when descending the two trees (for query and input primitives). The input primitives can also been discretized further than their leaf boxes, so that costly intersections computations (query against primitives) are postponed as later as possible, and avoided if possible. For (2) the idea is to identify the optimal meta-parameters of the AABB tree (N-tree vs binary tree, precision of the above rasterization, order of tree traversal, etc.) and learn to predict the optimal parameters, on training data generated using procedural approaches.
 
