@@ -11,6 +11,7 @@
   * [CGAL Python Bindings: type annotations and examples](#CGAL-Python-Bindings-type-annotations-and-examples)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#Enhancing-the-2D-Regularized-Boolean-Operation-Demo)
   * [Demonstrating 2D Arrangements Embedded on the Sphere](#Demonstrating-2D-Arrangements-Embedded-on-the-Sphere)
+  * [Enhancing basic viewers in CGAL](#Enhancing-basic-viewers-in-CGAL)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -170,6 +171,25 @@ There exists within CGAL multiple tools to compute geodesic distances over a mes
 **Contact:** mael.rouxel.labbe@geometryfactory.com
 
 **Duration:** 175h
+
+### Enhancing basic viewers in CGAL
+**Mentor**: Guillaume Damiand
+
+**Project description:**
+CGAL provides several basic viewers, i.e., global functions allowing to visualize some CGAL data structures in 3D. These small viewers are very useful in order to visualize the result of an algorithm, and can help to debug code.
+
+The goal of this project is to improve the current mechanism in order to allow users:
+1. to visualize the color attribute, if any, of a geometric object (vertex, edge, facet), and choose the appearance (e.g., solid or wireframe) of each object independently;
+2. to use a 3D viewer interactively, i.e., to add points, segments and facets directly in the viewer;
+3. to mix different viewers in a same application; for example to vizualize simultaneously a point clound and a surface mesh;
+4. to use a viewer based on other technology than Qt and QGlViewer; we can for example use SDL or Ogre.
+
+**Required Skills:** C++, generic programming
+
+**Contact:**  guillaume.damiand@liris.cnrs.fr
+
+**Duration:** 175h/350h
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
