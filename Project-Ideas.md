@@ -95,7 +95,7 @@ References:
 **Mentor**: Amir Vaxman, Andreas Fabri
 
 **Project description:**
-The [Directional](https://avaxman.github.io/Directional/) library allows users to create, manipulate and visualize directional fields on 3D surface meshes. Currently, the library is based on a matrix format to represent meshes. The goal of this project is to use [the extension of the graph concepts](https://doc.cgal.org/latest/BGL/index.html#title1) of the BGL done by CGAL to allow various mesh data structures to be used as input by Directional. If the candidate opts for a 350h project, the second part of the project will be adding in the CGAL Polyhedron demo a plugin interfacing  the Directional library to display directional fields.
+The [Directional](https://avaxman.github.io/Directional/) library allows users to create, manipulate and visualize face-based directional fields on 3D triangular surface meshes. Currently, the library is based on a matrix format to represent meshes and fields. The goal of this project is to abstract the representation of tangent spaces and fields so that the library is flexible enough to work templated representations of the input geometry. Specifically, the candidate will demonstrate this by interfacing with [the extension of the graph concepts](https://doc.cgal.org/latest/BGL/index.html#title1) of the BGL done by CGAL to allow various mesh data structures to be used as input by Directional. If the candidate opts for a 350h project, the second part of the project will be adding in the CGAL Polyhedron demo a plugin interfacing the Directional library to display directional fields.
 
 **Required Skills:** Geometry Processing, C++14
 
