@@ -7,7 +7,6 @@
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
-  * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Demonstrating 2D Arrangements Embedded on the Sphere](#demonstrating-2d-arrangements-embedded-on-the-sphere)
   * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
@@ -104,6 +103,7 @@ https://doc.cgal.org/latest/Mesh_3/group__PkgMesh3Functions.html#ga1ee73dc372985
 
 **Duration:** 175h
 
+<!--
 ### CGAL Python Bindings: type annotations and examples
 **Mentor**: Efi Fogel
 
@@ -120,6 +120,7 @@ This project consists of two parts:
 **Contact:** efifogel@gmail.com
 
 **Duration:** 175h/350h
+-->
 
 ### Enhancing the 2D Regularized Boolean Operation Demo
 **Mentor**: Efi Fogel
