@@ -2,7 +2,6 @@
 
 # Table of Contents
 * [GSoC 2022 Projects](#gsoc-2022-projects)
-  * [Project Ideas Template Title](#project-ideas-template-title)
   * [Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring](#isosurfacing-marching-cubes-marching-tets-and-dual-contouring)
   * [AABB tree: Improving performances](#aabb-tree-improving-performances)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
@@ -18,25 +17,12 @@
 
 <!--TOC-->
 
-The CGAL Project is applying to be a mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2022.
+The CGAL Project is a mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2022.
 On this page we present some project ideas as well the [information](#information-candidates-should-supply) applicants have to provide us.
 **GSoC applicants are welcome to propose other ideas and check if a mentor is interested in supervising it**. For new project
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2022 Projects
-
-### Project Ideas Template Title
-**Mentor**: Mentor Name
-
-**Project description:**
-Project description with link to publications if needed
-
-**Required Skills:** List of keywords (C++11, C++14, Triangulation, Arrangement, OpenGL, ...)
-
-**Contact:** Put here the email address which should be used by applicants
-
-**Duration:** 175h/350h
-
 
 ### Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring
 
