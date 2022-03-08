@@ -114,7 +114,7 @@ https://doc.cgal.org/latest/Mesh_3/group__PkgMesh3Functions.html#ga1ee73dc372985
 
 **Required Skills:** C++14
 
-**Contact:** sebastien.loriot@gmail.com
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 175h
 
