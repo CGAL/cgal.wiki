@@ -36,6 +36,7 @@ References:
 * Manifold Dual Contouring. IEEE Transactions on Visualization and Computer Graphics. J. Warren et al. 2007, pp. 610-619, vol. 13. https://people.engr.tamu.edu/schaefer/research/dualsimp_tvcg.pdf
 * An extended triangulation to the Marching Cubes 33 algorithm. L. Custodio et al. Journal of the Brazilian Computer Society. 2019.
 * Approximating isosurfaces by guaranteed-quality triangular meshes. J. Hass and M. Trnkova. Computer Graphics Forum 2020.
+* A parallel dual marching cubes approach to quad only surface reconstruction. R. Grosso and D. Zint. Vis Comput 38, 1301–1316 (2022). https://link.springer.com/article/10.1007/s00371-021-02139-w
 
 **Required Skills:** C++, geometric modeling, geometry processing, algorithms.
 
