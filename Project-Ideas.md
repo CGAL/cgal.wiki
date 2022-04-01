@@ -56,6 +56,9 @@ References:
 * Manifold Dual Contouring. IEEE Transactions on Visualization and Computer Graphics. J. Warren et al. 2007, pp. 610-619, vol. 13. https://people.engr.tamu.edu/schaefer/research/dualsimp_tvcg.pdf
 * An extended triangulation to the Marching Cubes 33 algorithm. L. Custodio et al. Journal of the Brazilian Computer Society. 2019.
 * Approximating isosurfaces by guaranteed-quality triangular meshes. J. Hass and M. Trnkova. Computer Graphics Forum 2020.
+* Dual marching cubes: Primal contouring of dual grids. S. Schaefer and J. Warren. 12th Pacific Conference on Computer Graphics and Applications, 2004.
+* Unconstrained isosurface extraction on arbitrary octrees. M. Kazhdan et al. Symposium on Geometry Processing. Vol. 7. No. 2. 2007. https://hhoppe.com/proj/unconstrainediso/
+* ManifoldPlus: A Robust and Scalable Watertight Manifold Surface Generation Method for Triangle Soups. J. Huang et al. arXiv preprint arXiv:2005.11621 (2020). https://arxiv.org/pdf/2005.11621.pdf
 
 **Required Skills:** Computational Geometry, Geometry Processing, C++14
 
