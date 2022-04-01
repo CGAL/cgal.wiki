@@ -2,8 +2,8 @@
 
 # Table of Contents
 * [GSoC 2022 Projects](#gsoc-2022-projects)
-  * [Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring](#isosurfacing-marching-cubes-marching-tets-and-dual-contouring)
-  * [AABB tree: Improving performances](#aabb-tree-improving-performances)
+  * [Isosurfacing 1: Marching Cubes, and Dual Contouring](#isosurfacing1)
+  * [Isosurfacing 2: Marching Cubes and Dual Contouring in octrees](#isosurfacing2-octrees)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
