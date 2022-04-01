@@ -23,13 +23,13 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2022 Projects
 
-### Isosurfacing: Marching Cubes, Marching Tets and Dual Contouring
+### Isosurfacing 1: Marching Cubes and Dual Contouring
 
 **Mentors**: Pierre Alliez and Daniel Zint
 
 **Project description:**
-An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide more guarantees on the topology of the output mesh (crack-free and 2-manifold), are more adaptive (via octrees or unstructured meshes) and better preserve sharp features.
-In this project, we will implement state-of-the art methods for uniform grids, adaptive octree grids (see recent CGAL orthtree component), and unstructured simplicial meshes (3D triangulations). We will seek for a generic design, for both the input function and output meshes. Time permitting, we will also implement methods that improve over the quality of the mesh elements.
+An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide guarantees on the topology of the output mesh (crack-free and 2-manifold).
+In this project, we will implement state-of-the art methods for uniform grids. We will seek for a generic design, for both the input function and output meshes. Time permitting, we will also implement methods that improve over the quality of the mesh elements.
 
 References:
 * Construction of Topologically Correct and Manifold Isosurfaces. R. Grosso. Computer Graphics Forum 2016. https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12975
@@ -44,14 +44,18 @@ References:
 **Duration:** 350h
 
 
-### AABB tree: Improving performances
+### Isosurfacing 2: Marching Cubes and Dual Contouring in Octrees
 
 **Mentor:** Pierre Alliez and Kacper Pluta
 
-**Project description:** CGAL provides a pliant AABB tree component for efficient computation of intersections and distances in 3D. The goal of this project is to accelerate the computations along two lines of ideas: (1) rasterizing queries and primitives, and (2) prediction using machine learning. For (1) the idea is to cover each query with an AABB tree, so as to perform only bbox-bbox intersections when descending the two trees (for query and input primitives). The input primitives can also been discretized further than their leaf boxes, so that costly intersections computations (query against primitives) are postponed as later as possible, and avoided if possible. For (2) the idea is to identify the optimal meta-parameters of the AABB tree (N-tree vs binary tree, precision of the above rasterization, order of tree traversal, etc.) and learn to predict the optimal parameters, on training data generated using procedural approaches.
+**Project description:**
+An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants are adaptive on octrees. In this project, we will implement state-of-the art methods for adaptive octree grids (see recent CGAL orthtree component). We will seek for a generic design, for both the input function and output meshes. 
 
-Publications:
-* A surface-to-surface contact search method enhanced by deep learning. Computational Mechanics 2020. 65(2):1-23.
+References:
+* Construction of Topologically Correct and Manifold Isosurfaces. R. Grosso. Computer Graphics Forum 2016. https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.12975
+* Manifold Dual Contouring. IEEE Transactions on Visualization and Computer Graphics. J. Warren et al. 2007, pp. 610-619, vol. 13. https://people.engr.tamu.edu/schaefer/research/dualsimp_tvcg.pdf
+* An extended triangulation to the Marching Cubes 33 algorithm. L. Custodio et al. Journal of the Brazilian Computer Society. 2019.
+* Approximating isosurfaces by guaranteed-quality triangular meshes. J. Hass and M. Trnkova. Computer Graphics Forum 2020.
 
 **Required Skills:** Computational Geometry, Geometry Processing, C++14
 
