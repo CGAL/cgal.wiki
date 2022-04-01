@@ -3,7 +3,7 @@
 # Table of Contents
 * [GSoC 2022 Projects](#gsoc-2022-projects)
   * [Isosurfacing 1: Marching Cubes, and Dual Contouring](#isosurfacing1)
-  * [Isosurfacing 2: Marching Cubes and Dual Contouring in octrees](#isosurfacing2-octrees)
+  * [Isosurfacing 2: Marching Cubes and Dual Contouring in octrees](#isosurfacing2)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
