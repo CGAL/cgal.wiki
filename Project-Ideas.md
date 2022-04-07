@@ -4,6 +4,7 @@
 * [GSoC 2022 Projects](#gsoc-2022-projects)
   * [Isosurfacing 1: Marching Cubes, and Dual Contouring](#isosurfacing1)
   * [Isosurfacing 2: Marching Cubes and Dual Contouring in octrees](#isosurfacing2)
+  * [Spectral Surface Reconstruction](#spectral-reconstruction)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
@@ -64,6 +65,21 @@ References:
 **Required Skills:** Computational Geometry, Geometry Processing, C++14
 
 **Contact:** pierre.alliez@inria.fr
+
+**Duration:** 175h
+
+### Spectral Surface Reconstruction
+**Mentors**: Pierre Alliez and Tong Zhao
+
+**Project description:**
+This project aims to add a function for reconstructing watertight surfaces from un-oriented point sets. It shares the same framework of Poisson Surface Reconstruction package. Instead of solving a sparse linear system, this algorithm formulates the reconstruction problem as a generalized eigenvalue problem such that the gradient of the implicit function is most aligned with the principal axes of a tensor field, deduced by the direction of the un-oriented normals of point sets. If time allows, extensions to construct more reliable discretization domain will be explored.
+
+References:
+* Voronoi-based Variational Reconstruction of Unoriented Point Sets. P. Alliez, D. Cohen-Steiner, Y. Tong and M. Desbrun. Symposium on Geometry processing. Vol. 7. 2007. https://diglib.eg.org/xmlui/bitstream/handle/10.2312/SGP.SGP07.039-048/039-048.pdf?sequence=1
+
+**Required Skills:** C++14, Computational Geometry, Geometry Processing.
+
+**Contact:** pierre.alliez@inria.fr, tong.zhao@inria.fr
 
 **Duration:** 175h
 
