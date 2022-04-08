@@ -2,12 +2,13 @@
 
 # Table of Contents
 * [GSoC 2022 Projects](#gsoc-2022-projects)
-  * [Isosurfacing 1: Marching Cubes, and Dual Contouring](#isosurfacing1)
-  * [Isosurfacing 2: Marching Cubes and Dual Contouring in octrees](#isosurfacing2)
-  * [Spectral Surface Reconstruction](#spectral-reconstruction)
+  * [Isosurfacing 1: Marching Cubes and Dual Contouring](#isosurfacing-1-marching-cubes-and-dual-contouring)
+  * [Isosurfacing 2: Marching Cubes and Dual Contouring in Octrees](#isosurfacing-2-marching-cubes-and-dual-contouring-in-octrees)
+  * [Spectral Surface Reconstruction](#spectral-surface-reconstruction)
   * [Interpolated Corrected Curvature Measures for Polygonal Surfaces](#interpolated-corrected-curvature-measures-for-polygonal-surfaces)
   * [Introduction of FaceGraph API in Directional](#introduction-of-facegraph-api-in-directional)
   * [Remove Boost Parameter Dependency](#remove-boost-parameter-dependency)
+  * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Demonstrating 2D Arrangements Embedded on the Sphere](#demonstrating-2d-arrangements-embedded-on-the-sphere)
   * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
