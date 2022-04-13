@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Welcome to the cgal-dev wiki!
 
 You will find here the [Guidelines](Guidelines) for CGAL developers as well as
