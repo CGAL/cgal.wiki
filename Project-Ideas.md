@@ -27,7 +27,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ### Isosurfacing 1: Marching Cubes and Dual Contouring
 
-**Mentors**: Pierre Alliez and Daniel Zint
+**Mentors**: Daniel Zint
 
 **Project description:**
 An isosurface is a 3D surface representation of points with equal values of a scalar function defined in 3D space. The task of isosurfacing consists in generating a surface mesh from an isosurface. The marching cubes (MC) algorithm, running on regular grids - is the most popular method, but more recent variants provide guarantees on the topology of the output mesh (crack-free and 2-manifold).
