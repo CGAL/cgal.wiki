@@ -295,7 +295,7 @@ saving time when applicable) and the integration branch is reset to
 reflect the master branch immediately after.
 
 Finally, Jenny waits for the results reported on [the test results web
-page](https://cgal.geometryfactory.com/CGAL/Members/testsuite/) on the
+page](https://cgal.geometryfactory.com/CGAL/testsuite/) on the
 following day (assuming that she completed the steps above before the
 snapshot was taken). She can click on the *y/w/n/r* symbols in the table
 to see for which commit the test suite was run. If the testsuite is
