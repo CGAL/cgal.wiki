@@ -164,7 +164,7 @@ Assuming you are currently working on a branch called `my-branch`.
 > git fetch cgal
 
 # Merge the cgal/master branch into your own. It will
-# rapatriate all new commits into yout branch, and github
+# pull all new commits into your branch, and github
 # will be able to make the difference between your commits 
 # and the ones from master.
 > git merge cgal/master 
