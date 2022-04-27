@@ -22,14 +22,7 @@ Any change to the existing code of CGAL, such as the introduction of a
 new function or functor in an existing file, the fixing of a bug in a
 package, or the refactoring of some code in various packages, is
 classified either as a feature or as a bug fix. Features must be
-reviewed by the Editorial Board. The development of a feature should
-follow a certain procedure described in this page. However, it is
-encouraged to follow the same procedure also for the development of
-demos or fixing non-trivial bugs, even though both are not needed to be
-reviewed. One advantage, for example, is that such code can be tested as
-part of the testsuite in the same way that features are. A bug is
-non-trivial if its fix is "beyond a typo". Trivial bugs can be fixed
-directly on the `master` branch.
+reviewed by the Editorial Board. The development of features or bug-fixes should follow a certain procedure described in this page.
 
 A new feature must be developed in a dedicated branch called the
 <i>feature branch</i>. This branch is cloned from the `master` branch.
@@ -43,17 +36,17 @@ release manager clones `master` to create the branch for upcoming public
 release a short period before the release. This way new features end up
 in the upcoming release.
 
-The following assumes that 1) you are familiar with CGAL's SCM-layout
+The following assumes that
+1. you are familiar with CGAL's SCM-layout
 and which branches exists, as described in
 [the guidelines](Source-Code-Management-with-Git),
-2) you have cloned the remote Git repository, and 3) took a crash course
-on git commands (our
-[Quickstart](Quick-Start)),
-or for example: [1](http://git.or.cz/course/svn.html) (which also
-compares with SVN) or [2](http://cworth.org/hgbook-git/tour/) (from
+2. you have cloned the remote Git repository, and
+3. took a crash course on git commands (our [Quickstart](Quick-Start)),
+or for example: [this one](http://cworth.org/hgbook-git/tour/) (from
 Section 2.4 onwards), as **this documentation is not a general
 introduction to GIT. It will only list the most important use-cases for
-developing code in CGAL using Git as SCM.**
+developing code in CGAL using Git as SCM.**, and
+4. your version of Git is at least 2.23 (which came up with a new command `git switch`).
 
 This page discusses the case of adding a package. The same steps
 similarly apply for adding a demo/example or non-trivial bug-fixes. At
@@ -72,7 +65,7 @@ Following the [naming recommendations](Naming-Recommendations),
 Jenny calls the branch `Kinetic_arrangement_2-jenny`.
 
 ``` bash session
-> git checkout -b Kinetic_arrangement_2-jenny --no-track cgal/master
+> git switch --create Kinetic_arrangement_2-jenny cgal/master
 ```
 
 This is a local branch, and not visible to anyone besides Jenny until
@@ -82,7 +75,7 @@ Note: if you already have made a ["pull
 request"](Source-Code-Management-with-Git#pull-request),
 your local repository has a remote branch named `mine/master`. That
 branch is useless. It is a leftover of the fork. Unless you have
-regularly merged `cgal/master` into it, `cgal/mine` branch is probably
+regularly merged `cgal/master` into it, `mine/master` branch is probably
 obsolete.
 
 If your branch is a bug-fix branch, and you know the bug was already in a
@@ -90,9 +83,7 @@ released version of CGAL, you may want to open the feature branch from a
 release branch, instead of `master`. For example:
 
 ``` bash session
-> git checkout -b  AABB_tree-bug_fix-jenny --no-track cgal/5.1.x-branch
-# or `git checkout -b  AABB_tree-bug_fix-jenny --no-track cgal/releases/CGAL-5.0-branch`
-# for CGAL-5.0.x or CGAL-4.14.x
+> git switch --create AABB_tree-bug_fix-jenny cgal/5.3.x-branch
 ```
 
 ## Coding
@@ -137,11 +128,11 @@ commits into one bigger.
 and in the documentation.
 
 - In the .h code-file that she wishes to deprecate, she should add the following :
-```
+```c++
 #define CGAL_DEPRECATED_HEADER "<CGAL/old_header_file.h>"
 #define CGAL_REPLACEMENT_HEADER "<CGAL/new_header_file.h>"
 #define CGAL_DEPRECATED_MESSAGE_DETAILS "Additional information about the depreciation"
-#include <CGAL/internal/deprecation_warning.h>
+#include <CGAL/Installation/internal/deprecation_warning.h>
 ```
 The inclusion of the header `deprecation_warning.h` will output a warning (or an error if the macro `CGAL_NO_DEPRECATED_CODE` is enabled) during compilation. Note that all three macros are optional; if they are defined, their values will be printed along with the warning/error.
 
@@ -149,8 +140,7 @@ The inclusion of the header `deprecation_warning.h` will output a warning (or an
     of the class she should add :
 
 ```
-\deprecated This class is deprecated since N.M. The class `New_class` should be used
-instead.
+\deprecated This class is deprecated since N.M. The class `New_class` should be used instead.
 ```
 
 **Once the package is ready**, she submits the documentation of the
@@ -159,7 +149,7 @@ package according to the review.
 
 ## Synchronizing the feature branch
 
-In contrast to SVN, we now have an **integration** branch that is used
+The CGAL project has an [`integration` branch](#integration-branch) that is used
 to integrate new features to the recent development that took place on
 `master` and by the nightly testsuite. Thus, Jenny delays the
 integration until her feature has been accepted.
@@ -169,7 +159,7 @@ shape of history simple, Jenny follows the procedure of section
 ["My branch is really old. I would like to update it to get latest update from master."](Git-FAQ#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-master)
 of [our Git FAQ](Git-FAQ) to update her feature branch.
 
-<b>Under no circumstance Jenny merges master into her feature branch</b>.
+**The merge of `cgal/master` should stay an exceptional procedure, and only done when that is really necessary**.
 
 ## Integrating the feature branch and adding it to the testsuite
 
@@ -178,116 +168,17 @@ the right and obligation to test her feature on various platforms and to
 ensure the interoperability with other parts of the library. The
 [Testing](Testing) chapter explains how to test code.
 
+
+Then Jenny can ask her branch to be merged into master by opening a
+[Pull Request](Source-Code-Management-with-Git#pull-request). Once the pull-request passes the continuous integration tests (see [below](#continuous-integration)), the release management team will eventually select the pull-request to be tested in the testsuite, by merging it in the [`integration` branch](#integration-branch) from the `cgal-dev` repository.
+
 ### Continuous Integration
 Github uses a continuous integration process to swiftly notice errors in a pull request
 without having to wait for the nightly batch. This process requires a few related files to
 be set up correctly, especially when introducing a new package. Read more on the following
-wiki page: [Travis CI Explained and Check List for a New Package](https://github.com/CGAL/cgal/wiki/Travis-CI-Explained-and-Check-List-for-a-New-Package)
+wiki page: [Travis CI Explained and Check List for a New Package](Travis-CI-Explained-and-Check-List-for-a-New-Package-[deprecated])
 
 ### Integration Branch
-
-Note that on Saturday nights, the internal releases are usually created
-from `master` only. That means that the Saturdays versions of the
-`integration` branch are not tested.
-
-Before merging her branch into `integration`, Jenny has to shortly
-describe the changes she is making to CGAL in the file
-`Installation/CHANGES.md` and commit it.
-
-``` bash session
- # be sure to have a checkout of the right branch
- > git checkout Kinetic_arrangement_2-jenny # commit CHANGES.md
- > git commit
- # then push this commit to the branch Kinetic_arrangement_2-jenny
- > git push
-```
-
-**Be careful** that the following commands will erase, in your working
-directory, all *non-committed* modifications to files tracked by Git.
-The following command:
-
-``` bash session
- > git status
-```
-
-must display either `nothing to commit (working directory clean)` or
-`nothing added to commit but untracked files present`, but not a list
-of files under a section `Changes not staged for commit:`. If you have
-uncommited changes to tracked files, you must commit your changes to a
-branch, or save them using the `git stash` command.
-
-The inclusion of her feature branch to the testsuite takes place in the
-`integration` branch that is on the cgal-dev repository (If not already done
-she needs to add a cgal-dev remote using `git remote add cgal-dev git@github.com:CGAL/cgal-dev.git`,
-then `git fetch cgal-dev`). She gets as any other branch with
-`git checkout -b integration cgal-dev/integration`, and needs a few
-steps:
-
-``` bash session
-# update the local copies of the remote branches cgal-dev/*
-> git fetch cgal-dev
-
-## update the 'integration' branch, in two steps ##
-# First: checkout of the branch
-> git checkout integration
-# That Git command might displays such a warning:
-Switched to branch 'integration'
-Your branch and 'cgal-dev/integration' have diverged,
-and have 1 and 31 different commit(s) each, respectively.
-# Or the following message:
-Switched to branch 'integration'
-Your branch is ahead of 'cgal-dev/integration' by 285 commits.
-  (use "git push" to publish your local commits)
-
-# Second: one forces the update of the branch, that way:
-> git reset --hard cgal-dev/integration
-
-# now, Jenny merges her own feature branch
-> git merge --no-ff --no-commit Kinetic_arrangement_2-jenny
-# --no-ff keeps the branch visible in the history
-# --no-commit does the merge but does not commit it.
-# You can thus look at the diff and see if all went as expected.
-```
-
-The merge can only be aborted with an **empty** commit message! If you
-leave the editor *without* saving, the commit message is **not** empty.
-
-At this point, Jenny has to check the integrity of the merge:
-- solve conflicts (hints might be given in
-[3](http://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Topic-to-Topic)
-and
-[4](http://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Resolution_Topic).
-Note that they use `next` while we name this branch `integration`)
-- build, test, and verify...
-
-Then, she commits locally and pushes the integration onto the remote
-location:
-
-``` bash session
-> git commit
-# the commit message is already filled with the merge message.
-
-# push updates 'integration' onto the remote location
-> git push
-```
-
-If the push is rejected because the update is not fast-forward, that
-means that another developer has pushed to the same branch between the
-`git reset --hard` and the push. That situation can be fixed with a pull
-of the remote updates, and then a new push attempt:
-
-``` bash session
-> git pull
-> git push
-```
-
-Please do not use `git rebase` or `git pull --rebase` in the
-`integration` branch.
-
-If Jenny modifies again her feature branch the same day after the merge
-in `integration`, she can restart the same procedure to merge again the
-feature branch in `integration`. Only the new commits will be considered
-by Git.
 
 Notice that a snapshot of the integration branch is taken every day
 exactly at 21:00 CEST (local time in France: UTC/GMT + 1 hour + Daylight
@@ -316,17 +207,14 @@ quickly merge into in the stable `master` branch.
 
 In order to check previous runs of the testsuite, the Git repository
 will keep a sort of "cyclic backup" of all branches that were tested
-during the last week, as branches:
+during the last week, as branches in the `cgal-dev` repository:
 - `testsuite-Monday`
 - `testsuite-Tuesday`
 - and so on (seven such branches)
 
 ## Merging the feature branch to master
 
-Once a feature branch has been successfully tested
-([went through integration](#integrating-the-feature-branch-and-adding-it-to-the-testsuite)),
-then Jenny can ask her branch to be merged into master by opening a
-[Pull Request](Source-Code-Management-with-Git#pull-request).
+Once a pull-request has been successfully tested in the testsuite, the release management team will merge it in `master` to integrate the new feature or bug-fix.
 
 ## Closing the feature branch
 
@@ -343,9 +231,6 @@ has reached the end of its life-time with the merge into `master`.
 ```
 
 Remarks:
-- If the last command does not work because your version of
-Git does not know `git push --delete`, then you can use the old syntax:
-"`git push cgal-public-dev :Kinetic_arrangement_2-jenny`".
 - Removing the local branch is actually not a requirement. What happens in your own
 repository is your responsibility.
 - Once a branch is merged into
@@ -537,7 +422,7 @@ includes from several checkouts.
 The former feels more dirty and less *gitty*. The latter has the
 problems that commits are expected on the individual feature branches
 and in contrast to `Combined-jenny`. In the following Jenny decides for
-the second way. Her rationale is to submit the features indepently! But
+the second way. Her rationale is to submit the features independently! But
 she is aware of the fact that this is only recommended if her commits
 are rather orthogonal across the branches (e.g. adding GPU support to an
 algebraic kernel in one branch, and implementing a new point location in
