@@ -50,7 +50,7 @@ UP CGAL IN EXACTLY THIS WAY:</span>**
 - Install all dependencies
   - on Arch Linux: `pacman -S cmake qt5 gmp mpfi mpfr boost zlib mesa glu eigen`.
   - on Mac OS X, use brew (`brew install --only-dependencies cgal`) or macports.
-  - on Windows, things are more [delicate](https://www.cgal.org/windows_installation.html). (TODO other link?)
+  - on Windows, things are more [delicate](https://doc.cgal.org/latest/Manual/windows.html).
 - Clone your repository
   - cloning cgal-public-dev: ` git clone git@github.com:CGAL/cgal-public-dev.git`.
   - add read-only branches: ` git remote add cgal git@github.com:CGAL/cgal.git`.
