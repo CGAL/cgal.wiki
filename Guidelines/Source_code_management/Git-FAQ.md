@@ -231,8 +231,8 @@ apply it to all of them.
 
 ## SSH and Tortoise-Git on Windows
 
-When installing git for Windows from github.io
-* tick OpenSSH library
+When installing git for Windows from github.io:
+* Tick OpenSSH library
 * Set `GIT_SSH = TortoisePlink.exe`
 * No need for alias for ssh or scp, instead with cygwin setup install: ssh and ssh-pageant
 * No need for a directory .ssh as the keys are stored in pageant 
