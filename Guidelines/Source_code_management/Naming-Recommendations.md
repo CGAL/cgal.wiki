@@ -32,5 +32,5 @@ not have automatic name-completion. For example, if you are involved in
 the development of several new features developed in different branches,
 you may need to switch between the different branches often. Switching
 between branches is a common routine for you that you would like to
-facilitate. For GIT there exists tab completion of branch names and many
+facilitate. For Git there exists tab completion of branch names and many
 programs with GUIs.
