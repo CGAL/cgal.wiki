@@ -30,9 +30,9 @@ In the following commands of the command-line client of Git (`git` on
 Linux/Mac OS, `git.exe` on Windows cygwin) are given. They naturally
 translate to GUI-guided actions. Intuitive GUIs exists. For instance,
 for **Windows** (TortoiseGit, which is similar to TortoiseSVN, or
-[GitExtensions](http://gitextensions.github.io/), that integrate
-into Visual Studio) and **Mac OSX** (Sourcetree) or **both** (SmartGit)
-- and many others. Feel free to explore the web and choose a GUI to your
+[Git Extensions](http://gitextensions.github.io/), that integrate
+into Visual Studio) and **macOS** (Sourcetree) or **both** (SmartGit)
+and many others. Feel free to explore the web and choose a GUI to your
 preference and wallet (or stay with the command-line client). Cloning,
 branching, committing, merging is equivalent (or even simpler) in GUIs.
 Please refer to tutorials on the web how to install them (e.g. for
