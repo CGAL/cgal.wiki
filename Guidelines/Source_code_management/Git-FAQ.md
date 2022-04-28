@@ -149,7 +149,7 @@ See that page: <https://git.wiki.kernel.org/index.php/Aliases>.
 ## How to search for the commits of a certain author?
 
 ``` {.bash}
- > git log -p --author="Jenny"; 
+ > git log -p --author="Jenny"
 ```
 
 ## My branch is really old. I would like to update it to get latest update from master.
