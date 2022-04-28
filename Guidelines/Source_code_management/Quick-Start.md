@@ -39,8 +39,7 @@ Please refer to tutorials on the web how to install them (e.g. for
 [TortoiseGit](http://robertgreiner.com/2010/02/getting-started-with-git-and-tortoisegit-on-windows/)).
 See also our [FAQ](Git-FAQ#which-clients).
 
-Beyond the following, and for reference reasons, check the
-[http://byte.kde.org/\~zrusin/git/git-cheat-sheet-medium.png Git Cheat Sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png Git Cheat Sheet)
+Beyond the following, and for reference reasons, check the [Git Cheat Sheet](https://techbase.kde.org/images.techbase/thumb/2/2f/Zrusin-git-cheat-sheet-medium.png/994px-Zrusin-git-cheat-sheet-medium.png).
 
 ## Obtain Git repository
 
@@ -71,7 +70,7 @@ Now Jenny is ready to get her own local repository by **cloning** the
 remote repository on our server:
 
 ``` {.bash}
-> git clone -o cgal-public-dev git@github.com:CGAL/cgal-public-dev.git my_cgal_folder  #If you are a CGAL student
+> git clone -o cgal-public-dev git@github.com:CGAL/cgal-public-dev.git my_cgal_folder # If you are a CGAL student
 ```
 
 Master and release branches are not writable by regular developers.
@@ -101,7 +100,7 @@ users: there is a git-bash in the context menu of Git in which you can
 run the script). The hook gives you *early alerts* for commit that will
 be rejected by the central repo when you try to push your changes to it.
 
-With
+With:
 
 ``` {.bash}
 > git branch
@@ -132,17 +131,15 @@ You can add another remote like this:
 > git remote add cgal-public-dev git@github.com:CGAL/cgal-public-dev.git
 # After that
 >  git fetch cgal-public-dev 
-#brings in all branches from the cgal-public-dev repository.
+# brings in all branches from the cgal-public-dev repository.
 >  git branch -a 
-#will show the branches:
+# will show the branches:
   remotes/cgal-public-dev/hooks-for-clients
   remotes/cgal-public-dev/hooks-on-server
   remotes/cgal-public-dev/gsoc2013-XXXX-student
  
-#Starting to work on such a branch works as for branches on "cgal-public-dev" - see the guidelines
+# Starting to work on such a branch works as for branches on "cgal-public-dev" - see the guidelines
   git push cgal-public-dev gsoc2017-XXXX-student
- 
-
 ```
 
 ## Status
@@ -183,7 +180,7 @@ branch and checks it out. It is shorthand for:
 ```
 
 Next, Jenny can alter files and commit changes and check the status
-again with `git status`. Before commiting she uses
+again with `git status`. Before committing, she uses
 
 ``` {.bash}
 > git add [myfiles.hpp]
@@ -204,11 +201,11 @@ tamper-proof signature of your file contents), here
 can be abbreviated with the first chars only (seven is usually
 sufficient to uniquely identify a commit). It is also mentioned to which
 branch Jenny has committed (here "Mesh\_9-jenny"). \* In case you want
-to *abort* the commit, you just don't write a **commit message**!
+to *abort* the commit, you simply do not write any **commit message**!
 
 The next step is synchronize the local changes with the remote location.
 
-In order to avoid wrong pushes to `master` Jenny adds this to her
+In order to avoid wrong pushes to `master`, Jenny adds this to her
 configuration
 
 ``` {.bash}
