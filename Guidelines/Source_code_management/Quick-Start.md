@@ -345,7 +345,7 @@ There are several scenarios: \* the bad commit wasn't pushed yet \* the
 bad commit was already pushed to a remote \* the commit is not really
 that bad, wasn't pushed yet and can be fixed easily
 
-In the first case `git reset --hard HEAD^` resets your repository to the
+In the first case, `git reset --hard HEAD^` resets your repository to the
 commit just before the last one. All changes in the last commit will be
 lost.
 
@@ -353,7 +353,7 @@ In the second case, `git revert commit_name` followed by a `git push` is
 one of the less intrusive options. It will create a new commit that
 reverts the old one.
 
-In the third option `git commit --amend` can be used to modify the
+In the third option, `git commit --amend` can be used to modify the
 current HEAD commit. This is useful if something has been forgotten in
 the last commit.
 
