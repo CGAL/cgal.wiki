@@ -27,7 +27,7 @@ That software is packaged by most Linux distributions:
 
 ## Diff between two releases
 
-SSH first on the machine cgal.geometryfactory.com, and then:
+First, SSH on the machine cgal.geometryfactory.com, and then:
 ```
 /home/lrineau/bin/cgal_diff_results 4.14-I-89 4.14-Ic-48 -ICircular_kernel_3
 ```
