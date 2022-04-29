@@ -16,7 +16,7 @@
 which is used for parallel programming in CGAL. It provides thread
 support, atomic operations, task-based parallelism support, concurrent
 containers and high-level tools (scalable memory allocators, parallel
-sorts, etc.)
+sorts, etc.).
 
 Intel TBB is designed and optimized for task-based programming. Several
 layers are available.
