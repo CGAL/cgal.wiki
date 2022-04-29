@@ -15,11 +15,12 @@
 
 <!--TOC-->
 
-This guide gives a quick introduction to using Git with `CGAL`.
+This guide gives a quick introduction to using Git with CGAL.
 
-Beyond, it is valuable to read more "getting started" information at
-[Git - SVN Crash Course](http://git-scm.com/course/svn.html). There is
-also plenty of nice documentation on the web, e.g. the [Git community
+Beyond, it is valuable to read more "Getting Started" information
+available on [Git's website](https://git-scm.com/doc) such
+as the [Git tutorial](https://git-scm.com/docs/gittutorial).
+There is also plenty of nice documentation on the web, e.g. the [Git community
 Book](http://book.git-scm.com/). Some fundamental concepts are nicely
 explained
 [here](http://eagain.net/articles/git-for-computer-scientists/), and,
