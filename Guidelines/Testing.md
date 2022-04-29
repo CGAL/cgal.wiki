@@ -50,7 +50,7 @@ development platform(s) *before* committing it. The test suite is not
 intended for initial testing of code, and it serves mainly as a way to
 test on additional platforms not available to the developer.
 
-The **test suite helps** the developer(s) of a package to
+The **test suite** helps the developer(s) of a package to
 
 -   detect compilation problems on the various platforms,
 -   detect runtime problems, and
