@@ -301,9 +301,6 @@ into the data directory. New categories can be created if relevant (2D polygons,
 Requirements:
 
 -   The directory structure outlined here must be followed exactly.
--   After adding a new package, some files must be added / updated for
-    the automated testing on Github to function. See the following page:
-    [Travis CI Explained and Check List for a New Package](https://github.com/CGAL/cgal/wiki/Travis-CI-Explained-and-Check-List-for-a-New-Package-[deprecated]).
 
 Recommendations:
 
