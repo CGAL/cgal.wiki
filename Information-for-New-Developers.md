@@ -35,10 +35,9 @@ Once this is done, send an email with your Github ID to [@sloriot](https://githu
 add you to the list of members of the CGAL organization so that you can
 see the private repositories.
 
-**<span style="color:red">Note that each developer with SCM access has
-the power to modify all source files for the time being. This does not
-entitle you to exploit this. You are expected to be very cautious if you
-change anything under the version control system.</span>**
+### Publicizing your membership
+
+Once your Github account has been created, and added by an admin to the CGAL organization, you have to publicize your membership, so that all our Github actions work correctly. Follow [these steps](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership) to do so.
 
 ## Setting up your development environment
 
