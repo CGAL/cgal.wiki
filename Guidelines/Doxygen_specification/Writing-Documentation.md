@@ -632,7 +632,7 @@ generate the documentation in order that it takes the
 
 When mentioning a function you must write an opening and closing
 parenthesis at the end, to increase readability. For example write ``The
-function `convex\_hull_2()` allows to ...``.
+function `convex_hull_2()` allows to ...``.
 
 #### Global function overloads
 
