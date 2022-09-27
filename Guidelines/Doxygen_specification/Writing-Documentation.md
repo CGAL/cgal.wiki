@@ -59,7 +59,7 @@ given in [this section](#new-packages-and-doxygen-configuration).
 
 ### Directory Layout
 
-``` {.cpp}
+```
 Triangulation_2/doc/Triangulation_2/
   CGAL/
     Delaunay_triangulation_2.h
@@ -102,7 +102,7 @@ documentation and source code management (SCM) CGAL packages.
 This file defines general information that is displayed in the Package
 Overview and has to follow a certain structure.
 
-``` {.cpp}
+```c++
 /// \defgroup PkgTriangulation2Ref 2D Triangulation Reference
 /// \defgroup PkgTriangulation2Concepts Concepts
 /// \ingroup PkgTriangulation2Ref
@@ -182,7 +182,7 @@ should be the Doxygen mainpage of the package.
 
 A typical example is (file: `Triangulation_2.txt`):
 
-``` {.cpp}
+```c++
 namespace CGAL { // provide a scope for references inside our text to reduce verbosity
 
 /*!
@@ -237,7 +237,7 @@ The class `Projection_traits_xy_3<K>` is part of the 2D and 3D Linear Geometric 
 The manual can also be split into multiple pages and grouped together
 with the command `\subpage`.
 
-``` {.cpp}
+```c++
 /*!
 \mainpage My Package
 \author Alice and Bob
@@ -287,7 +287,7 @@ page. To reference a figure, use the macro `\cgalFigureRef{ref_id}`.
 This will be replaced by a link with name `Figure i` where `i` is the
 number assigned to the figure in the page.
 
-``` {.cpp}
+```c++
 /*!
 \cgalFigureBegin{pkgiceref,icecream.png}
 This is a nice ice cream.
@@ -303,7 +303,7 @@ you need to directly use html code. The macro
 be put before the html code for the image. The caption must be enclosed
 by `\cgalFigureCaptionBegin{ref_id}` and `\cgalFigureCaptionEnd`.
 
-``` {.cpp}
+```c++
 /*!
 \cgalFigureAnchor{mink_figpgn_offset}
 <center>
@@ -349,7 +349,7 @@ equation without label is not numbered.
 
 The following equation will not be numbered:
 
-``` {.cpp}
+```c++
 /*!
 \f[
 \begin{equation}
@@ -361,7 +361,7 @@ The following equation will not be numbered:
 
 while this one will:
 
-``` {.cpp}
+```c++
 /*!
 In equation \f$ \eqref{eq:sample} \f$, we find the value of an
 interesting integral:
@@ -499,7 +499,7 @@ that this part will begin. Then the macros `\cgalCRPSection{Section}` and
 as bullet lists.
 
 Example:
-``` {.cpp}
+```c++
 /*!
 \cgalClassifedRefPages
 
@@ -534,7 +534,7 @@ Example:
 A few additional macros are provided to make documentation more uniform
 and documenting hassle-free.
 
-``` {.cpp}
+```c++
 namespace CGAL{
 
 /*!
@@ -647,7 +647,7 @@ the suffix `_grp` appended to the function name.
 
 Example:
 
-``` {.cpp}
+```c++
 
 /// \defgroup y_equal_grp CGAL::y_equal()
 /// \ingroup kernel_global_function
@@ -687,7 +687,7 @@ the generated html.
 We further provide macros to express relationships like `\cgalHasModel`
 or `\cgalRefines`.
 
-``` {.cpp}
+```c++
 
 /*!
 \ingroup PkgTriangulation2Concepts
@@ -746,7 +746,7 @@ If you want to expose a different portion of the code to doxygen (to
 hide an implementation detail for example), for convenience the macro
 `DOXYGEN_RUNNING` is defined during doxygen run.
 
-``` {.cpp}
+```c++
 
 #ifndef DOXYGEN_RUNNING
 typedef internal::terrible_name<TINTIN, MILOU> type;
@@ -843,7 +843,7 @@ The following commands should be used in the order presented here.
 
 [Named parameters](https://cgal.geometryfactory.com/CGAL/doc/master/BGL/group__bgl__namedparameters.html) are a mechanism to pass optional arguments to a function, in any order. The documentation of these parameters should be done as follows:
 
-```
+```c++
 /// \tparam NamedParameters a sequence of \ref bgl_namedparameters "Named Parameters"
 ///
 /// \param np an optional sequence of \ref bgl_namedparameters "Named Parameters" among the ones listed below
@@ -869,7 +869,7 @@ void your_function(..., const NamedParameters& np)
 ...
 ```
 For example:
-```
+```c++
 /// \cgalNamedParamsBegin
 ///   \cgalParamNBegin{face_index_map}
 ///     \cgalParamDescription{a property map associating to each face of `pmesh` a unique index between `0` and `num_faces(pmesh) - 1`}
@@ -901,7 +901,7 @@ inside the corresponding section using the macro
 
 In `Documentation/doc/Documentation/packages.txt`:
 
-``` {.cpp}
+```
 ...
 ...
 \package_listing{Envelope_2}
