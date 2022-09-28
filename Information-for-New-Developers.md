@@ -54,7 +54,7 @@ UP CGAL IN EXACTLY THIS WAY:</span>**
 - Clone your repository
   - cloning cgal-public-dev: ` git clone git@github.com:CGAL/cgal-public-dev.git`.
   - add read-only branches: ` git remote add cgal git@github.com:CGAL/cgal.git`.
-- Set `CGAL_DIR` persistently to a directory where you intend to build CGAL
+- Set `CGAL_DIR` persistently to a directory where you placed your clone of CGAL
   - UNIX environment: Add `export CGAL_DIR=path/to/cgal` to `~/.profile` or your shell configuration file. Refer to your systems documentation for more specific information.
 - [Build CGAL from the repository](Branch-Build#using-a-single-version-of-cgal)
 - You should consider setting the CMake [[CGAL_DEV_MODE]] option, while developing CGAL.
