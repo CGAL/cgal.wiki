@@ -3,8 +3,8 @@ If you are trying to use some features of the Classification package, you might 
 The reason for that is that the IO features in Classification require Boost IOStream to be compiled with `bzip2` and `zlib`, and to ensure that it is the case, we check for the existence of `boost_bzip2` and `boost_zlib`, which are `bzip2` and `zlib` built by `boost` during the `boost` Build process. 
 This page intends to explain how to produce those dependencies on Windows.
 
-# BZIP2 et ZLIB
-You will need the sources for `bzip2` et `zlib` before building boost. They can be found at the following places : 
+# BZIP2 and ZLIB
+You will need the sources for `bzip2` and `zlib` before building boost. They can be found at the following places : 
 - https://www.sourceware.org/bzip2/downloads.html
 - https://zlib.net/
 
@@ -20,6 +20,6 @@ The `--with-xxx` arguments list the modules we need for cgal.
 `link=shared` to build shared libs and not static libs
 
 `-s NO_BZIP2=0` and `-s NO_ZLIB=0 ` to not ignore the zlib and bzip2 compilations
-` -s BZIP2_SOURCE="<bzip2_root_dir>"` and `-s ZLIB_SOURCE="<zlib_root_dir>"` the paths to the source directories dowloaded in the previous step.
+` -s BZIP2_SOURCE="<bzip2_root_dir>"` and `-s ZLIB_SOURCE="<zlib_root_dir>"` the paths to the source directories downloaded in the previous step.
 
 This will build zlib and bzip2 from source, and use the result to build boost_io_stream. 
