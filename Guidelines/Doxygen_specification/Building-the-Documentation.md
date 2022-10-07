@@ -5,7 +5,7 @@
   * [doxygen](#doxygen)
     * [Syntax Highlighting](#syntax-highlighting)
   * [MathJax](#mathjax)
-* [Building The Documentation](#building-the-documentation)
+* [Building the Documentation](#building-the-documentation)
   * [Building Only a Single Package](#building-only-a-single-package)
   * [Looking at the Result](#looking-at-the-result)
   * [Html output postprocessing: `html_output_post_processing.py`](#html-output-postprocessing-html_output_post_processingpy)
@@ -14,7 +14,7 @@
   * [Releasing the Documentation](#releasing-the-documentation)
   * [Changing things](#changing-things)
   * [PDF Output](#pdf-output)
-    * [Using Doxygen](#using-doxygen)
+    * [Using doxygen](#using-doxygen)
     * [Alternative (linux,windows)](#alternative-linuxwindows)
 
 <!--TOC-->
@@ -114,7 +114,7 @@ branch is too old. Try: `make Documentation_doc`.
 To build the documentation with Visual Studio, build the `doc` target in
 Visual Studio.
 
-With a self-built Doxygen, or with Doxygen from MacPorts
+With a self-built doxygen, or with doxygen from MacPorts
 (`/opt/local/bin/doxygen`) you will probably need to adjust the CMake
 variable `DOXYGEN_EXECUTABLE` to point to the right location.
 
@@ -183,7 +183,7 @@ to install python dependencies on machine you do not administrate.
 Using PIP
 - Install python
 - pip install libxml 
-- install bibtex via eg miktex
+- install bibtex via e.g. MiKTeX from https://miktex.org/
 - install perl from http://strawberryperl.com/
 
 
@@ -251,7 +251,7 @@ if things are changed.
 Please note that the pdf output is not yet bug-free and largely a work
 in progress.
 
-#### Using Doxygen
+#### Using doxygen
 
 In case you want the PDF output of your package:
 
@@ -268,14 +268,14 @@ in progress.
 
 Another option is to use the html to create a pdf.
 
-Open in a new firefox window the user manual and the classified ref man.
+Open in a new Firefox window the user manual and the classified ref man.
 Open in different tabs, all the pages you want to print.
 
-You can then use the [firefox extension "Print pages to PDF"](https://addons.mozilla.org/fr/firefox/addon/print-pages-to-pdf/)
-to print all the tabs into one pdf. In the preferences of that firefox
+You can then use the [Firefox extension "Print pages to PDF"](https://addons.mozilla.org/fr/firefox/addon/print-pages-to-pdf/)
+to print all the tabs into one pdf. In the preferences of that Firefox
 extension, make sure that the checkbox `PrintMedia` of the [tab `Pdf (webpage)->Styling`](http://printpdf.pf-control.de/index.php/en/styling/articles/styleing-preferences.html)
 is checked. That option instructs the extension to print using the CSS
-style dedicated to "print" media (in Doxygen, that tweaks several
+style dedicated to "print" media (in doxygen, that tweaks several
 things, and particularly the navigation box is hidden).
 
 An example of the result can be found
@@ -285,8 +285,8 @@ An example of the result can be found
     -   There are issues with missing MathJax formulas on some machines
         and we have not figured the reason for this yet.
     -   Solution 1: disable MathJax globally or in your package. Just
-        modifying `PackageName/doc/PackageName/Doxyfile.in`, i.e.,
-        adding line
+        modifying `PackageName/doc/PackageName/Doxyfile.in`, i.e.
+        adding the line
 ```
 Don't commit this change
 USE_MATHJAX = NO

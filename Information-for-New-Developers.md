@@ -32,13 +32,13 @@ Once your mentor has introduced you on the [CGAL Editorial Board mailing list](M
 -   Configure notifications at
     <https://github.com/settings/notifications>.
 
-Once this is done, send an email with your Github ID to [@sloriot](https://github.com/sloriot), who will
+Once this is done, send an email with your GitHub ID to [@sloriot](https://github.com/sloriot), who will
 add you to the list of members of the CGAL organization so that you can
 see the private repositories.
 
 ### Publicizing your membership
 
-Once your Github account has been created, and added by an admin to the CGAL organization, you have to publicize your membership, so that all our Github actions work correctly. Follow [these steps](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership) to do so.
+Once your GitHub account has been created, and added by an admin to the CGAL organization, you have to publicize your membership, so that all our GitHub actions work correctly. Follow [these steps](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-membership-in-organizations/publicizing-or-hiding-organization-membership) to do so.
 
 ## Setting up your development environment
 

@@ -13,7 +13,7 @@
   * [Command line options for the initial set up](#command-line-options-for-the-initial-set-up)
   * [Sending results](#sending-results)
   * [List of miscellaneous configurable variables](#list-of-miscellaneous-configurable-variables)
-  * [Testing with Visual Studio on cygwin](#testing-with-visual-studio-on-cygwin)
+  * [Testing with Visual Studio on Cygwin](#testing-with-visual-studio-on-cygwin)
 * [`add_toc_to_github_wiki_page.py`](#add_toc_to_github_wiki_pagepy)
 * [Setup a testsuite with ctest](#setup-a-testsuite-with-ctest)
     * [The .autocgalrc file](#the-autocgalrc-file)
@@ -562,7 +562,7 @@ otherwise the value should be `' '`.
 `wget` and `ftp`. Set it to `y` to use `curl`.
 
 `FTP_OPTS` specifies the options for `ftp`. On Linux systems it should
-be `-p -v -n` (the default), on cygwin it should be `-v -n`.
+be `-p -v -n` (the default), on Cygwin it should be `-v -n`.
 
 `NICE_OPTIONS` specifies the command line options to pass to the `nice`
 command, which is used to prevent the test-suite from keeping all CPU
@@ -570,13 +570,13 @@ time for itself. The default value is `' '-19' '`.
 
 `ULIMIT_OPTIONS` specifies the command line options to pass to the
 `ulimit` command, which is used to prevent the test-suite from using
-various system ressources. It can be used to help killing looping
+various system resources. It can be used to help killing looping
 programs. For example, specifying `-c 0 -t 10800 -v 2000000` will
 prevent the creation of dumped core files, will stop processes after 3
 hours, and will kill them if they reach 2GB of memory. The default value
 is empty (no limit).
 
-### Testing with Visual Studio on cygwin
+### Testing with Visual Studio on Cygwin
 
 In order to test with Visual Studio you need to use Cygwin and set up
 the environment for the command line compiler.
@@ -610,15 +610,15 @@ considered:
 
 The variables `INCLUDE, LIB` and `LIBPATH` will be used by the Visual
 C++ compiler *directly*, that is, without the path translation that
-cygwin usually performs. Thus, the values for these variables must be a
+Cygwin usually performs. Thus, the values for these variables must be a
 verbatim copy of the values defined in the `vcvars32.bat` of your
 Visual Studio installation.
 
-On the other hand, the `PATH` variable will be used by cygwin itself to
+On the other hand, the `PATH` variable will be used by Cygwin itself to
 locate the components of the command line tools (cl.exe, link.exe,
 etc.), thus, each Windows path specified in the PATH definition on
 `vcvars32.bat` must be converted to a POSIX path and properly appended
-to the cygwin PATH variable.
+to the Cygwin PATH variable.
 
 Below is a sample 'setup' script for Visual C++ 9.0:
 ```
@@ -771,7 +771,7 @@ In it, you can set the values for the interesting CMake variables with this synt
 ```
 SET(variable value CACHE type "")
 ```
-This file is used to populate the cache (`CMakeCache.txt`). Note that you should leave the content of `CMAKE_CXX_FLAGS_DEBUG` empty for a Release platform, or `CMAKE_CXX_FLAGS_Release` for a Debug platform, to prevent false information to end up in the testusite page.
+This file is used to populate the cache (`CMakeCache.txt`). Note that you should leave the content of `CMAKE_CXX_FLAGS_DEBUG` empty for a Release platform, or `CMAKE_CXX_FLAGS_Release` for a Debug platform, to prevent false information to end up in the testsuite page.
 
 `file` is the absolute path to the cmake initialization file containing all cmake information. Note that it needs to be exported.
 example:
@@ -801,7 +801,7 @@ set(CGAL_DISABLE_GMP ON CACHE BOOL "")
 
 set(WITH_LEDA ON CACHE BOOL "")
 set(LEDA_INCLUDE_DIR /deps/include CACHE STRING "")
-set(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STING "")
+set(LEDA_LIBRARIES /deps/lib/libleda_numbers.so CACHE STRING "")
 ```
 
 On Windows, in the `REFERENCE_PLATFORMS_DIR`, you can also have a directory per platform, named `${PLATFORM}`, containing a setup file, defining the environment of the platform, including the export of the `PATH` variable, making all the needed dlls available. This setup file **must** define the variable `CONFIG_TYPE` and export it. This variable can be `Release` or `Debug`, and is used in the script `autotest_cgal_with_ctest` to correctly run ctest.
@@ -822,7 +822,7 @@ This is only used if the option `-g` is given to `autotest_cgal_with_ctest`.
 #### The ssh directory (remote testsuites)
 This directory is only used for remote testsuites. It should contain a copy of all the ssh keys you need to contact the host that will run the tests and the upload destination, the associated `known_hosts`, and a `config` file to configure which key should be used for which host.
 
-**Tip**: to get the known host, you can modify the docker run call in `autotest_cgal_with_ctest` by adding -i and /bin/bash to access the configured docker container, connect by ssh to each of the mentionned hosts, and once all of them has been added to the known hosts, you can call
+**Tip**: to get the known host, you can modify the docker run call in `autotest_cgal_with_ctest` by adding -i and /bin/bash to access the configured docker container, connect by ssh to each of the mentioned hosts, and once all of them has been added to the known hosts, you can call
 ```
 cp ~/.ssh/known_hosts /tmp_ssh
 ```

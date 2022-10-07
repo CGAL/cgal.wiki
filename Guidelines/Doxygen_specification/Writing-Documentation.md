@@ -1,7 +1,7 @@
 <!--TOC-->
 
 # Table of Contents
-* [Writing Doxygen documentation in CGAL](#writing-doxygen-documentation-in-cgal)
+* [Writing doxygen documentation in CGAL](#writing-doxygen-documentation-in-cgal)
   * [Directory Layout](#directory-layout)
   * [PackageDescription.txt](#packagedescriptiontxt)
   * [User Manuals](#user-manuals)
@@ -23,7 +23,7 @@
     * [Classified Reference Manual (used in PackageDescription.txt)](#classified-reference-manual-used-in-packagedescriptiontxt)
     * [Named Parameters](#named-parameters-macros)
     * [Miscellaneous Macros](#miscellaneous-macros)
-  * [New Packages and Doxygen Configuration](#new-packages-and-doxygen-configuration)
+  * [New Packages and doxygen Configuration](#new-packages-and-doxygen-configuration)
     * [Package Overview](#package-overview)
     * [Doxyfile.in](#doxyfilein)
       * [Doxyfile.in defaults](#doxyfilein-defaults)
@@ -35,7 +35,7 @@
 
 <!--TOC-->
 
-## Writing Doxygen documentation in CGAL
+## Writing doxygen documentation in CGAL
 
 Doxygen is a documentation tool that allows to put documentation in C++
 comments in the source code. This can either be the real or fake header
@@ -70,7 +70,7 @@ Triangulation_2/doc/Triangulation_2/
   PackageDescription.txt        // the package overview
   Triangulation_2.txt           // the user manual
   examples.txt
-  Doxyfile.in                   // the Doxygen configuration
+  Doxyfile.in                   // the doxygen configuration
   dependencies                  // a file listing the dependencies
 ```
 
@@ -178,7 +178,7 @@ hierarchy in one place.
 
 The set-up allows a fully free form doxygen documentation. To keep with
 the general style in CGAL some rules should be followed. The User Manual
-should be the Doxygen mainpage of the package.
+should be the doxygen mainpage of the package.
 
 A typical example is (file: `Triangulation_2.txt`):
 
@@ -740,7 +740,7 @@ with their namespace for `\cgalHasModel`.
 If you have some functions that are public but you do not want them to
 appear in the reference manual, the way [recommended by
 doxygen](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcond)
-to ignore parts of a file is to surround the a bloc with `/// \cond SKIP_IN_MANUAL` and `/// \endcond`.
+to ignore parts of a file is to surround the a block with `/// \cond SKIP_IN_MANUAL` and `/// \endcond`.
 
 If you want to expose a different portion of the code to doxygen (to
 hide an implementation detail for example), for convenience the macro
@@ -891,7 +891,7 @@ For example:
 - `\cgalModifEnd` : End of a paragraph modified.
 - `\cgalReleaseNumber` : The release version (available only in the `Documentation` package)
 
-### New Packages and Doxygen Configuration
+### New Packages and doxygen Configuration
 
 #### Package Overview
 
@@ -922,7 +922,7 @@ In `Documentation/doc/Documentation/packages.txt`:
 
 #### Doxyfile.in
 
-The Doxygen configurations of each package are maintained in the file
+The doxygen configurations of each package are maintained in the file
 `My_package/doc/My_package/Doxyfile.in`. This provides a common
 configuration base for all packages and enables to tweak the output to
 the package requirements.
@@ -1063,7 +1063,7 @@ versions highlighted ("diff") can be done using latexdiff. However,
 latexdiff finds "false positive" differences in the links (because link
 "target" names contain a different unique ID each time); this can be
 solved setting PDF\_HYPERLINKS to NO in the Doxyfile, at the expense of
-loosing the links.
+losing the links.
 
 For some problems with the current output, please see here
 **[Standalone Problems](Standalone-Problems)**

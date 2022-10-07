@@ -112,5 +112,5 @@ INPUT += ${CGAL_PACKAGE_INCLUDE_DIR}/CGAL/boost/graph/Euler_operations.h \
 
 As described in the
 [Coding](Developing-Features-with-Git#coding)
-section, use the Doxygen macro `\deprecated` to deprecate a class. The
+section, use the doxygen macro `\deprecated` to deprecate a class. The
 deprecation should be done consistently in the source code file.

@@ -262,7 +262,7 @@ where `<demodir>` is a name that corresponds (at least in part) to the
 package for which it is a demo.
 
 The file `README` should contain information about what the program
-does, and how to compile it (i.e., what graphical libraries are needed,
+does, and how to compile it (i.e. what graphical libraries are needed,
 etc...). Note that, in contrast to example and test programs, demo
 programs more often need to submit a `CMakeLists.txt` since different
 demos will require different libraries and thus the `CMakeLists.txt` for

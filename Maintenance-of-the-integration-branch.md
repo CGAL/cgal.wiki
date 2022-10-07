@@ -4,7 +4,7 @@
 * [The script `hub`](#the-script-hub)
 * [Diff between two releases](#diff-between-two-releases)
 * [Merges in `integration`](#merges-in-integration)
-  * [Use Github labels with `list_pull_requests.py`](#use-github-labels-with-list_pull_requestspy)
+  * [Use GitHub labels with `list_pull_requests.py`](#use-github-labels-with-list_pull_requestspy)
 * [Use the script `git-show-content`](#use-the-script-git-show-content)
 
 <!--TOC-->
@@ -54,7 +54,7 @@ hub merge https://github.com/CGAL/cgal/pull/3368
 # ...
 ```
 
-### Use Github labels with `list_pull_requests.py`
+### Use GitHub labels with `list_pull_requests.py`
 
 The script `./Scripts/developer_scripts/list_pull_requests.py` is a Python script (compatible with Python 2.7 and Python 3.x).
 
@@ -68,7 +68,7 @@ https://github.com/CGAL/cgal/pull/3437
 https://github.com/CGAL/cgal/pull/3323
 https://github.com/CGAL/cgal/pull/3293
 ```
-to list all pull-requests that have a given github label, passed as the argument. The optional argument `--unmerged` only lists the pull-request with the label *that are not already merged in the current branch*.
+to list all pull-requests that have a given GitHub label, passed as the argument. The optional argument `--unmerged` only lists the pull-request with the label *that are not already merged in the current branch*.
 
 Usage:
 ```shell

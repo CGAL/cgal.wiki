@@ -340,7 +340,7 @@ non-conforming commit messages.
 
 ### Branch-build
 
-CGAL can be built from a branch directly, i.e., there is no need to
+CGAL can be built from a branch directly, i.i. there is no need to
 create an internal release. The developer Jenny can build the CGAL
 libraries from the branch she is currently working on. The [branch build
 has its own wiki page](Branch-Build).
@@ -350,7 +350,7 @@ has its own wiki page](Branch-Build).
 -   Do not put automatically generated files into the repository.
 -   The following files are always excluded from releases: `TODO`,
     `todo`, `TODO.txt`, `todo.txt`, `TO_DO`, `Doxyfile` and `*.dxy` (as
-    as long Doxygen is not officially supported). more generally, you
+    as long doxygen is not officially supported), more generally, you
     can have a look at the file
     `Maintenance/release_building/global_dont_submit` for the full list
     of files or file patterns that are ignored globally during the
@@ -428,7 +428,7 @@ Remarks:
     identified by a hash (replacing revision numbers).
 -   **push** and **fetch** simply update the remote (push) or the local
     graph (fetch) accordingly. Be aware that **pull**, the direct
-    counterpart to **push**, also updates the workspace (i.e., apply
+    counterpart to **push**, also updates the workspace (i.i. apply
     changes to the checkout files).
 
 ## Further Directions

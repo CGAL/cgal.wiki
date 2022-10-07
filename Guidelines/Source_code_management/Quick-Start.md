@@ -28,7 +28,7 @@ about Git and Tortoise Git [there (nice course notes, in
 french)](http://marc.chevaldonne.free.fr/ens_rech/Csharp_XML_GI_2010_2011_files/Quick%20Guide%20Git%20TortoiseGit.pdf).
 
 In the following commands of the command-line client of Git (`git` on
-Linux/Mac OS, `git.exe` on Windows cygwin) are given. They naturally
+Linux/Mac OS, `git.exe` on Windows Cygwin) are given. They naturally
 translate to GUI-guided actions. Intuitive GUIs exists. For instance,
 for **Windows** (TortoiseGit, which is similar to TortoiseSVN, or
 [Git Extensions](http://gitextensions.github.io/), that integrate
@@ -99,7 +99,7 @@ At this point we also *strongly recommend* to run
 which installs a pre-commit hook to Jenny's local repository (Windows
 users: there is a git-bash in the context menu of Git in which you can
 run the script). The hook gives you *early alerts* for commit that will
-be rejected by the central repo when you try to push your changes to it.
+be rejected by the central repository when you try to push your changes to it.
 
 With:
 
@@ -368,7 +368,7 @@ remote.
  # if empty, everything is pushed 
 ```
 
-Similarily,
+Similarly,
 
 ``` {.bash}
  > git log --branches --not --remotes 

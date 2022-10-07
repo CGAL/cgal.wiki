@@ -15,6 +15,6 @@ services:
 -   <https://cgal.geometryfactory.com/CGAL/testsuite/>: the
     testsuite results collection pages,
 -   <https://cgal.geometryfactory.com/CGAL/Manual_doxygen_test/>:
-    the manual testsuite, using Doxygen,
+    the manual testsuite, using doxygen,
 -   <https://cgal.geometryfactory.com/CGAL/Members/wiki/>: the internal developer
     wiki.

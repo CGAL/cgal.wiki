@@ -8,7 +8,7 @@ Wednesday 5 September 2018, during the evening, there was a sort of brainstormin
 [`CloudCompare`]: https://www.danielgm.net/cc/
 
 So, there was that brain storming about the naming of the application, and here are the proposals:
-  - Cicada (in French a cicada is named Cigale, that is prononced like C-gal) 
+  - Cicada (in French a cicada is named Cigale, that is pronounced like C-gal) 
   - Sakado (as a bad joke)
   - Cgala / Cigala
   - Cgalery / CGALery
@@ -21,15 +21,15 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 
 # Discussion
 ## Cicada 
-* :ok: The prononciation is all right in English, and various European languages.
+* :ok: The pronunciation is all right in English, and various European languages.
 * :ok: No trademark issue.
 * :heavy_minus_sign: cicada.org is squatted.
 
 ## Sakado
-* :x: Let's forget that one! It was a pun after cicada, because their prononciations are similar but with different vowels.
+* :x: Let's forget that one! It was a pun after cicada, because their pronunciations are similar but with different vowels.
 
 ## Cgala
-* :ok:               Again a pun, around the pronciation of CGAL as C-gal, but that pun is acceptable.
+* :ok:               Again a pun, around the pronunciation of CGAL as C-gal, but that pun is acceptable.
 * :heavy_minus_sign: There is company named [CGALA] in France.
 
 [CGALA]: https://www.cgala.fr/
@@ -39,7 +39,7 @@ See also [Other proposals after the first brainstorm (below)](#other-proposals-a
 * :heavy_minus_sign: The name is used for various things. See [on Google](https://www.google.fr/search?q=cgalery).
 
 ## CGAL Studio
-* :ok: The name says what it is. It sounds professinal, maybe too professinal for the current state of the application.
+* :ok: The name says what it is. It sounds professional, maybe too professional for the current state of the application.
 
 ## Geomethree / geome3
 * A pun, acceptable.

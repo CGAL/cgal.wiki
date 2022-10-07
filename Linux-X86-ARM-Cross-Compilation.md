@@ -2,7 +2,7 @@
 
 # Table of Contents
 * [Requirements](#requirements)
-* [Getting the Compilator tools](#getting-the-compilator-tools)
+* [Getting the Compilation tools](#getting-the-compilation-tools)
 * [Building GMP](#building-gmp)
 * [Building MPFR](#building-mpfr)
 * [Building Boost (Optional)](#building-boost-optional)
@@ -32,12 +32,12 @@
 [MPFR sources]: http://www.mpfr.org/mpfr-current/#download
 [CGAL sources]: https://www.cgal.org/download/last
 
-## Getting the Compilator tools
+## Getting the Compilation tools
 The first step for cross-compiling a library to arm is to get the right tools for it:
 ```bash
 > sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ```
-Those are the c and c++ compilators that will take care of the cross-compilation to a 32bit arm platform.
+Those are the C and C++ compilers that will take care of the cross-compilation to a 32bit arm platform.
 
 For 64bit:
 
@@ -48,7 +48,7 @@ For 64bit:
 In the rest of this walkthrough, we will use the 32bit tools. For 64bit do the exact same thing but replacing `arm-linux-gnueabihf` with `aarch64-linux-gnu`.
 
 ## Building GMP
-In the GMP sources dir, do the following:
+In the GMP sources directory, do the following:
 ```bash
 > CC=/usr/bin/arm-linux-gnueabihf-gcc ./configure --prefix=${GMP_PATH} --enable-shared --host=${TARGET_TRIPLET}
 
@@ -63,7 +63,7 @@ In the GMP sources dir, do the following:
 
 ## Building MPFR
 This is very similar to building GMP. 
-In the MPFR sources dir, do the following:
+In the MPFR sources directory, do the following:
 
 ```bash
 > CC=/usr/bin/arm-linux-gnueabihf-gcc ./configure --prefix=${MPFR_PATH} --enable-shared --host=${TARGET_TRIPLET} --with-gmp=${GMP_PATH}
@@ -112,7 +112,7 @@ Once we have this, we call cmake:
 CGAL is now ready to be used with an arm application. 
 
 Notes:
-- If you ommit `-DCGAL_test_cpp_version_RUN_RES__TRYRUN_OUTPUT=201103L`, you will have to run cmake twice..
+- If you omit `-DCGAL_test_cpp_version_RUN_RES__TRYRUN_OUTPUT=201103L`, you will have to run cmake twice..
 - The options `-DCMAKE_CXX_FLAGS=-std=c++11 -DCGAL_test_cpp_version_RUN_RES=0 -DCGAL_test_cpp_version_RUN_RES__TRYRUN_OUTPUT=201103L` allow to use the C++11 standard. When CGAL is compiled with a C++11 compiler, the library Boost.Thread is no longer required, and Boost libraries can be used header-only. There is one exception: `CGAL_Core` still requires Boost.Thread. That is why we use the cmake option `-DWITH_CGAL_Core=FALSE`, to disable `CGAL_Core`. If you need `CGAL_Core`, then you will have to cross-compile Boost, and then set the appropriate CMake variables. Some packages have more dependencies. If you wish to use them, you will have to cross-compile them too.
 
 ## Setting up a testsuite

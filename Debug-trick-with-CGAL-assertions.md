@@ -17,7 +17,7 @@ I write:
 
 ``` c++
     if(!(n==0 || dleft_frac >= float_prior(float_prior(1.)))) {
-      // do somehing,
+      // do something,
       // print A LOT of information on std::cerr,
       // dump the input triangulation into a file,
       // ...
@@ -26,7 +26,7 @@ I write:
 
 ```
 
-But that modification can only be temporay, and I cannot commit it into CGAL because the `if(..)` would be evaluated even with CGAL_NDEBUG defined. And thus I have to rewrite it again if the same assertion triggers again on a different data set!
+But that modification can only be temporary, and I cannot commit it into CGAL because the `if(..)` would be evaluated even with CGAL_NDEBUG defined. And thus I have to rewrite it again if the same assertion triggers again on a different data set!
 
 Note that the expansion of `CGAL_assertion(expr);` is similar to:
 
@@ -54,7 +54,7 @@ that expands to:
     }
 ```
 
-The fourth parameter of CGAL::assertion_fail is a plain string, with the default value "". That string is by default displayed in the `what()` message of the thrown exception.
+The fourth parameter of `CGAL::assertion_fail` is a plain string, with the default value "". That string is by default displayed in the `what()` message of the thrown exception.
 
 The trick is:
 
@@ -72,7 +72,7 @@ The trick is that we can call almost any function/functor, in a sequence using t
     CGAL_assertion( n==0, (dump_triangulation(tr), dump_point(point_a), ""))
 ```
 
-to call also `dump_point(point_a)`. And actually the most convient way is to use lambda expressions, for example in this code:
+to call also `dump_point(point_a)`. And actually the most convenient way is to use lambda expressions, for example in this code:
 
 ```c++
     if(it == (points_.end() - 2)) {

@@ -6,9 +6,9 @@ In cmake, since version 3.16, precompiled headers are created using the function
 
 It is also possible, under certain circumstances, to use precompiled headers declared for other targets.
 To do so, the same function is used, but is given the option `REUSE_FROM` and another target, which is already using PCH, that will be shared with `target`.  
-Note that this requires both targets to share the same set of compiler options, compiler flags and compiler definitions, which is undoubtly **a heavy restriction**.  
+Note that this requires both targets to share the same set of compiler options, compiler flags and compiler definitions, which is undoubtedly **a heavy restriction**.  
 Moreover, in usage with Qt moc system, a bug prevents the rcc, uic and moc commands to be ran on sources of a target that uses PCH the first time cmake is called. It means cmake must be called twice for it to work, but fortunately this bug has been fixed in version 3.18.  
-For more informations, please visit the documentation of cmake ragarding this function :
+For more information, please visit the documentation of cmake regarding this function:
 https://cmake.org/cmake/help/v3.16/command/target_precompile_headers.html
 
 # Examples

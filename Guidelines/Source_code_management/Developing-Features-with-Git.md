@@ -173,7 +173,7 @@ Then Jenny can ask her branch to be merged into master by opening a
 [Pull Request](Source-Code-Management-with-Git#pull-request). Once the pull-request passes the continuous integration tests (see [below](#continuous-integration)), the release management team will eventually select the pull-request to be tested in the testsuite, by merging it in the [`integration` branch](#integration-branch) from the `cgal-dev` repository.
 
 ### Continuous Integration
-Github uses a continuous integration process to swiftly notice errors in a pull request
+GitHub uses a continuous integration process to swiftly notice errors in a pull request
 without having to wait for the nightly batch. This process requires a few related files to
 be set up correctly, especially when introducing a new package. Read more on the following
 wiki page: [Travis CI Explained and Check List for a New Package](Travis-CI-Explained-and-Check-List-for-a-New-Package-[deprecated])

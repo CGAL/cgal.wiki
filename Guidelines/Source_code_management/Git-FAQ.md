@@ -106,7 +106,7 @@ A third parameter can be used to name the branch you want to checkout.
 
 **Note for Windows users:** `git-new-workdir` needs symbolic links. Do
 not try to use it on Windows unless you only use git.exe from Cygwin.
-Git.exe from msysgit or Tortoize will not work with such a working
+Git.exe from msysgit or Tortoise will not work with such a working
 directory.
 
 We also discuss (for advanced users) [how to combine several orthogonal features in one branch](Developing-Features-with-Git#developing-and-committing-to-several-orthogonal-feature-branches).
@@ -234,5 +234,5 @@ apply it to all of them.
 When installing git for Windows from github.io:
 * Tick OpenSSH library
 * Set `GIT_SSH = TortoisePlink.exe`
-* No need for alias for ssh or scp, instead with cygwin setup install: ssh and ssh-pageant
+* No need for alias for ssh or scp, instead with Cygwin setup install: ssh and ssh-pageant
 * No need for a directory .ssh as the keys are stored in pageant 

@@ -158,7 +158,7 @@ and finally
 -   Install Ruby
     -   Linux: check your package manager
     -   Windows
-        -   Note: you should run everything in cmd.exe and not a cygwin
+        -   Note: you should run everything in cmd.exe and not a Cygwin
             shell.
         -   go to <http://rubyinstaller.org/downloads/> and download
             RubyInstaller 2.0.0 and the appropriate Development Kit

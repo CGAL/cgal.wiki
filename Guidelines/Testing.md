@@ -39,7 +39,7 @@
 ## Introduction
 
 The CGAL test suite is a way to test the compilation and execution of
-CGAL programs automatically (i.e., without user interaction) on a number
+CGAL programs automatically (i.e. without user interaction) on a number
 of different platforms. A platform in this context refers to a
 combination of an operating system, a compiler, and a set of flags
 provided in the compilation command-line. Examples of the latter are
@@ -70,7 +70,7 @@ The **test suite** helps the developer(s) of a package to
     section](#Using_the_code_coverage_tool_gcov) for a
     description of a tool you can use to test code coverage).
 -   Use more than one instantiation of templated functions or classes.
--   A lot of classes in CGAL can be parametrized by traits classes, so
+-   A lot of classes in CGAL can be parameterized by traits classes, so
     that they are usable with different kernels. In such cases more than
     one kernel should be used for testing.
 -   Recall that the CGAL checks, such as `CGAL_precondition` and
@@ -136,7 +136,7 @@ contains input files for the test programs.
 
 ### `*.cin` files
 
-If a test program program.cpp requires input from standard input (i.e.,
+If a test program program.cpp requires input from standard input (i.e.
 cin), you should put a file called program.cin in the test directory.
 The test suite will then execute the program using the command
 `./program < program.cin`
@@ -144,7 +144,7 @@ The test suite will then execute the program using the command
 ### `*.cmd` files
 
 If a test program program.cpp requires input from the command line
-(i.e., `-f` `*.off` ), you should put a file called program.cmd in the test
+(i.e. `-f` `*.off` ), you should put a file called program.cmd in the test
 directory. For each line in `program.cmd`, the testsuite will then
 execute the program with the full line as arguments.
 
@@ -423,7 +423,7 @@ We can see that:
 
 ## Checking Headers
 
-travis compiles each header separarately that is referenced in the manual.
+travis compiles each header separately that is referenced in the manual.
 This checks that each header makes all necessary `#include`.
 
 In order to perform the check locally you need g++ or clang, and you have
@@ -513,7 +513,7 @@ The testsuite will generate the following output files:
     every program that was tested on platform <platform> in the test
     directory <testdir>. The first line tells if the compilation was
     successful and the second line tells if the execution was successful
-    (i.e., the program returned the value 0) (see Section [`test`](Directory-Structure-for-Packages#test-subdirectory)
+    (i.e. the program returned the value 0) (see Section [`test`](Directory-Structure-for-Packages#test-subdirectory)
     for more details).
 -   `<testdir>/ProgramOutput.<program>.<platform>` This file contains the
     console output from the test program `<program.cpp>` run on platform

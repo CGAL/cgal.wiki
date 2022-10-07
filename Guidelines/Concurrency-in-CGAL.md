@@ -118,7 +118,7 @@ Remarks:
 -   External users using headers with concurrency-enabled code also have
     to ensure to give the right parameters to the compiler.
 -   In case we go for CTest, tests there can have properties: PROCESSORS
-    and RUN\_SERIAL, which should be set when testing parallized code.
+    and RUN\_SERIAL, which should be set when testing parallelized code.
 
 ## Which mechanism to enable or disable parallelism
 
@@ -246,7 +246,7 @@ Parallel\_tag, he must provide one specialization by tag.
 
 **Using is\_convertible**
 
-Note that it makes it possible to have some inheritage amongst tags.
+Note that it makes it possible to have some inheritance amongst tags.
 
 ``` {.cpp}
   // Default: sequential

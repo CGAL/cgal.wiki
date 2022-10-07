@@ -78,6 +78,6 @@ Then define a macro for all packages you think you are using:
 ```
 #define CGAL_AABB_TREE_COMMERCIAL_LICENSE  20140101
 ```
-The name of the macro is `CGAL_`+short name of the package uppercased+`_COMMERCIAL_LICENSE`.
+The name of the macro is `CGAL_`+short name of the package in uppercase+`_COMMERCIAL_LICENSE`.
 The number following corresponds to the release date for which you have a
 commercial license.

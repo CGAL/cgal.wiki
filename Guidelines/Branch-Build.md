@@ -34,7 +34,7 @@ Makefiles with CMake; however other generators are supported by CMake,
 too. In general, it is also advised to be familiar with the
 [distribution build procedure](https://doc.cgal.org/latest/Manual/installation.html),
 as the branch-build only selects another path to the main
-`CMakeLists.txt` file (i.e., picks it "from a branch" instead of "from a
+`CMakeLists.txt` file (i.e. picks it "from a branch" instead of "from a
 distribution").
 
 ## Example
@@ -133,7 +133,7 @@ such cases the environment variable <CGAL_DIR>, which points to the
 build target directory, is set once and never changes.
 
 Assume that Jenny would like to build CGAL from her local
-repositorylocated at `/path/to/my/cgal_repository` and place the result
+repository located at `/path/to/my/cgal_repository` and place the result
 of the build in `~/CGAL/build`. She issue the following commands:
 
 ``` {.bash}
@@ -224,6 +224,6 @@ library-objects and header files from the branch to a predefined
 directory, `CMAKE_INSTALLATION_PREFIX`. Then, if you want to use the
 installed version, you need to set
 `$CGAL_DIR=$CMAKE_INSTALLATION_PREFIX` accordingly, thereby detaching
-the installed files from the branch and loosing the connection to the
+the installed files from the branch and losing the connection to the
 source-code management system. For most purposes there is no need to
 install CGAL.

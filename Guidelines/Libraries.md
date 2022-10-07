@@ -101,7 +101,7 @@ build_cgal_library(CGAL_Parallel CGALParallel "")
 
 The macro `build_cgal_library` declares a new library to CMake, using
 `add_library`. It does extra work for name-mangling support on Windows,
-and sets the VERSION and SOVERSION properties of the library. Here are
+and sets the `VERSION` and `SOVERSION` properties of the library. Here are
 the arguments of the macro:
 
 -   The first argument is the name of the library.

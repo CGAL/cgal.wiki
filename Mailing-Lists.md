@@ -28,7 +28,7 @@ admins: sebastien.loriot@cgal.org and monique.teillaud@cgal.org
 
 -   [cgal-dev-commits](https://sympa.inria.fr/sympa/info/cgal-dev-commits):
     commits/pushes to the [cgal-dev](https://github.com/CGAL/cgal-dev)
-    private repo AND the
+    private repository AND the
     [cgal-public-dev](https://github.com/CGAL/cgal-public-dev) public
     repository.
 

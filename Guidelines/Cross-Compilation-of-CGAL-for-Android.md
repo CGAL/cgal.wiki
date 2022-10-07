@@ -47,7 +47,7 @@ A python script is given to do so:
 This will generate all the files you need in `${TOOLCHAIN_PATH}`.
 
 ## Building GMP
-We will now build a version of GMP for Android, using the precedently generated toolchain.
+We will now build a version of GMP for Android, using the previously generated toolchain.
 In the GMP sources dir, do the following:
 ```bash
 > export CC=${TOOLCHAIN_PATH}/bin/clang
@@ -110,7 +110,7 @@ Notes:
 
 ## Build an Example
 
-Since Android 5.0 (API level 21), an executable needs to be PIE (Position independant executable) to work. To make your executable PIE, you need to add `-fPIE` to the CXX flags, and `-fPIE -pie` to the linker flags
+Since Android 5.0 (API level 21), an executable needs to be PIE (Position independent executable) to work. To make your executable PIE, you need to add `-fPIE` to the CXX flags, and `-fPIE -pie` to the linker flags
 
 ```bash
 > cmake -DCMAKE_CXX_FLAGS="-std=c++11 -fPIE" -DCMAKE_EXE_LINKER_FLAGS="-fPIE -pie" .
