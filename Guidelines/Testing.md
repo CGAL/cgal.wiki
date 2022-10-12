@@ -638,7 +638,7 @@ object files and executables (usually by using the command
 
 Additionally to local testing, the compilation and the execution of CGAL
 programs are also independently and automatically tested
-- when a pull request is opened, using [Travis](https://travis-ci.org/);
+- when a pull request is opened, using [Travis](https://www.travis-ci.com/);
 - every day, using nightly builds.
 
 ### Travis Continuous Integration

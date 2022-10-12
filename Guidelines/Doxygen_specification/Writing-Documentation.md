@@ -91,7 +91,7 @@ documentation and source code management (SCM) CGAL packages.
     -   `fig` contains all figures used in the package
     -   `examples.txt` contains the list of all examples of the package.
         Using the `\example` command
-        [1](http://www.stack.nl/~dimitri/doxygen/commands.html#cmdexample),
+        [1](https://www.doxygen.nl/manual/commands.html#cmdexample),
         this generates a list of all examples in the package and all
         examples used in the manual (through `\cgalExample{1}` command)
         refers to them.
@@ -343,7 +343,7 @@ HTML_EXTRA_FILES           =  ${CGAL_PACKAGE_DOC_DIR}/fig/halfspace.png \
 #### Automatic Equation Numbering
 
 We use the MathJax [equation
-numbering](http://docs.mathjax.org/en/latest/tex.html#automatic-equation-numbering)
+numbering](https://docs.mathjax.org/en/v2.7-latest/tex.html#automatic-equation-numbering)
 for all user manual pages (AMSmath configuration). This mean that an
 equation without label is not numbered.
 
@@ -739,7 +739,7 @@ with their namespace for `\cgalHasModel`.
 
 If you have some functions that are public but you do not want them to
 appear in the reference manual, the way [recommended by
-doxygen](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcond)
+doxygen](https://www.doxygen.nl/manual/commands.html#cmdcond)
 to ignore parts of a file is to surround the a block with `/// \cond SKIP_IN_MANUAL` and `/// \endcond`.
 
 If you want to expose a different portion of the code to doxygen (to
@@ -1074,13 +1074,13 @@ For some problems with the current output, please see here
 The manual and some of the more important pages when writing doxygen
 documentation:
 
--   Doxygen Manual: <http://www.stack.nl/~dimitri/doxygen/manual.html>
+-   Doxygen Manual: <https://www.doxygen.nl/manual/index.html>
 -   Doxygen Commands:
-  <http://www.stack.nl/~dimitri/doxygen/commands.html>
+  <https://www.doxygen.nl/manual/commands.html>
 -   Supported HTML commands:
-  <http://www.stack.nl/~dimitri/doxygen/htmlcmds.html>
+  <https://www.doxygen.nl/manual/htmlcmds.html>
 -   Doxygen Grouping:
-  <http://www.stack.nl/~dimitri/doxygen/grouping.html>
+  <https://www.doxygen.nl/manual/grouping.html>
 
 ## Recommendations
 
@@ -1096,7 +1096,7 @@ documentation:
     navigation tree.
 -   Doxygen will try to add a link to each word you write. You want to
     prevent a word to be a link to some documentation page, add `%`
-    before it. This does hold for nested types. See the [doxygen page](http://www.stack.nl/~dimitri/doxygen/manual/autolink.html) for
+    before it. This does hold for nested types. See the [doxygen page](https://www.doxygen.nl/manual/autolink.html) for
     more details.
 -   Use macro `\cgalModifBegin` and `\cgalModifEnd` to indicate the
     modifications made in an existing package. This will create a page

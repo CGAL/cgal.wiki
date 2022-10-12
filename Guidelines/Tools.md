@@ -53,7 +53,7 @@ in particular for the following web pages:
     added.
 -   Publications related to CGAL appear at
     <https://www.cgal.org/bibliography.html>, which is currently
-    maintained by [@moniqueteillaud](https://www.github.com/moniqueteillaud)
+    maintained by [@moniqueteillaud](https://github.com/moniqueteillaud)
 -   Projects using CGAL <https://www.cgal.org/projects.html>
 -   Events listed on <https://www.cgal.org/events.html>
 -   *(This item is not so clear, to be updated)* Demo programs to be
@@ -160,7 +160,7 @@ and finally
     -   Windows
         -   Note: you should run everything in cmd.exe and not a Cygwin
             shell.
-        -   go to <http://rubyinstaller.org/downloads/> and download
+        -   go to <https://rubyinstaller.org/downloads/> and download
             RubyInstaller 2.0.0 and the appropriate Development Kit
         -   execute RubyInstaller (check "Add to Path")
         -   unzip Development Kit somewhere
@@ -172,7 +172,7 @@ ruby dk.rb install
 ```
 -   Install jekyll: \`gem install jekyll\`
     -   If download error, try \`gem install jekyll --source
-        <http://rubygems.org>\`
+        <https://rubygems.org>\`
 
 #### Looking at the website locally
 
@@ -273,7 +273,7 @@ redirections `firstname.lastname@cgal.org`, using the OVH
 infrastructure. Changes to the configuration should be communicated to
 [@lrineau](https://github.com/lrineau) (or [@sloriot](https://github.com/sloriot) when [@lrineau](https://github.com/lrineau) is not available).
 
-*For the administrators:* *The settings are in the [OVH Manager](https://www.ovh.com/manager),
+*For the administrators:* *The settings are in the [OVH Manager](https://www.ovh.com/manager/),
 select "cgal.org" in the list of
 products in the left bar, then the "Emails" tab, then in the buttons on
 the right, use "Gestion des redirections" ("Manage redirections" in

@@ -23,7 +23,7 @@ See its [`README.md` file](https://github.com/github/hub/blob/master/README.md) 
 That software is packaged by most Linux distributions:
   - [Fedora](https://apps.fedoraproject.org/packages/hub): `dnf install hub`
   - [Ubuntu, with a PPA](https://launchpad.net/%7Ecpick/+archive/ubuntu/hub): `add-apt-repository ppa:cpick/hub && apt update && apt install hub`
-  - [ArchLinux](https://www.archlinux.org/packages/community/x86_64/hub/): `pacman -S hub`
+  - [ArchLinux](https://archlinux.org/packages/community/x86_64/hub/): `pacman -S hub`
 
 ## Diff between two releases
 

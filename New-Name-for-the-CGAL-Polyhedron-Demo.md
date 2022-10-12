@@ -4,7 +4,7 @@ Wednesday 5 September 2018, during the evening, there was a sort of brainstormin
   - this application is far more than a demo, and can be used for real productive work, as a competitor of [`MeshLab`], or [`CloudCompare`], for example,
   - the application is no longer about Polyhedron data structure: it deals with almost all 3D data structures and algorithms of CGAL.
 
-[`MeshLab`]: http://www.meshlab.net/
+[`MeshLab`]: https://www.meshlab.net/
 [`CloudCompare`]: https://www.danielgm.net/cc/
 
 So, there was that brain storming about the naming of the application, and here are the proposals:

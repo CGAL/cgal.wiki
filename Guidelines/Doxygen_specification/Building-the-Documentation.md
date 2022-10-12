@@ -64,7 +64,7 @@ about a blocking issue found in the 1.8.12 version.
 -   Microsoft provides a
     [plugin](https://visualstudiogallery.msdn.microsoft.com/11a30c1c-593b-4399-a702-f23a56dd8548)
     for Visual Studio for syntax highlighting.
--   On Emacs there is [doxymacs](http://doxymacs.sourceforge.net/).
+-   On Emacs there is [doxymacs](https://doxymacs.sourceforge.net/).
 
 ### MathJax
 
@@ -80,7 +80,7 @@ without an internet connection.
 <b>Note:</b>
 
 -   For alternative methods to get MathJax, see
-    [here](https://docs.mathjax.org/en/latest/installation.html).
+    [here](https://docs.mathjax.org/en/v2.7-latest/installation.html).
 -   You have the possibility to disable MathJax and use fixed size
     bitmap by setting `USE_MATHJAX = NO` in the config file
     `/path/to/branch/Documentation/BaseDoxyfile.in`.
@@ -170,8 +170,8 @@ some output cleaning in the html output of doxygen. This script:
 -   numbers the figures using CGAL doxygen macros.
 
 This script requires at least Python 2 and the library
-[PyQuery](http://pypi.python.org/pypi/pyquery), and
-[python-lxml](http://lxml.de/installation.html) v2.3.2 (or higher). To
+[PyQuery](https://pypi.org/project/pyquery/), and
+[python-lxml](https://lxml.de/installation.html) v2.3.2 (or higher). To
 check which python executable is used, you can check in your
 `CMakeCache.txt` the value of `PYTHON_EXECUTABLE`.
 
@@ -184,7 +184,7 @@ Using PIP
 - Install python
 - pip install libxml 
 - install bibtex via e.g. MiKTeX from https://miktex.org/
-- install perl from http://strawberryperl.com/
+- install perl from https://strawberryperl.com/
 
 
 Getting the postprocessing working on Windows, we have not checked with `pip`
@@ -198,7 +198,7 @@ yet, but we used `easy_install` instead.
 -   Install the C++ libraries `libxml` and `libxslt`. As written on
     [3](http://www.xmlsoft.org/downloads.html) Igor Zlatkovic is now the
     maintainer of the Windows port, he provides binaries.
-    [4](http://www.zlatkovic.com/libxml.en.html)
+    [4](https://www.zlatkovic.com/libxml.en.html)
 -   Add in `PATH` `C:\Python27`, `C:\Python27\Scripts`, and the `bin`
     directory of `libxml/libxslt`
 -   In a `cmd.exe`

@@ -94,7 +94,7 @@ If time allows, extensions to quad meshes will be added. Implementation will be 
 References:
 * <i>Lachaud, J.-O., Romon, P., Thibert, B. and Coeurjolly, D. (2020), Interpolated corrected curvature measures for polygonal surfaces. Computer Graphics Forum, 39: 41-54. https://doi.org/10.1111/cgf.14067</i>
 * [Project page](https://perso.liris.cnrs.fr/david.coeurjolly/publication/lachaud2020/)
-* https://doc.cgal.org/latest/BGL/index.html#title1
+* https://doc.cgal.org/latest/BGL/index.html#BGLGraphConcepts
 
 **Required Skills:** C++14, Geometry Processing, Mesh Processing
 
@@ -106,7 +106,7 @@ References:
 **Mentor**: Amir Vaxman, Andreas Fabri
 
 **Project description:**
-The [Directional](https://avaxman.github.io/Directional/) library allows users to create, manipulate and visualize face-based directional fields on 3D triangular surface meshes. Currently, the library is based on a matrix format to represent meshes and fields. The goal of this project is to abstract the representation of tangent spaces and fields so that the library is flexible enough to work templated representations of the input geometry. Specifically, the candidate will demonstrate this by interfacing with [the extension of the graph concepts](https://doc.cgal.org/latest/BGL/index.html#title1) of the BGL done by CGAL to allow various mesh data structures to be used as input by Directional. If the candidate opts for a 350h project, the second part of the project will be adding in the CGAL Polyhedron demo a plugin interfacing the Directional library to display directional fields.
+The [Directional](https://avaxman.github.io/Directional/) library allows users to create, manipulate and visualize face-based directional fields on 3D triangular surface meshes. Currently, the library is based on a matrix format to represent meshes and fields. The goal of this project is to abstract the representation of tangent spaces and fields so that the library is flexible enough to work templated representations of the input geometry. Specifically, the candidate will demonstrate this by interfacing with [the extension of the graph concepts](https://doc.cgal.org/latest/BGL/index.html#BGLGraphConcepts) of the BGL done by CGAL to allow various mesh data structures to be used as input by Directional. If the candidate opts for a 350h project, the second part of the project will be adding in the CGAL Polyhedron demo a plugin interfacing the Directional library to display directional fields.
 
 **Required Skills:** Geometry Processing, C++14
 
@@ -118,7 +118,7 @@ The [Directional](https://avaxman.github.io/Directional/) library allows users t
 **Mentor**: Laurent Rineau, Sebastien Loriot
 
 **Project description:**
-The package [*3D Mesh Generation*](https://doc.cgal.org/latest/Mesh_3/index.html) is using [The Boost Parameter Library](https://www.boost.org/doc/libs/1_78_0/libs/parameter/doc/html/index.html) so as to provide a convenient way to users to pass parameters. CGAL is also using [function named parameters](https://doc.cgal.org/latest/BGL/index.html#title6) (a rewriting of the one from boost BGL) in many other packages like in [PMP](https://doc.cgal.org/latest/Polygon_mesh_processing/). With the evolution of the c++ standard, the Boost Parameter Library no longer seems to be essential for our API and we would like to get rid of this dependency. To do so, we would like on the one hand to introduce an API using function named parameter, and on the other hand preserve the current API (to avoid breaking user code) with our own solution (variadic template and some generic wrapper class with internal tags seems to be a possible solution). The documentation will also have to be updated. This project does not require any notion of geometry.
+The package [*3D Mesh Generation*](https://doc.cgal.org/latest/Mesh_3/index.html) is using [The Boost Parameter Library](https://www.boost.org/doc/libs/1_78_0/libs/parameter/doc/html/index.html) so as to provide a convenient way to users to pass parameters. CGAL is also using [function named parameters](https://doc.cgal.org/latest/BGL/index.html#BGLNamedParameters) (a rewriting of the one from boost BGL) in many other packages like in [PMP](https://doc.cgal.org/latest/Polygon_mesh_processing/). With the evolution of the c++ standard, the Boost Parameter Library no longer seems to be essential for our API and we would like to get rid of this dependency. To do so, we would like on the one hand to introduce an API using function named parameter, and on the other hand preserve the current API (to avoid breaking user code) with our own solution (variadic template and some generic wrapper class with internal tags seems to be a possible solution). The documentation will also have to be updated. This project does not require any notion of geometry.
 
 https://doc.cgal.org/latest/Mesh_3/group__PkgMesh3Functions.html#ga1ee73dc372985c6aeef85f2415fac0ba
 

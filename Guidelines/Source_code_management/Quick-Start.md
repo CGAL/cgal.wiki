@@ -21,9 +21,9 @@ Beyond, it is valuable to read more "Getting Started" information
 available on [Git's website](https://git-scm.com/doc) such
 as the [Git tutorial](https://git-scm.com/docs/gittutorial).
 There is also plenty of nice documentation on the web, e.g. the [Git community
-Book](http://book.git-scm.com/). Some fundamental concepts are nicely
+Book](https://book.git-scm.com/). Some fundamental concepts are nicely
 explained
-[here](http://eagain.net/articles/git-for-computer-scientists/), and,
+[here](https://eagain.net/articles/git-for-computer-scientists/), and,
 about Git and Tortoise Git [there (nice course notes, in
 french)](http://marc.chevaldonne.free.fr/ens_rech/Csharp_XML_GI_2010_2011_files/Quick%20Guide%20Git%20TortoiseGit.pdf).
 
@@ -37,7 +37,7 @@ and many others. Feel free to explore the web and choose a GUI to your
 preference and wallet (or stay with the command-line client). Cloning,
 branching, committing, merging is equivalent (or even simpler) in GUIs.
 Please refer to tutorials on the web how to install them (e.g. for
-[TortoiseGit](http://robertgreiner.com/2010/02/getting-started-with-git-and-tortoisegit-on-windows/)).
+[TortoiseGit](https://robertgreiner.com/getting-started-with-git-and-tortoisegit-on-windows/)).
 See also our [FAQ](Git-FAQ#which-clients).
 
 Beyond the following, and for reference reasons, check the [Git Cheat Sheet](https://techbase.kde.org/images.techbase/thumb/2/2f/Zrusin-git-cheat-sheet-medium.png/994px-Zrusin-git-cheat-sheet-medium.png).

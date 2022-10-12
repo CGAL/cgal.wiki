@@ -15,7 +15,7 @@
 
 Doxygen uses different ways to link to link symbol names to
 documentation pages. Understanding
-[auto-linking](http://www.stack.nl/~dimitri/doxygen/autolink.html) saves
+[auto-linking](https://www.doxygen.nl/manual/autolink.html) saves
 a lot of trouble when adapting documentation.
 
 One main difference to the old tools is the way doxygen links to nested
@@ -59,7 +59,7 @@ types. In CGAL, a link to nested type would usually be
 <br>&nbsp;&nbsp; I have special requirements how my images should be placed (e.g. next to each other or in-line).
 <br>
 **Solution**
-<br>&nbsp;&nbsp; Use the raw commands of the targeted output mode directly protected by [latexonly](http://www.stack.nl/~dimitri/doxygen/commands.html#cmdlatexonly) and [htmlonly](http://www.stack.nl/~dimitri/doxygen/commands.html#cmdhtmlonly). Sometimes it is easier to combine two images into a single one with some image manipulation tools and just use that instead.
+<br>&nbsp;&nbsp; Use the raw commands of the targeted output mode directly protected by [latexonly](https://www.doxygen.nl/manual/commands.html#cmdlatexonly) and [htmlonly](https://www.doxygen.nl/manual/commands.html#cmdhtmlonly). Sometimes it is easier to combine two images into a single one with some image manipulation tools and just use that instead.
 
 ## ccVar
 

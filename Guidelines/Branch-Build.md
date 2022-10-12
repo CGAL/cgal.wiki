@@ -96,7 +96,7 @@ or any other option valid for `cmake`, e.g.
 ```
 
 All possible options and external libraries can be found in the
-[Installation manual](https://doc.cgal.org/latest/Manual/installation.html#title22).
+[Installation manual](https://doc.cgal.org/latest/Manual/thirdparty.html#secoptional3rdpartysoftware)
 So, assume next that Jenny knows the options according to her platform
 and liking when calling `cmake`. For simplicity, these options are not
 mentioned in the next examples.

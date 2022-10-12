@@ -42,7 +42,7 @@ and which branches exists, as described in
 [the guidelines](Source-Code-Management-with-Git),
 2. you have cloned the remote Git repository, and
 3. took a crash course on git commands (our [Quickstart](Quick-Start)),
-or for example: [this one](http://cworth.org/hgbook-git/tour/) (from
+or for example: [this one](https://cworth.org/hgbook-git/tour/) (from
 Section 2.4 onwards), as **this documentation is not a general
 introduction to GIT. It will only list the most important use-cases for
 developing code in CGAL using Git as SCM.**, and
@@ -237,7 +237,7 @@ repository is your responsibility.
 another, even if all the references to the branch has been removed, the
 branch itself still exist in the history of the branch where it has been
 merged. Thus, it is possible to revive old feature branches, using for
-example [the procedure described on the Kitware wiki](http://public.kitware.com/Wiki/Git/Workflow/Topic#Old_Topic).
+example [the procedure described on the Kitware wiki](https://public.kitware.com/Wiki/Git/Workflow/Topic#Old_Topic).
 
 ## Problem with end-of-line encoding in a feature branch
 
@@ -269,7 +269,7 @@ to master, it is advised to do the following:
 
 (An alternative to be checked could be to set
 `git config merge.renormalize true` as written in this thread
-[5](http://stackoverflow.com/questions/861995/is-it-possible-for-git-merge-to-ignore-line-ending-differences)
+[5](https://stackoverflow.com/questions/861995/is-it-possible-for-git-merge-to-ignore-line-ending-differences)
 
 ## How to develop several features in parallel
 
@@ -317,7 +317,7 @@ At this point, the repository's workspace contains a full checkout of
 CGAL, with all the packages, representing the current state of a branch.
 
 Some shells can be extended to give the branch name in the prompt. See,
-e.g., [6](http://aaroncrane.co.uk/2009/03/git_branch_prompt/)
+e.g. [6](http://aaroncrane.co.uk/2009/03/git_branch_prompt/)
 (untested). Ask a search engine if you want to have this gimmick. There
 is also tab-completion for branch names available.
 
@@ -357,11 +357,11 @@ is required that Adam's feature is already integrated. Then, Jenny has
 to revive his feature branch and merge it into her branch; she never
 merges the branches `integration`, `master` or `maint` into her feature
 branch! We follow roughly the ideas in
-[7](http://public.kitware.com/Wiki/Git/Workflow/Topic#Dependent_Topic)
+[7](https://public.kitware.com/Wiki/Git/Workflow/Topic#Dependent_Topic)
 with details from
-[8](http://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Topic-to-Topic)
+[8](https://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Topic-to-Topic)
 and
-[9](http://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Resolution_Topic)
+[9](https://public.kitware.com/Wiki/Git/Workflow/Topic/Conflicts#Resolution_Topic)
 (note that their `next` is our `integration` branch):
 
 ``` bash session

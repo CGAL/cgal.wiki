@@ -27,7 +27,7 @@ Note that the Git project already has a huge FAQ:
 
 On Linux/Mac OS, Git comes as command line tool. Please refer to your
 package manager to install it. You can also install Git from sources
-(http://www.git-scm.org/downloads). For windows, there is also a command
+(https://www.git-scm.com/downloads). For windows, there is also a command
 line (http://code.google.com/p/msysgit/).
 
 There are also many GUI available, **for instance**
@@ -36,7 +36,7 @@ There are also many GUI available, **for instance**
     GitEye
 -   Mac OSX: Sourcetree, Tower, SmartGit, GitEye
 
-... and many others. Please explore the web (e.g. <http://git-scm.com/downloads/guis>) to find your preferred one.
+... and many others. Please explore the web (e.g. <https://git-scm.com/downloads/guis>) to find your preferred one.
 
 ## How much space do I need on my disk?
 
@@ -63,7 +63,7 @@ The first line of the 'status' command also displays the branch:
 ```
 
 There is also a shell prompt, see
-<http://nuclearsquid.com/writings/git-new-workdir/>.
+<https://nuclearsquid.com/writings/git-new-workdir/>.
 
 ## What if I want to work on multiple branches in parallel?
 If you are working on several branches at a time and for several reasons
@@ -97,7 +97,7 @@ See <https://git-scm.com/docs/git-worktree> for more information.
 ```
 
 ### Git-new-workdir
-For older versions of Git, the script `git-new-workdir` can be used (see <https://github.com/git/git/blob/master/contrib/workdir/git-new-workdir> and <http://nuclearsquid.com/writings/git-new-workdir/>) as an alternative to `git-worktree`.
+For older versions of Git, the script `git-new-workdir` can be used (see <https://github.com/git/git/blob/master/contrib/workdir/git-new-workdir> and <https://nuclearsquid.com/writings/git-new-workdir/>) as an alternative to `git-worktree`.
 It provides the command
 ``` {.bash}
 > git new-workdir <repo> <dir>
