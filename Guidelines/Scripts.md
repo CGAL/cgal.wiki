@@ -65,7 +65,7 @@ named `include`, that directory will be on the header search path before
 any other files. This provides a means to override header files.
 
 The CGAL library is required (must have been already configured) and
-cmake must be called with `-DCGAL_DIR=''<path>''`, where *<path>*
+cmake must be called with `-DCGAL_DIR=<path>`, where `<path>`
 corresponds to the binary directory of the CGAL installation (where the
 file `CGALConfig.cmake` is).
 
@@ -77,12 +77,12 @@ be used here (as defined in `CGALConfig.cmake`). However, if you need
 any of the following cmake variables at the command line when running
 cmake (via the -D option):
 
-- ` CGAL_CXX_FLAGS`
-- ` CGAL_CXX_FLAGS_RELEASE`
-- ` CGAL_CXX_FLAGS_DEBUG`
-- ` CGAL_EXE_LINKER_FLAGS`
-- ` CGAL_EXE_LINKER_FLAGS_RELEASE`
-- ` CGAL_EXE_LINKER_FLAGS_DEBUG`
+- `CGAL_CXX_FLAGS`
+- `CGAL_CXX_FLAGS_RELEASE`
+- `CGAL_CXX_FLAGS_DEBUG`
+- `CGAL_EXE_LINKER_FLAGS`
+- `CGAL_EXE_LINKER_FLAGS_RELEASE`
+- `CGAL_EXE_LINKER_FLAGS_DEBUG`
 
 The `_RELEASE` and `_DEBUG` variables are *appended* to the general
 variable, so for each build type, two sets of flags are used. For
@@ -427,7 +427,7 @@ is deleted.
 
 The script uses `wget` to download the release to test. The different
 options you may pass to `wget` you should put in the `WGET` variable in
-`.autocgalrc`. By default, ` WGET=''wget''`. We noticed that you must
+`.autocgalrc`. By default, `WGET=wget`. We noticed that you must
 use a recent version of `wget` (1.9.1 is fine, but 1.8.2 is not). You
 must also create a file in your `HOME` called `.wgetrc` (alternatively,
 it is also possible to use another file by setting the `WGETRC`

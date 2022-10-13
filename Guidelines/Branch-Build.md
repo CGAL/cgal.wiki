@@ -129,7 +129,7 @@ single feature is developed, when several features are developed in
 parallel but the different corresponding branches can share a common
 version of CGAL, or when several features are developed in a single
 working directory and the corresponding branches are switched rarely. In
-such cases the environment variable <CGAL_DIR>, which points to the
+such cases the environment variable `CGAL_DIR`, which points to the
 build target directory, is set once and never changes.
 
 Assume that Jenny would like to build CGAL from her local
@@ -199,7 +199,7 @@ found in `/path/to/my/cgal/Scripts/scripts/`. Then call:
   > ./colored_t2
 ```
 
-'''The important fact is that all headers are taken from the working copy
+The important fact is that all headers are taken from the working copy
 that have been used while building CGAL in the current `$CGAL_DIR`.
 
 Remarks on this:

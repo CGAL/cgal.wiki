@@ -194,9 +194,10 @@ again with `git status`. Before committing, she uses
 commit), while `commit` really executes the commitment (of all indexed
 files - in the version they have been added to the index!)
 
-'''Remarks: ''' \* Note that every "commit" is only done to the
+**Remarks:** 
+- Note that every "commit" is only done to the
 **local** repository. It stores all previous and new commit information.
-\* Each commit *gets assigned a SHA-1 hash* (a cryptographically
+- Each commit *gets assigned a SHA-1 hash* (a cryptographically
 tamper-proof signature of your file contents), here
 `6341737c37dbcd932e6646eac2347d9402f12b07`. For convenience these hashes
 can be abbreviated with the first chars only (seven is usually

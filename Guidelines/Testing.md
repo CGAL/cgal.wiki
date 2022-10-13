@@ -510,8 +510,8 @@ can use the `autotest_cgal` script described in Section
 The testsuite will generate the following output files:
 
 -   `<testdir>/ErrorOutput_<platform>` This file contains two lines for
-    every program that was tested on platform <platform> in the test
-    directory <testdir>. The first line tells if the compilation was
+    every program that was tested on platform `<platform>` in the test
+    directory `<testdir>`. The first line tells if the compilation was
     successful and the second line tells if the execution was successful
     (i.e. the program returned the value 0) (see Section [`test`](Directory-Structure-for-Packages#test-subdirectory)
     for more details).
@@ -753,7 +753,7 @@ cmake -DCGAL_DONT_OVERRIDE_CMAKE_FLAGS=TRUE -DCMAKE_CXX_FLAGS="--coverage" -D
 ```
 
 Then `make` and run your program/test. The .gcda and .gcno files are
-created within the directory CMakeFiles/<executable>.dir/ relative to
+created within the directory `CMakeFiles/<executable>.dir/` relative to
 your project path, which is why you have to invoke gcov like this:
 
 ```
