@@ -182,7 +182,7 @@ to install python dependencies on machine you do not administrate.
 
 Using PIP
 - Install python
-- pip install libxml 
+- pip install libxml
 - install bibtex via e.g. MiKTeX from https://miktex.org/
 - install perl from https://strawberryperl.com/
 
@@ -193,7 +193,7 @@ yet, but we used `easy_install` instead.
 -   *The recommended way to install setuptools on Windows is to download
     `ez_setup.py` and run it. The script will download the appropriate
     .egg file and install it for you.*
-    [1](https://pypi.python.org/pypi/setuptools#windows)
+    [1](https://pypi.python.org/pypi/setuptools)
     [2](https://bootstrap.pypa.io/ez_setup.py)
 -   Install the C++ libraries `libxml` and `libxslt`. As written on
     [3](http://www.xmlsoft.org/downloads.html) Igor Zlatkovic is now the

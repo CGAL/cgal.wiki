@@ -52,10 +52,9 @@ in particular for the following web pages:
     thus no longer in progress must be removed, and new work must be
     added.
 -   Publications related to CGAL appear at
-    <https://www.cgal.org/bibliography.html>, which is currently
+    <https://doc.cgal.org/latest/Manual/how_to_cite_cgal.html>, which is currently
     maintained by [@moniqueteillaud](https://github.com/moniqueteillaud)
 -   Projects using CGAL <https://www.cgal.org/projects.html>
--   Events listed on <https://www.cgal.org/events.html>
 -   *(This item is not so clear, to be updated)* Demo programs to be
     included in the package overview
     <https://www.cgal.org/Manual/latest/doc_html/cgal_manual/packages.html>.
@@ -107,7 +106,7 @@ want to add it to you global `.gitconfig` - can be done by adding
 she cloned from ("origin"):
 
 ``` {.bash}
-> git push 
+> git push
 ```
 
 Actually, the change of the default push strategy is more important when
@@ -249,7 +248,7 @@ now, with [@sloriot](https://github.com/sloriot) as backup.
 
 CGAL Editors can access the statistics for <https://www.cgal.org/> and
 <https://doc.cgal.org/> at the following address:
-<https://logs.ovh.net/cgal.org/>
+<https://logs.cluster011.hosting.ovh.net/cgal.org/>
 
 That page is protected by a login/password. The login is "editor", and
 the password is the usual password for the pages protected for CGAL
@@ -264,7 +263,7 @@ See https://github.com/CGAL/cgal/releases
 
 The download statistics can be seen at:
 
-  http://www.somsubhra.com/github-release-stats/?username=CGAL&repository=cgal
+  https://somsubhra.github.io/github-release-stats/?username=CGAL&repository=cgal
 
 ## `firstname.lastname@cgal.org`
 

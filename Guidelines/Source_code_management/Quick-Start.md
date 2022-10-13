@@ -28,7 +28,7 @@ about Git and Tortoise Git [there (nice course notes, in
 french)](http://marc.chevaldonne.free.fr/ens_rech/Csharp_XML_GI_2010_2011_files/Quick%20Guide%20Git%20TortoiseGit.pdf).
 
 In the following commands of the command-line client of Git (`git` on
-Linux/Mac OS, `git.exe` on Windows Cygwin) are given. They naturally
+Linux/macOS, `git.exe` on Windows Cygwin) are given. They naturally
 translate to GUI-guided actions. Intuitive GUIs exists. For instance,
 for **Windows** (TortoiseGit, which is similar to TortoiseSVN, or
 [Git Extensions](http://gitextensions.github.io/), that integrate

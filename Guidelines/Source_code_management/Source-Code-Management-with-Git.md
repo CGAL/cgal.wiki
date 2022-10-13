@@ -56,7 +56,7 @@ special needs:
 -   Core, CGALimageIO, Qt_widget, GraphicsView - component libraries
 -   Scripts - scripts to simplify developer's and user's work
 -   Testsuite - infrastructure for testsuite
--   MacOSX - support for writing demos for Mac OS X
+-   MacOSX - support for writing demos for macOS
 -   Documentation - infrastructure for CGAL's manual
 -   LEDA - interfacing external libraries
 -   STL_Extension - extensions to the standard template library
@@ -217,7 +217,7 @@ not forget to remove it from there once the pull request is accepted:
 ```
 
 For more information about pull requests, refer to the official
-documentation: <https://help.github.com/articles/about-pull-requests/>
+documentation: <https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests>
 
 #### Update a pull-request
 
@@ -454,5 +454,4 @@ Git enables some further developments that can be considered:
 -   [SO Definitive
     Guide](https://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide)
 -   [Official Git Page](https://git-scm.com/)
--   [learn.github (with Videos for the
-    Lazy)](http://learn.github.com/p/intro.html)
+-   [learn github](https://skills.github.com/)

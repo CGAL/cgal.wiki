@@ -49,7 +49,7 @@ UP CGAL IN EXACTLY THIS WAY:</span>**
 - Uninstall any old CGAL Installation (if you installed CGAL through a package manager, use it to uninstall it again; if you installed CGAL from a tarball, you need to remove it manually)
 - Install all dependencies
   - on Arch Linux: `pacman -S cmake qt5 gmp mpfi mpfr boost zlib mesa glu eigen`.
-  - on Mac OS X, use brew (`brew install --only-dependencies cgal`) or macports.
+  - on macOS, use brew (`brew install --only-dependencies cgal`) or macports.
   - on Windows, things are more [delicate](https://doc.cgal.org/latest/Manual/windows.html).
 - Clone your repository
   - cloning cgal-public-dev: ` git clone git@github.com:CGAL/cgal-public-dev.git`.

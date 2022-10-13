@@ -25,16 +25,15 @@ Note that the Git project already has a huge FAQ:
 
 ## Which clients?
 
-On Linux/Mac OS, Git comes as command line tool. Please refer to your
+On Linux/macOS, Git comes as command line tool. Please refer to your
 package manager to install it. You can also install Git from sources
-(https://www.git-scm.com/downloads). For windows, there is also a command
-line (http://code.google.com/p/msysgit/).
+(https://www.git-scm.com/downloads).
 
 There are also many GUI available, **for instance**
 
 -   Windows: TortoiseGit (which is similar to TortoiseSVN), SmartGit,
     GitEye
--   Mac OSX: Sourcetree, Tower, SmartGit, GitEye
+-   macOS: Sourcetree, Tower, SmartGit, GitEye
 
 ... and many others. Please explore the web (e.g. <https://git-scm.com/downloads/guis>) to find your preferred one.
 
@@ -42,15 +41,15 @@ There are also many GUI available, **for instance**
 
 With `git clone <url>`, you receive a full repository with all branches
 as existing on the server. In addition, the branch `master` will be
-checked out. A clone of `cgal.git` needs about 0.75 GB.
-A clone of `cgal-web.git` also needs about 0.75 GB.
+checked out. A clone of `cgal.git` needs about 1 GB.
+A clone of `cgal-web.git` also needs about 1.6 GB.
 
 
 ## How can I see which branch I am on?
 
 The command
 ``` {.bash}
-> git branch 
+> git branch
 ```
 
 displays all the local branches with a star, '\*', in front of the
@@ -59,7 +58,7 @@ current branch.
 The first line of the 'status' command also displays the branch:
 
 ``` {.bash}
-> git status 
+> git status
 ```
 
 There is also a shell prompt, see
@@ -72,7 +71,7 @@ you do not want to switch all the time, there are different possibilities to han
 ### Duplicating directories
 The command
 ``` {.bash}
-> git clone cgal cgal-other 
+> git clone cgal cgal-other
 ```
 creates a copy of the repository (very quickly since it uses hardlinks), but the configuration files of Git are not
 duplicated (they are symlinked) and it extends the tree of Git repositories by one additional child.
@@ -132,7 +131,7 @@ understand the escape sequences for colors, the pager can be disabled or
 changed with the command
 
 ``` {.bash}
-> git config --global core.pager cat 
+> git config --global core.pager cat
 ```
 
 `cat` effectively disables paging. A different pager can be set by
@@ -140,7 +139,7 @@ supplying the command name there.
 
 ## How can Git ignore files globally?
 
-See this nice [tutorial](https://help.github.com/articles/ignoring-files).
+See this nice [tutorial](https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files).
 
 ## How to create aliases for Git commands?
 
@@ -165,22 +164,22 @@ Assuming you are currently working on a branch called `my-branch`.
 
 # Merge the cgal/master branch into your own. It will
 # pull all new commits into your branch, and github
-# will be able to make the difference between your commits 
+# will be able to make the difference between your commits
 # and the ones from master.
-> git merge cgal/master 
+> git merge cgal/master
 
 # Then resolve conflicts, if there are any. You can also review the changes
 # made by the merge with the following command:
 > git diff --staged
- 
+
 # Once you resolved everything, you can commit that merge:
 > git commit
- 
-# If your branch does not track any remote branch yet, you need to use the 
+
+# If your branch does not track any remote branch yet, you need to use the
 # -u option when you push. If it is already done, you don't nee dit anymore.
 > git push -u cgal-public-dev my-branch
 # note -u is equivalent to --set-upstream
- 
+
 ```
 
 ### Other alternative if you have not shared your branch with others
@@ -211,13 +210,13 @@ conflicts!
 Just do:
 
 ``` {.bash}
-> git branch -m <oldname> <newname> 
+> git branch -m <oldname> <newname>
 ```
 
 ## I see remote branches in my repository that have been removed on the server. How do I update my local clone?
 
 ``` {.bash}
-> git fetch -p 
+> git fetch -p
 ```
 
 will do the job
@@ -226,7 +225,7 @@ If you have more than one remote, you can add the option `--all` to
 apply it to all of them.
 
 ``` {.bash}
-> git fetch --all -p 
+> git fetch --all -p
 ```
 
 ## SSH and Tortoise-Git on Windows
@@ -235,4 +234,4 @@ When installing git for Windows from github.io:
 * Tick OpenSSH library
 * Set `GIT_SSH = TortoisePlink.exe`
 * No need for alias for ssh or scp, instead with Cygwin setup install: ssh and ssh-pageant
-* No need for a directory .ssh as the keys are stored in pageant 
+* No need for a directory .ssh as the keys are stored in pageant

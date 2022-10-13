@@ -316,7 +316,7 @@ At this point, the repository's workspace contains a full checkout of
 CGAL, with all the packages, representing the current state of a branch.
 
 Some shells can be extended to give the branch name in the prompt. See,
-e.g. [6](http://aaroncrane.co.uk/2009/03/git_branch_prompt/)
+e.g. [6](https://web.archive.org/web/20160817010726/http://aaroncrane.co.uk/2009/03/git_branch_prompt/)
 (untested). Ask a search engine if you want to have this gimmick. There
 is also tab-completion for branch names available.
 
