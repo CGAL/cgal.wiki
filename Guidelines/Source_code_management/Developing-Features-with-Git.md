@@ -174,9 +174,8 @@ Then Jenny can ask her branch to be merged into master by opening a
 
 ### Continuous Integration
 GitHub uses a continuous integration process to swiftly notice errors in a pull request
-without having to wait for the nightly batch. This process requires a few related files to
-be set up correctly, especially when introducing a new package. Read more on the following
-wiki page: [Travis CI Explained and Check List for a New Package](Travis-CI-Explained-and-Check-List-for-a-New-Package-[deprecated])
+without having to wait for the nightly batch. It relies on [GitHub Actions](https://github.com/CGAL/cgal/actions).
+Config files are available [here](https://github.com/CGAL/cgal/tree/master/.github/workflows), one file per action.
 
 ### Integration Branch
 

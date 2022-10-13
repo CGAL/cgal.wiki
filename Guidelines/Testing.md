@@ -28,7 +28,7 @@
   * [Running the test suite on a branch](#running-the-test-suite-on-a-branch)
   * [Custom test script](#custom-test-script)
 * [Automated testing](#automated-testing)
-  * [Travis](#travis-continuous-integration)
+  * [Github Actions](#github-actions-continuous-integration)
   * [Nightly test suite](#nightly-test-suite)
 * [Using the code coverage tool gcov](#using-the-code-coverage-tool-gcov)
   * [CMake](#cmake)
@@ -423,7 +423,7 @@ We can see that:
 
 ## Checking Headers
 
-travis compiles each header separately that is referenced in the manual.
+A Github action compiles each header separately that is referenced in the manual.
 This checks that each header makes all necessary `#include`.
 
 In order to perform the check locally you need g++ or clang, and you have
@@ -638,17 +638,13 @@ object files and executables (usually by using the command
 
 Additionally to local testing, the compilation and the execution of CGAL
 programs are also independently and automatically tested
-- when a pull request is opened, using [Travis](https://www.travis-ci.com/);
+- when a pull request is opened, using [Github Actions](https://github.com/CGAL/cgal/actions);
 - every day, using nightly builds.
 
-### Travis Continuous Integration
-Travis is a quick way to check the sanity of a pull request: all examples,
-tests, and demos of CGAL are compiled (but not executed).
-
-Note that if a pull request is adding a new package to CGAL, the Travis
-configuration must also be updated: see 
-[this wiki page](Travis-CI-Explained-and-Check-List-for-a-New-Package)
-for more information. 
+### Github Actions Continuous Integration
+Github Actions is a quick way to check the sanity of a pull request:
+Some basic cosmetic checks (trailing whitespace, UTF8, ...) are ran and
+the Polyhedron demo is compiled.
 
 ### Nightly test suite
 Every day, at 9pm, Paris local time, which is either CET (winter) or
