@@ -13,9 +13,6 @@
   * [Testing the Documentation](#testing-the-documentation)
   * [Releasing the Documentation](#releasing-the-documentation)
   * [Changing things](#changing-things)
-  * [PDF Output](#pdf-output)
-    * [Using doxygen](#using-doxygen)
-    * [Alternative (linux,windows)](#alternative-linuxwindows)
 
 <!--TOC-->
 
@@ -245,51 +242,3 @@ if you intend to make public the documentation.
 The file `Documentation/Customizations.txt` contains a detailed list of
 the customizations that are applied to doxygen. It should be maintained
 if things are changed.
-
-### PDF Output
-
-Please note that the pdf output is not yet bug-free and largely a work
-in progress.
-
-#### Using doxygen
-
-In case you want the PDF output of your package:
-
-1.  in `Documentation/BaseDoxyfile.in`, set the option `GENERATE_LATEX`
-    to `YES`
-2.  build targets as before
-3.  `cd doc_output/Package_name/latex`
-4.  `make`
-
-Please note that the pdf output is not yet bug-free and largely a work
-in progress.
-
-#### Alternative (linux,windows)
-
-Another option is to use the html to create a pdf.
-
-Open in a new Firefox window the user manual and the classified ref man.
-Open in different tabs, all the pages you want to print.
-
-You can then use the [Firefox extension "Print pages to PDF"](https://addons.mozilla.org/fr/firefox/addon/print-pages-to-pdf/)
-to print all the tabs into one pdf. In the preferences of that Firefox
-extension, make sure that the checkbox `PrintMedia` of the [tab `Pdf (webpage)->Styling`](http://printpdf.pf-control.de/index.php/en/styling/articles/styleing-preferences.html)
-is checked. That option instructs the extension to print using the CSS
-style dedicated to "print" media (in doxygen, that tweaks several
-things, and particularly the navigation box is hidden).
-
-An example of the result can be found
-[here](https://cgal.geometryfactory.com/CGAL/Members/wiki-images/1/17/Deformation-man-v3.pdf).
-
--   Issue with MathJax Formulas:
-    -   There are issues with missing MathJax formulas on some machines
-        and we have not figured the reason for this yet.
-    -   Solution 1: disable MathJax globally or in your package. Just
-        modifying `PackageName/doc/PackageName/Doxyfile.in`, i.e.
-        adding the line
-        ```
-        Don't commit this change
-        USE_MATHJAX = NO
-        ```
-    -   Solution 2: Ask somebody else to print for you and get the nicer
-        formulas.
