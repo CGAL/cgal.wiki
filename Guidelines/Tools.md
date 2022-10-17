@@ -11,7 +11,7 @@
     * [How to create a new post?](#how-to-create-a-new-post)
     * [How to create a new page?](#how-to-create-a-new-page)
     * [How to publish?](#how-to-publish)
-    * [Notes from @bo0ts on cgal-develop, April 1st, 2015](#notes-from-@bo0ts-on-cgal-develop-april-1st-2015)
+    * [Notes from @bo0ts on cgal-develop, April 1st, 2015](#notes-from-bo0ts-on-cgal-develop-april-1st-2015)
   * [Hosting](#hosting)
   * [Access statistics](#access-statistics)
   * [Releases download statistics](#releases-download-statistics)

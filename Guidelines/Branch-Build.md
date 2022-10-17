@@ -8,7 +8,7 @@
   * [Building locally to the working copy](#building-locally-to-the-working-copy)
   * [Using a single version of CGAL](#using-a-single-version-of-cgal)
   * [Using multiple versions of CGAL](#using-multiple-versions-of-cgal)
-* [Building Adam's demo](#building-adam's-demo)
+* [Building Adam's demo](#building-adams-demo)
 * [No installation required](#no-installation-required)
 
 <!--TOC-->

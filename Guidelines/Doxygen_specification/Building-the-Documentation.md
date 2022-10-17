@@ -287,10 +287,9 @@ An example of the result can be found
     -   Solution 1: disable MathJax globally or in your package. Just
         modifying `PackageName/doc/PackageName/Doxyfile.in`, i.e.
         adding the line
-```
-Don't commit this change
-USE_MATHJAX = NO
-```
-
-   -   Solution 2: Ask somebody else to print for you and get the nicer
+        ```
+        Don't commit this change
+        USE_MATHJAX = NO
+        ```
+    -   Solution 2: Ask somebody else to print for you and get the nicer
         formulas.

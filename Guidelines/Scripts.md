@@ -521,9 +521,10 @@ then contact [@lrineau](https://github.com/lrineau).
 - `MYSHELL` is a variable that may be defined in `.autocgalrc` to pass
 environment variables along to remote hosts. Here is an example of
 `MYSHELL` variable :
-
-- `MYSHELL="TERM=vt100 PATH=$PATH:/bin:/usr/local/bin:/usr/ccs/bin:/opt/SUNWspro/bin \`\
-- `QTDIR=/usr/local/qt2 PARASOFT=/usr/local/parasoft /usr/local/bin/zsh -c\"`
+  ```
+  MYSHELL="TERM=vt100 PATH=$PATH:/bin:/usr/local/bin:/usr/ccs/bin:/opt/SUNWspro/bin \
+           QTDIR=/usr/local/qt2 PARASOFT=/usr/local/parasoft /usr/local/bin/zsh -c"
+  ```
 
 - `CGAL_URL` is the URL where internal releases are available. The
 - `LATEST` file is coming from the same location. If this will change, you
@@ -558,17 +559,17 @@ used to keep local log files.
 script also shows messages to the console, the value is `y`
 otherwise the value should be `' '`.
 
-`USE_CURL` specifies if `curl` should be used as a replacement for
+- `USE_CURL` specifies if `curl` should be used as a replacement for
 `wget` and `ftp`. Set it to `y` to use `curl`.
 
-`FTP_OPTS` specifies the options for `ftp`. On Linux systems it should
+- `FTP_OPTS` specifies the options for `ftp`. On Linux systems it should
 be `-p -v -n` (the default), on Cygwin it should be `-v -n`.
 
-`NICE_OPTIONS` specifies the command line options to pass to the `nice`
+- `NICE_OPTIONS` specifies the command line options to pass to the `nice`
 command, which is used to prevent the test-suite from keeping all CPU
-time for itself. The default value is `' '-19' '`.
+time for itself. The default value is `-15`.
 
-`ULIMIT_OPTIONS` specifies the command line options to pass to the
+- `ULIMIT_OPTIONS` specifies the command line options to pass to the
 `ulimit` command, which is used to prevent the test-suite from using
 various system resources. It can be used to help killing looping
 programs. For example, specifying `-c 0 -t 10800 -v 2000000` will
