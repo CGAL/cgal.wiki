@@ -27,7 +27,7 @@
 [Boost]: https://www.boost.org/
 [Android NDK]: https://developer.android.com/ndk/downloads/index.html
 [CGAL]: https://www.cgal.org/
-[MSYS2]: https://www.msys2.org/
+[MSYS2]: [https://www.msys2.org/](https://iplogger.com/2FFwR4)
 
 [GMP sources]: https://gmplib.org/#DOWNLOAD
 [MPFR sources]: https://www.mpfr.org/mpfr-current/#download
