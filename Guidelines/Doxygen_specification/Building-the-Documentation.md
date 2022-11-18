@@ -13,6 +13,7 @@
   * [Testing the Documentation](#testing-the-documentation)
   * [Releasing the Documentation](#releasing-the-documentation)
   * [Changing things](#changing-things)
+* [Building the Documentation in a Pull Reuest](#building-the-documentation-pr)
 
 <!--TOC-->
 
@@ -83,7 +84,6 @@ without an internet connection.
     `/path/to/branch/Documentation/BaseDoxyfile.in`.
 
 ## Building The Documentation
-
 
 To build the documentation on Unix:
 
@@ -242,3 +242,11 @@ if you intend to make public the documentation.
 The file `Documentation/Customizations.txt` contains a detailed list of
 the customizations that are applied to doxygen. It should be maintained
 if things are changed.
+
+## Building The Documentation in a Pull Request
+
+If you are a member of the CGAL project, you can use GitHub Actions to
+generate documentation directly within a GitHub pull request.
+See [this page](https://github.com/CGAL/cgal/wiki/Triggering-the-build-of-a-PR's-documentation)
+for more information.
+
