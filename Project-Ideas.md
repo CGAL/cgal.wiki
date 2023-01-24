@@ -40,13 +40,13 @@ a triangle mesh. A warm up exercise could be to implementing such a function on 
 Various resources are provided below.
 
 Resources:
+* [CGAL mesh sampling function](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__distance__grp.html#ga6307a4504382c46dc3b0e578ca1f7a3b)
+* [CGAL triangle sampling method](https://doc.cgal.org/latest/Generator/classCGAL_1_1Random__points__in__triangle__3.html)
 * https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf
 * https://www.researchgate.net/publication/221792549_Efficient_and_Flexible_Sampling_with_Blue_Noise_Properties_of_Triangular_Meshes
 * http://extremelearning.com.au/an-improved-version-of-bridsons-algorithm-n-for-poisson-disc-sampling/
 * http://extremelearning.com.au/evenly-distributing-points-in-a-triangle/
 * https://pharr.org/matt/blog/2019/02/27/triangle-sampling-1
-* CGAL mesh samplomg function: https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__distance__grp.html#ga6307a4504382c46dc3b0e578ca1f7a3b
-* CGAL triangle sampling method: https://doc.cgal.org/latest/Generator/classCGAL_1_1Random__points__in__triangle__3.html
 * http://archive.ymsc.tsinghua.edu.cn/pacm_download/38/276-2015_JCST_BNSurvey.pdf
 
 
