@@ -4,6 +4,7 @@
 * [GSoC 2023 Projects](#gsoc-2023-projects)
   * [Project Ideas Template Title](#project-ideas-template-title)
   * [Point Sampling of Triangle Meshes with Poisson Disc Sampling](#point-sampling-of-triangle-meshes-with-poisson-disc-sampling)
+  * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -55,6 +56,17 @@ Resources:
 
 **Duration:** 175h
 
+### Geodesic Distance Computation Improvements
+**Mentor**: Mael Rouxel-Labbé
+
+**Project description:**
+There exists within CGAL multiple tools to compute geodesic distances over a mesh such as the [Heat Method](https://doc.cgal.org/latest/Heat_method_3/index.html#Chapter_HeatMethod) and the [Triangulated Mesh Shortest Path](https://doc.cgal.org/latest/Surface_mesh_shortest_path/index.html#Chapter_Surface_mesh_shortest_path) packages. There also exists a prototype implementation of the paper [Practical anisotropic geodesy](https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.12173). The goal of this project is to investigate a new method proposed by Trettner. et al, [Geodesic Distance Computation via Virtual Source Propagation](https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.14371), implement it and compare it to our existing methods in terms of speed and robustness.
+
+**Required Skills:** Geometry Processing, C++14
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
+
+**Duration:** 175h
 
 
 ## Information Candidates Should Supply
