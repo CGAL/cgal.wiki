@@ -3,6 +3,7 @@
 # Table of Contents
 * [GSoC 2023 Projects](#gsoc-2023-projects)
   * [Project Ideas Template Title](#project-ideas-template-title)
+  * [Point Sampling of Triangle Meshes with Poisson Disc Sampling](#point-sampling-of-triangle-meshes-with-poisson-disc-sampling)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -25,6 +26,35 @@ Project description with link to publications if needed
 **Contact:** Put here the email address which should be used by applicants
 
 **Duration:** 175h/350h
+
+### Point Sampling of Triangle Meshes with Poisson Disc Sampling
+**Mentor**: Sébastien Loriot
+
+**Project description:**
+For various applications, a good sampling of triangle meshes is required. While CGAL provides different sampling strategies
+in the [Polygon Mesh Processing package](https://doc.cgal.org/latest/Polygon_mesh_processing/), blue noise sampling is a
+sampling strategy providing a uniform distribution, especially interesting if coupled with geodesic properties.
+In this context, we propose to add to CGAL an implementation of the classical poisson disk sampling on
+a triangle mesh. A warm up exercise could be to implementing such a function on a 2D and 3D triangle.
+Various resources are provided below.
+
+Resources:
+* https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf
+* https://www.researchgate.net/publication/221792549_Efficient_and_Flexible_Sampling_with_Blue_Noise_Properties_of_Triangular_Meshes
+* http://extremelearning.com.au/an-improved-version-of-bridsons-algorithm-n-for-poisson-disc-sampling/
+* http://extremelearning.com.au/evenly-distributing-points-in-a-triangle/
+* https://pharr.org/matt/blog/2019/02/27/triangle-sampling-1
+* CGAL mesh samplomg function: https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__distance__grp.html#ga6307a4504382c46dc3b0e578ca1f7a3b
+* CGAL triangle sampling method: https://doc.cgal.org/latest/Generator/classCGAL_1_1Random__points__in__triangle__3.html
+* http://archive.ymsc.tsinghua.edu.cn/pacm_download/38/276-2015_JCST_BNSurvey.pdf
+
+
+**Required Skills:** C++14, Geometry Processing, Mesh Processing
+
+**Contact:** sebastien.loriot@cgal.org
+
+**Duration:** 175h
+
 
 
 ## Information Candidates Should Supply
