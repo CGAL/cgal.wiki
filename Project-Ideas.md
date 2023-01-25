@@ -74,7 +74,7 @@ There exists within CGAL multiple tools to compute geodesic distances over a mes
 **Project description:**
 An important part of the geometry processing pipeline consists of cleaning an input geometry. 
 This input geometry usually comes in the form of a 3D point cloud, but also bears noise, i.e., the points have an offset from the surface from which they were acquired. 
-While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing) as part of the [Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html), these are not necessarily designed denoise geometries with sharp features. 
+While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing) as part of the [Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html), these are not necessarily designed to denoise geometries with sharp features. 
 In this context, we propose to add to CGAL an implementation of [constraint-based point set denoising](https://www.sciencedirect.com/science/article/pii/S0097849318300797).
 A possible extension of the project would be to also implement [the corresponding mesh denoising version](https://ieeexplore.ieee.org/document/8012522/authors). 
 
