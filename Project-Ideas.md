@@ -68,6 +68,29 @@ There exists within CGAL multiple tools to compute geodesic distances over a mes
 
 **Duration:** 175h
 
+### Constraint-based Point Set Denoising
+**Mentor**: Martin Skrodzki and N.N.
+
+**Project description:**
+An important part of the geometry processing pipeline consists of cleaning an input geometry. 
+This input geometry usually comes in the form of a 3D point cloud, but also bears noise, i.e., the points have an offset from the surface from which they were acquired. 
+While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing) as part of the [Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html), these are not necessarily designed denoise geometries with sharp features. 
+In this context, we propose to add to CGAL an implementation of [constraint-based point set denoising](https://www.sciencedirect.com/science/article/pii/S0097849318300797).
+A possible extension of the project would be to also implement [the corresponding mesh denoising version](https://ieeexplore.ieee.org/document/8012522/authors). 
+
+**Resources**
+* [CGAL Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html)
+* [CGAL Tutorial on Surface Reconstruction from Point Clouds (including outlier detection and smoothing)](https://doc.cgal.org/latest/Manual/tuto_reconstruction.html)
+* [CGAL smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing)
+* [Journal Article "Contraint-Based Point Set Denoising using normal voting tensor and restricted quadratic error metrics"](https://ms-math-computer.science/preprint/2018_YRSZP_Denoising.pdf)
+* [Preprint of the Journal Article](https://ms-math-computer.science/preprint/2018_YRSZP_Denoising.pdf)
+
+**Required Skills**: C++14, Geometry Processing, Linear Algebra
+
+**Contact**: m.skrodzki@tudelft.nl
+
+**Duration**: 175h (350h with the extension)
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
