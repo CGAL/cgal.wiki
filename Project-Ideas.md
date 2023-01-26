@@ -70,7 +70,7 @@ There exists within CGAL multiple tools to compute geodesic distances over a mes
 **Duration:** 175h
 
 ### Constraint-based Point Set Denoising
-**Mentor**: Martin Skrodzki and N.N.
+**Mentor**: Martin Skrodzki and Sven Oesau
 
 **Project description:**
 An important part of the geometry processing pipeline consists of cleaning an input geometry. 
