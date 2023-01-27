@@ -93,6 +93,29 @@ A possible extension of the project would be to also implement [the correspondin
 **Duration**: 175h (350h with the extension)
 
 
+
+### Approximated (Discrete) Centroidal Voronoi Diagrams
+**Mentors**: Sébastien Loriot and Sébastien Valette
+
+**Project description:**
+Approximated Centroidal Voronoi Diagrams (ACVD) [1] propose a robust and efficient approach for mesh simplification. There already exists an implementation of the papers [2,3,4] using the VTK Library [1]. This project aims to implement the same functionnalities via the CGAL library. The contribution can be incremental. Coding the simple uniform simplification algorithm [2] should be relatively easy, while more complex metrics (anisotropic, quadric-based) [3], and simplification with guarantees [4] are more demanding.
+
+References:
+* [1] ACVD source code : [https://github.com/valette/ACVD](https://github.com/valette/ACVD)
+* [2] S. Valette and J.-M. Chassery, Approximated Centroidal Voronoi Diagrams for Uniform Polygonal Mesh Coarsening, Computer Graphics Forum (Eurographics 2004 proceedings), Vol. 23, No. 3, September 2004, pp. 381-389. [PDF](https://hal.archives-ouvertes.fr/hal-00534535)
+* [3] S. Valette,J.-M. Chassery and R. Prost, Generic remeshing of 3D triangular meshes with metric-dependent discrete Voronoi Diagrams, IEEE Transactions on Visualization and Computer Graphics, Volume 14, no. 2, pages 369-381, 2008. [PDF](https://hal.archives-ouvertes.fr/hal-00537025)
+* [4] M. Audette, D. Rivière, M. Ewend, A. Enquobahrie, and S. Valette, "Approach-guided controlled resolution brain meshing for FE-based interactive neurosurgery simulation", Workshop on Mesh Processing in Medical Image Analysis, in conjunction with MICCAI 2011., Toronto, Canada, pp. 176--186, 09/2011.
+
+
+**Required Skills:** C++14, Geometry Processing, Mesh Processing
+
+**Contact:** sebastien.loriot@cgal.org
+
+**Duration:** 350h
+
+
+
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
