@@ -74,11 +74,11 @@ There exists within CGAL multiple tools to compute geodesic distances over a mes
 **Mentor**: Martin Skrodzki and Sven Oesau
 
 **Project description:**
-An important part of the geometry processing pipeline consists of cleaning an input geometry. 
-This input geometry usually comes in the form of a 3D point cloud, but also bears noise, i.e., the points have an offset from the surface from which they were acquired. 
-While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing) as part of the [Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html), these are not necessarily designed to denoise geometries with sharp features. 
+An important part of the geometry processing pipeline consists of cleaning an input geometry.
+This input geometry usually comes in the form of a 3D point cloud, but also bears noise, i.e., the points have an offset from the surface from which they were acquired.
+While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing) as part of the [Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html), these are not necessarily designed to denoise geometries with sharp features.
 In this context, we propose to add to CGAL an implementation of [constraint-based point set denoising](https://www.sciencedirect.com/science/article/pii/S0097849318300797).
-A possible extension of the project would be to also implement [the corresponding mesh denoising version](https://ieeexplore.ieee.org/document/8012522/authors). 
+A possible extension of the project would be to also implement [the corresponding mesh denoising version](https://ieeexplore.ieee.org/document/8012522/authors).
 
 **Resources**
 * [CGAL Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html)
@@ -99,7 +99,12 @@ A possible extension of the project would be to also implement [the correspondin
 **Mentors**: Sébastien Loriot and Sébastien Valette
 
 **Project description:**
-Approximated Centroidal Voronoi Diagrams (ACVD) [1] propose a robust and efficient approach for mesh simplification. There already exists an implementation of the papers [2,3,4] using the VTK Library [1]. This project aims to implement the same functionnalities via the CGAL library. The contribution can be incremental. Coding the simple uniform simplification algorithm [2] should be relatively easy, while more complex metrics (anisotropic, quadric-based) [3], and simplification with guarantees [4] are more demanding.
+Approximated Centroidal Voronoi Diagrams (ACVD) [1] proposes a robust and efficient approach for mesh simplification.
+There already exists an implementation of the papers [2,3,4] using the VTK Library [1].
+This project aims to implement the same functionalities via the CGAL library.
+The contribution can be incremental. Coding the simple uniform simplification algorithm [2]
+should be relatively easy, while more complex metrics (anisotropic, quadric-based) [3],
+and simplification with guarantees [4] are more demanding.
 
 References:
 * [1] ACVD source code : [https://github.com/valette/ACVD](https://github.com/valette/ACVD)
