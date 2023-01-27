@@ -6,6 +6,7 @@
   * [Point Sampling of Triangle Meshes with Poisson Disc Sampling](#point-sampling-of-triangle-meshes-with-poisson-disc-sampling)
   * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
   * [Constraint-based Point Set Denoising](#constraint-based-point-set-denoising)
+  * [Approximated (Discrete) Centroidal Voronoi Diagrams](#approximated-discrete-centroidal-voronoi-diagrams)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
