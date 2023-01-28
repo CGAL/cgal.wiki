@@ -173,9 +173,9 @@ References:
 Poisson Surface reconstruction is one of the most classic surface reconstruction algorithm. An implementation exists within CGAL in the package [Poisson Surface Reconstruction](https://doc.cgal.org/latest/Poisson_surface_reconstruction_3/index.html#Chapter_Poisson_Surface_Reconstruction). Contrary to the seminal paper, our implementation is based on Delaunay triangulations rather than octrees, for historical reasons: at the time of the implementation, there was no octree within CGAL. Improvements have been made to the Poisson reconstruction method in newer papers, specifically the so-called Screened Poisson reconstruction. Unfortunately, this improvement does not translate very well to our triangulation-based implementation. In a very recent release, octrees have finally made it into CGAL. The scope of this project is to re-implement the current Poisson surface reconstruction method but using the CGAL octree as the underlying structure. If the project is progressing well, we will also implement the enhanced "Screened Poisson reconstruction" algorithm.
 
 References:
-Poisson Surface Reconstruction: https://www.cse.iitd.ac.in/~mcs112609/poission.pdf
-Screened Poisson Reconstruction: https://www.cs.jhu.edu/~misha/MyPapers/ToG13.pdf
-https://github.com/mkazhdan/PoissonRecon
+* Poisson Surface Reconstruction: https://www.cse.iitd.ac.in/~mcs112609/poission.pdf
+* Screened Poisson Reconstruction: https://www.cs.jhu.edu/~misha/MyPapers/ToG13.pdf
+* https://github.com/mkazhdan/PoissonRecon
 
 **Required Skills:** Geometry Processing, C++14
 
