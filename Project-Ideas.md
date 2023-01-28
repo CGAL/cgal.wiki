@@ -155,9 +155,9 @@ Recently the "2D Arrangement" package of CGAL has been enhanced with the support
 Intrinsic Delaunay triangulations (IDT) are a way to improve the quality of the elements of a mesh through remeshing that preserves geometry. IDTs are employed deep within the CGAL [Heat Method](https://doc.cgal.org/latest/Heat_method_3/index.html#Chapter_HeatMethod) package. This project consists in generalizing Heat Method's IDT to a [BGL Graph Adapter](https://doc.cgal.org/latest/BGL/group__PkgBGLAdaptors.html) to make it usable within other types of mesh processing algorithms. IDT have further been improved in more recent papers, which our implementation could be enhanced with.
 
 References:
-The Heat Method for Distance Computation: https://www.cs.cmu.edu/~kmcrane/Projects/HeatMethod/paper.pdf
-Navigating Intrinsic Triangulations: https://www.cs.cmu.edu/~kmcrane/Projects/NavigatingIntrinsicTriangulations/index.html
-Geometry Processing with Intrinsic Triangulations: https://markjgillespie.com/Research/int-tri-course/int_tri_course.pdf
+* The Heat Method for Distance Computation: https://www.cs.cmu.edu/~kmcrane/Projects/HeatMethod/paper.pdf
+* Navigating Intrinsic Triangulations: https://www.cs.cmu.edu/~kmcrane/Projects/NavigatingIntrinsicTriangulations/index.html
+* Geometry Processing with Intrinsic Triangulations: https://markjgillespie.com/Research/int-tri-course/int_tri_course.pdf
 
 **Required Skills:** Geometry Processing, C++14
 
