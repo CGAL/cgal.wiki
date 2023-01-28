@@ -10,7 +10,7 @@
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Demonstrating 2D Arrangements Embedded on the Sphere](#demonstrating-2d-arrangements-embedded-on-the-sphere)
   * [Intrinsic Delaunay Triangulations](#intrinsic-delaunay-triangulations)
-  * [Octree-based (Screened) Poisson Reconstruction](#octree-based-(screened)-poisson-reconstruction)
+  * [Octree-based (Screened) Poisson Reconstruction](#octree-based-screened-poisson-reconstruction)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
