@@ -7,6 +7,8 @@
   * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
   * [Constraint-based Point Set Denoising](#constraint-based-point-set-denoising)
   * [Approximated (Discrete) Centroidal Voronoi Diagrams](#approximated-discrete-centroidal-voronoi-diagrams)
+  * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
+  * [Demonstrating 2D Arrangements Embedded on the Sphere](#demonstrating-2d-arrangements-embedded-on-the-sphere)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
 
@@ -116,6 +118,32 @@ References:
 **Required Skills:** C++14, Geometry Processing, Mesh Processing
 
 **Contact:** sebastien.loriot@cgal.org
+
+**Duration:** 350h
+
+### Enhancing the 2D Regularized Boolean Operation Demo
+**Mentor**: Efi Fogel
+
+**Project description:**
+The new demonstration program of the "2D Regularized Boolean Oprations" package demonstrates various operations on polygons, such as, union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves.
+
+**Required Skills:** Qt5, geometry, code development tools (e.g., git), and C++14 proficiency
+
+**Contact:** proficiency
+
+**Duration:** 350h
+
+### Demonstrating 2D Arrangements Embedded on the Sphere
+**Mentor**: Efi Fogel
+
+**Project description:**
+Recently the "2D Arrangement" package of CGAL has been enhanced with the support of 2D arrangement of geodesic arcs embedded on the sphere. Demonstrating such an arrangement graphically requires rendering in three dimensions, a.k.a. 3D graphics. This project consists of two parts:
+1. Implementing a simple drawing program that displays any given arrangement
+2. Enhancing the 2D Arrangement demo program to display arrangements on the sphere
+
+**Required Skills:** Qt5, geometry, 3D graphics, code development tools (e.g., git), and C++14 proficiency
+
+**Contact:** efifogel@gmail.com
 
 **Duration:** 350h
 
