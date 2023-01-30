@@ -13,7 +13,7 @@
   * [Octree-based (Screened) Poisson Reconstruction](#octree-based-screened-poisson-reconstruction)
   * [Upgrading the 3D Demo to Qt6](#upgrading-the-3d-demo-to-qt6)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
-* [Previous Year Project Ideas Pages](#previous-year-project-ideas-pages)
+* [Previous Year Project Ideas Pages](#previous-project-ideas-and-successful-projects)
 
 <!--TOC-->
 
@@ -221,7 +221,7 @@ the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inri
   * Are you more interested in the theory/scientific aspect of CGAL, or do you feel more like a hacker?
   * What are your long-term wishes in terms of job?
 
-## Previous Year Project Ideas Pages
+## Previous Project Ideas and Successful Projects
 * [2022](GSoC_2022)
 * [2021](GSoC_2021)
 * [2020](GSoC_2020)
