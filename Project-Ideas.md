@@ -183,6 +183,18 @@ References:
 
 **Duration:** 175h
 
+### Upgrading the 3D Demo to Qt6
+**Mentor**: Andreas Fabri
+
+**Project description:**
+All CGAL algorithms dealing with 3D objects are integrated in a GUI application, currently named the Polyhedron demo. While it was in the very beginning really only a demo to visualize a polyhedral surface, this software has grown into a powerful tool that is useful for CGAL developers and CGAL users. 
+
+While the first task is to deal with the changes in the Qt OpenGl support, we have a list of small bugs that should be fixed, as well as several feature requests. 
+
+**Required Skills:** Qt6, OpenGL/Vulkan shaders
+
+**Duration:** 175h
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
