@@ -196,6 +196,20 @@ While the first task is to deal with the changes in the Qt OpenGl support, we ha
 
 **Duration:** 175h
 
+
+### Clustering 3D point clouds
+**Mentors**: Pierre Alliez, Mael Rouxel-Labbe
+
+**Project description:**
+The CGAL library already offers a component for point set processing. We have recently devised a novel algorithm (not yet published) for clustering 3D point clouds, enriched with unoriented normal attributes. Similar to the popular K-means algorithm, the clustering algorithm alternates partitioning and generator updating, where the generators are 3D points representative of the clusters. An optional step can derive a surface triangle mesh connecting the generators to obtain a concise mesh reconstruction algorithm. The objective of this project is to turn our research prototype into a novel component for the CGAL library, with a generic design, modular steps and a documentation for users and developers. 
+
+**Required Skills:** generic C++, point clouds, knowledge of k-means clustering
+
+**Contact:** pierre.alliez@inria.fr
+
+**Duration:** 175h
+
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
 that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
