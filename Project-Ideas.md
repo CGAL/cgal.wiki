@@ -13,6 +13,7 @@
   * [Octree-based (Screened) Poisson Reconstruction](#octree-based-screened-poisson-reconstruction)
   * [Upgrading the 3D Demo to Qt6](#upgrading-the-3d-demo-to-qt6)
   * [Clustering 3D point clouds](#clustering-3d-point-clouds)
+  * [Add Curvature Adaptative Remeshing](#add-curvature-adaptative-remeshing)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -189,9 +190,9 @@ References:
 **Mentor**: Andreas Fabri
 
 **Project description:**
-All CGAL algorithms dealing with 3D objects are integrated in a GUI application, currently named the Polyhedron demo. While it was in the very beginning really only a demo to visualize a polyhedral surface, this software has grown into a powerful tool that is useful for CGAL developers and CGAL users. 
+All CGAL algorithms dealing with 3D objects are integrated in a GUI application, currently named the Polyhedron demo. While it was in the very beginning really only a demo to visualize a polyhedral surface, this software has grown into a powerful tool that is useful for CGAL developers and CGAL users.
 
-While the first task is to deal with the changes in the Qt OpenGl support, we have a list of small bugs that should be fixed, as well as several feature requests. 
+While the first task is to deal with the changes in the Qt OpenGl support, we have a list of small bugs that should be fixed, as well as several feature requests.
 
 **Required Skills:** Qt6, OpenGL/Vulkan shaders
 
@@ -202,7 +203,7 @@ While the first task is to deal with the changes in the Qt OpenGl support, we ha
 **Mentors**: Pierre Alliez, Mael Rouxel-Labbe
 
 **Project description:**
-The CGAL library offers a component for point set processing. We have recently devised a novel algorithm (not yet published) for clustering 3D point clouds, enriched with unoriented normal attributes. Similar to the popular K-means algorithm, the clustering algorithm alternates partitioning and generator updating, where the generators are 3D points representative of the clusters. An optional step can derive a surface triangle mesh connecting the generators to obtain a concise mesh reconstruction algorithm. The objective of this project is to turn our research prototype into a novel component for the CGAL library, with a generic design, modular steps and a documentation for users and developers. 
+The CGAL library offers a component for point set processing. We have recently devised a novel algorithm (not yet published) for clustering 3D point clouds, enriched with unoriented normal attributes. Similar to the popular K-means algorithm, the clustering algorithm alternates partitioning and generator updating, where the generators are 3D points representative of the clusters. An optional step can derive a surface triangle mesh connecting the generators to obtain a concise mesh reconstruction algorithm. The objective of this project is to turn our research prototype into a novel component for the CGAL library, with a generic design, modular steps and a documentation for users and developers.
 
 **Required Skills:** generic C++, 3D point clouds, knowledge of k-means clustering, basic knowledge in linear algebra
 
@@ -210,6 +211,21 @@ The CGAL library offers a component for point set processing. We have recently d
 
 **Duration:** 175h
 
+### Add Curvature Adaptative Remeshing
+**Mentor**: Jane Tournois and Sébastien Loriot
+
+**Project description:**
+CGAL provides a way to isotropically remesh a triangle mesh using the function [`isotropic_remeshing()`](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#gad3d03890515ae8103bd32a30a3486412)
+based on [1] (+ some internal enhancement to handle constrained edges, constrained vertices, ...). The goal of this project is to extend the function to incorporate curvature adaptative edge length as described in [2]. [#4891](https://github.com/CGAL/cgal/pull/4891) is the initial step containing the update of the API of the remeshing function to implement the new functionality.
+
+- [1] M. Botsch and L. Kobbelt. A remeshing approach to multiresolution modeling. In Proceedings of the 2004 Eurographics/ACM SIGGRAPH symposium on Geometry processing, pages 185–192. ACM, 2004.
+- [2] [Dunyach M, Vanderhaeghe D, Barthe L, Botsch M. Adaptive Remeshing for Real-Time Mesh Deformation. In: Eurographics Short Papers. 2013: 29-32.](https://hal.archives-ouvertes.fr/hal-01295339/document)
+
+**Required Skills:** C++14, Geometry Processing
+
+**Contact:** jane.tournois@geometryfactory.com
+
+**Duration:** 175h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible, that is
