@@ -182,7 +182,7 @@ References:
 
 **Contact:** mael.rouxel.labbe@geometryfactory.com
 
-**Duration:** 175h
+**Duration:** 350h
 
 ### Upgrading the 3D Demo to Qt6
 **Mentor**: Andreas Fabri
