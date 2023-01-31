@@ -12,9 +12,9 @@
   * [Intrinsic Delaunay Triangulations](#intrinsic-delaunay-triangulations)
   * [Octree-based (Screened) Poisson Reconstruction](#octree-based-screened-poisson-reconstruction)
   * [Upgrading the 3D Demo to Qt6](#upgrading-the-3d-demo-to-qt6)
-  * [Clustering 3D point clouds](#clustering)
+  * [Clustering 3D point clouds](#clustering-3d-point-clouds)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
-* [Previous Years Projects](#previous-project-ideas-and-successful-projects)
+* [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
 <!--TOC-->
 
