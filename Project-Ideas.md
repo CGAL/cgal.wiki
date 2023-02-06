@@ -2,7 +2,6 @@
 
 # Table of Contents
 * [GSoC 2023 Projects](#gsoc-2023-projects)
-  * [Project Ideas Template Title](#project-ideas-template-title)
   * [Point Sampling of Triangle Meshes with Poisson Disc Sampling](#point-sampling-of-triangle-meshes-with-poisson-disc-sampling)
   * [Geodesic Distance Computation Improvements](#geodesic-distance-computation-improvements)
   * [Constraint-based Point Set Denoising](#constraint-based-point-set-denoising)
@@ -25,18 +24,6 @@ On this page we present some project ideas as well the [information](#informatio
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 
 ## GSoC 2023 Projects
-### Project Ideas Template Title
-**Mentor**: Mentor Name
-
-**Project description:**
-Project description with link to publications if needed
-
-**Required Skills:** List of keywords (C++11, C++14, Triangulation, Arrangement, OpenGL, ...)
-
-**Contact:** Put here the email address which should be used by applicants
-
-**Duration:** 175h/350h
-
 ### Point Sampling of Triangle Meshes with Poisson Disc Sampling
 **Mentor**: Sébastien Loriot
 
