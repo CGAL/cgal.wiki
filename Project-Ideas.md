@@ -215,8 +215,7 @@ based on [1] (+ some internal enhancement to handle constrained edges, constrain
 **Duration:** 175h
 
 ## Information Candidates Should Supply
-The application process has several steps. Before contacting anybody verify that you are eligible, that is
-that you are enrolled as student, don't get a tuition fee, etc. The next step is to contact the mentor
+The application process has several steps. Before contacting anybody verify that you are eligible. The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
 done. The next step is to work out more details and to contact the mentoring organization by providing
 the following information by email to [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr):
