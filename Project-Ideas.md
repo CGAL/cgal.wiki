@@ -184,7 +184,9 @@ While the first task is to deal with the changes in the Qt OpenGl support, we ha
 
 **Required Skills:** Qt6, OpenGL/Vulkan shaders
 
-**Duration:** 175h
+**Contact:** andreas.fabri@geometryfactory.com
+
+**Duration:** 175h or 350h
 
 ### Clustering 3D point clouds
 **Mentors**: Pierre Alliez, Mael Rouxel-Labbe
