@@ -101,7 +101,7 @@ The contribution can be incremental. Coding the simple uniform simplification al
 should be relatively easy, while more complex metrics (anisotropic, quadric-based) [3],
 and simplification with guarantees [4] are more demanding.
 
-References:
+**References:**
 * [1] ACVD source code : [https://github.com/valette/ACVD](https://github.com/valette/ACVD)
 * [2] S. Valette and J.-M. Chassery, Approximated Centroidal Voronoi Diagrams for Uniform Polygonal Mesh Coarsening, Computer Graphics Forum (Eurographics 2004 proceedings), Vol. 23, No. 3, September 2004, pp. 381-389. [PDF](https://hal.archives-ouvertes.fr/hal-00534535)
 * [3] S. Valette,J.-M. Chassery and R. Prost, Generic remeshing of 3D triangular meshes with metric-dependent discrete Voronoi Diagrams, IEEE Transactions on Visualization and Computer Graphics, Volume 14, no. 2, pages 369-381, 2008. [PDF](https://hal.archives-ouvertes.fr/hal-00537025)
@@ -146,7 +146,7 @@ Recently the "2D Arrangement" package of CGAL has been enhanced with the support
 **Project description:**
 Intrinsic Delaunay triangulations (IDT) are a way to improve the quality of the elements of a mesh through remeshing that preserves geometry. IDTs are employed deep within the CGAL [Heat Method](https://doc.cgal.org/latest/Heat_method_3/index.html#Chapter_HeatMethod) package. This project consists in generalizing Heat Method's IDT to a [BGL Graph Adapter](https://doc.cgal.org/latest/BGL/group__PkgBGLAdaptors.html) to make it usable within other types of mesh processing algorithms. IDT have further been improved in more recent papers, which our implementation could be enhanced with.
 
-References:
+**References:**
 * The Heat Method for Distance Computation: https://www.cs.cmu.edu/~kmcrane/Projects/HeatMethod/paper.pdf
 * Navigating Intrinsic Triangulations: https://www.cs.cmu.edu/~kmcrane/Projects/NavigatingIntrinsicTriangulations/index.html
 * Geometry Processing with Intrinsic Triangulations: https://markjgillespie.com/Research/int-tri-course/int_tri_course.pdf
@@ -163,7 +163,7 @@ References:
 **Project description:**
 Poisson Surface reconstruction is one of the most classic surface reconstruction algorithms. An implementation exists within CGAL in the package [Poisson Surface Reconstruction](https://doc.cgal.org/latest/Poisson_surface_reconstruction_3/index.html#Chapter_Poisson_Surface_Reconstruction). Contrary to the seminal paper, our implementation is based on Delaunay triangulations rather than octrees, for historical reasons: at the time of the implementation, there was no octree within CGAL. Improvements have been made to the Poisson reconstruction method in newer papers, specifically the so-called Screened Poisson reconstruction. Unfortunately, this improvement does not translate very well to our triangulation-based implementation. In a very recent release, octrees have finally made it into CGAL. The scope of this project is to re-implement the current Poisson surface reconstruction method but using the CGAL octree as the underlying structure. If the project is progressing well, we will also implement the enhanced "Screened Poisson reconstruction" algorithm.
 
-References:
+**References:**
 * Poisson Surface Reconstruction: https://www.cse.iitd.ac.in/~mcs112609/poission.pdf
 * Screened Poisson Reconstruction: https://www.cs.jhu.edu/~misha/MyPapers/ToG13.pdf
 * https://github.com/mkazhdan/PoissonRecon
