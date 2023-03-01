@@ -180,7 +180,9 @@ Poisson Surface reconstruction is one of the most classic surface reconstruction
 **Project description:**
 All CGAL algorithms dealing with 3D objects are integrated in a GUI application, currently named the Polyhedron demo. While it was in the very beginning really only a demo to visualize a polyhedral surface, this software has grown into a powerful tool that is useful for CGAL developers and CGAL users.
 
-While the first task is to deal with the changes in the Qt OpenGl support, we have a list of small bugs that should be fixed, as well as several feature requests.
+By the end of May 2023, the latest version of Qt5 (version [5.15](https://www.qt.io/blog/qt-5.15-released) will no longer be supported by qt.io, and all users should migrate to Qt6 as soon as possible. The goal of this project is to [port all Qt code of CGAL from Qt5 to Qt6](https://doc.qt.io/qt-6/portingguide.html). A secondary goal will be to migrate our OpenGL code to the new [Qt Shader Tools](https://doc.qt.io/qt-6/qtshadertools-index.html).
+
+In addition, we have a list of small bugs that should be fixed, as well as several feature requests.
 
 **Required Skills:** Qt6, OpenGL/Vulkan shaders
 
