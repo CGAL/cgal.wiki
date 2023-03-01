@@ -75,7 +75,7 @@ While CGAL does provide [two smoothing strategies](https://doc.cgal.org/latest/P
 In this context, we propose to add to CGAL an implementation of [constraint-based point set denoising](https://www.sciencedirect.com/science/article/pii/S0097849318300797).
 A possible extension of the project would be to also implement [the corresponding mesh denoising version](https://ieeexplore.ieee.org/document/8012522/authors).
 
-**Resources**
+**Resources:**
 * [CGAL Point Set processing package](https://doc.cgal.org/latest/Point_set_processing_3/index.html)
 * [CGAL Tutorial on Surface Reconstruction from Point Clouds (including outlier detection and smoothing)](https://doc.cgal.org/latest/Manual/tuto_reconstruction.html)
 * [CGAL smoothing strategies](https://doc.cgal.org/latest/Point_set_processing_3/index.html#Point_set_processing_3Smoothing)
