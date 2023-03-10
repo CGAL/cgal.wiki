@@ -13,7 +13,7 @@
   * [Upgrading the 3D Demo to Qt6](#upgrading-the-3d-demo-to-qt6)
   * [Clustering 3D point clouds](#clustering-3d-point-clouds)
   * [Add Curvature Adaptative Remeshing](#add-curvature-adaptative-remeshing)
-  * [Non-rigid Iterative Closest Point](#non-rigid-iterative-clostest-point)
+  * [Non-rigid Iterative Closest Point](#non-rigid-iterative-closest-point)
   * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
