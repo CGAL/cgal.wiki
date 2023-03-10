@@ -13,6 +13,7 @@
   * [Upgrading the 3D Demo to Qt6](#upgrading-the-3d-demo-to-qt6)
   * [Clustering 3D point clouds](#clustering-3d-point-clouds)
   * [Add Curvature Adaptative Remeshing](#add-curvature-adaptative-remeshing)
+  * [Non-rigid Iterative Closest Point](#non-rigid-iterative-clostest-point)
   * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
@@ -203,7 +204,7 @@ The CGAL library offers a component for point set processing. We have recently d
 **Duration:** 175h
 
 ### Add Curvature Adaptative Remeshing
-**Mentor**: Jane Tournois and Sébastien Loriot
+**Mentors**: Jane Tournois and Sébastien Loriot
 
 **Project description:**
 CGAL provides a way to isotropically remesh a triangle mesh using the function [`isotropic_remeshing()`](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#gad3d03890515ae8103bd32a30a3486412)
@@ -217,6 +218,24 @@ based on [1] (+ some internal enhancement to handle constrained edges, constrain
 **Contact:** jane.tournois@geometryfactory.com
 
 **Duration:** 175h
+
+### Non-rigid Iterative Closest Point
+
+**Mentors**: Roberto M. Dyke and Mael Rouxel-Labbe
+
+**Project description:**
+Non-rigid Iterative Closest Point, or N-ICP for short, (as described [1]) is a classic method used for the registration of non-rigidly deforming shapes. Non-rigid registration seeks to find a series of transformations that aligns one surface to another. This process is a necessary step prior to performing tasks such as shape analysis, dynamic surface reconstruction, and object retrieval. As well as its simplicity, a key benefit of the N-ICP algorithm is its extensibility, allowing it to be adapted/enhanced for specific applications. Currently, there is no implementation of N-ICP within CGAL. This project seeks to develop a novel component for the CGAL library that follows the common design practices used in Open Source projects. For the novice in linear algebra, this project offers an excellent opportunity to be guided through the process of designing a large-scale linear system, and use linear solver libraries.
+
+
+ - [1] Sofien Bouaziz, Andrea Tagliasacchi, Hao Li, and Mark Pauly. 2016. "Modern techniques and applications for real-time non-rigid registration," In SIGGRAPH ASIA 2016 Courses, Association for Computing Machinery. doi: 10.1145/2988458.2988490.
+
+**Required Skills:** C++ proficiency, code development tools (e.g., git), basic knowledge of linear algebra (e.g., matrix multiplication, inner products)
+
+Contact: roberto-marco.dyke@inria.fr
+
+Duration: 350h
+
+
 
 ### CGAL Python Bindings: type annotations and examples
 **Mentor**: Efi Fogel
