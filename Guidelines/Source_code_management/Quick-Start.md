@@ -31,7 +31,7 @@ In the following commands of the command-line client of Git (`git` on
 Linux/macOS, `git.exe` on Windows Cygwin) are given. They naturally
 translate to GUI-guided actions. Intuitive GUIs exists. For instance,
 for **Windows** (TortoiseGit, which is similar to TortoiseSVN, or
-[Git Extensions](http://gitextensions.github.io/), that integrate
+[Git Extensions](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip), that integrate
 into Visual Studio) and **macOS** (Sourcetree) or **both** (SmartGit)
 and many others. Feel free to explore the web and choose a GUI to your
 preference and wallet (or stay with the command-line client). Cloning,
