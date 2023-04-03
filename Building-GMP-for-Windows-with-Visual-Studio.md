@@ -1,6 +1,6 @@
 ## Compile GMP using vcpkg
 
-* Install VCPKG with (see [here](https://vcpkg.io/en/getting-started.html) for more details). Note that the third command (`cmd`) should be run from the `x64 Native Tools Command Prompt for VS 2022` (or another version of your choice):
+* Install VCPKG (also described [here](https://vcpkg.io/en/getting-started.html) for more details) from the MSVC command prompt `x64 Native Tools Command Prompt for VS 2022` (or another version of your choice):
 ```
 git clone https://github.com/Microsoft/vcpkg --depth=1
 cd vcpkg
