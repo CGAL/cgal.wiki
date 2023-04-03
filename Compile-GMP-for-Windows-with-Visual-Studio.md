@@ -21,6 +21,18 @@ Unzip this archive, it contains the headers and libraries to use GMP.
 
 ## Add custom compiler options
 
+It is possible to add custom compiler and linker options in the compilation described above.
+To do so, modify the triplet file that is used for compilation. In the case mentioned above, modify `vcpkg/triplets/x64-windows-static.cmake`,
+by adding the following lines 
+```
+string(APPEND VCPKG_CXX_FLAGS_RELEASE " /ANOTHER_COMPILATION_FLAG")
+string(APPEND VCPKG_C_FLAGS_RELEASE " /ANOTHER_COMPILATION_FLAG")
+string(APPEND VCPKG_LINKER_FLAGS_RELEASE " /ANOTHER_LINK_FLAG")
+
+string(APPEND VCPKG_CXX_FLAGS_DEBUG " /ANOTHER_COMPILATION_FLAG")
+string(APPEND VCPKG_C_FLAGS_DEBUG " /ANOTHER_COMPILATION_FLAG")
+string(APPEND VCPKG_LINKER_FLAGS_DEBUG " /ANOTHER_LINK_FLAG")
+```
 
 ## About MPIR
 It is also possible to install [MPIR](https://mpir.org/) instead of GMP. MPIR is a fork of GMP, with same interface.
