@@ -35,6 +35,19 @@ string(APPEND VCPKG_C_FLAGS_DEBUG " /ANOTHER_COMPILATION_FLAG")
 string(APPEND VCPKG_LINKER_FLAGS_DEBUG " /ANOTHER_LINK_FLAG")
 ```
 
+## Static Vs Dynamic CRT
+
+To have consistent compilation options between the CGAL examples (the `/MD` compilation option) and the GMP and MPFR libraries used, create a new triplet containing the following setup
+```
+set(VCPKG_TARGET_ARCHITECTURE x64)
+set(VCPKG_LIBRARY_LINKAGE static)
+set(VCPKG_CRT_LINKAGE dynamic)
+
+# specify the MSVC toolset (optional)
+set(VCPKG_PLATFORM_TOOLSET "v143")
+set(VCPKG_DEP_INFO_OVERRIDE_VARS "v143")
+```
+
 ## About MPIR
 It is also possible to install [MPIR](https://mpir.org/) instead of GMP. MPIR is a fork of GMP, with same interface.
 To install MPIR, run `vcpkg install mpir`. Note that this requires to delete GMP package first, because only one of MPIR or GMP can be installed.
