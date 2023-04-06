@@ -9,7 +9,7 @@ cmd /c bootstrap-vcpkg.bat
 
 * Compile GMP with vcpkg (still in the Native VS command prompt) with
 ```
-vcpkg install gmp --triplet=x64-windows-static
+vcpkg install gmp --triplet=x64-windows
 ```
 
 At the end of the compilation process, a message mentioning the path to a ZIP archive is displayed. In my setup, it was 
