@@ -31,7 +31,7 @@ and the [public developer manual](https://doc.cgal.org/latest/Manual/dev_manual.
 13. [ The CGAL web site](Tools#website)
 14. [ Android Cross-Compilation](https://github.com/CGAL/cgal/wiki/Cross-Compilation-of-CGAL-for-Android)
 15. [ Linux X86 ARM Cross Compilation ](https://github.com/CGAL/cgal/wiki/Linux-X86-ARM-Cross-Compilation)
-16. [ Building dependencies]
+16. [ Building dependencies](Building-dependencies)
 0. [[Maintenance of the integration branch]]
 
 ## Technical background information
