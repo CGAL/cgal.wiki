@@ -22,7 +22,7 @@ Unzip this archive, it contains the headers and libraries to use GMP.
 ## Add custom compiler options
 
 It is possible to add custom compiler and linker options in the compilation described above.
-To do so, modify the triplet file that is used for compilation. In the case mentioned above, modify `vcpkg/triplets/x64-windows-static.cmake`,
+To do so, modify the triplet file that is used for compilation. In the case mentioned above, modify `vcpkg/triplets/x64-windows.cmake`,
 by adding the following lines before running the `vcpkg install` command :
 
 ```
@@ -37,7 +37,8 @@ string(APPEND VCPKG_LINKER_FLAGS_DEBUG " /ANOTHER_LINK_FLAG")
 
 ## Static Vs Dynamic CRT
 
-To have consistent compilation options between the CGAL examples (the `/MD` compilation option) and the GMP and MPFR libraries used, create a new triplet containing the following setup
+To have consistent compilation options between the CGAL examples (the `/MD` compilation option) and the GMP and MPFR libraries used, create a new triplet based on `vcpkg/triplets/x64-windows.cmake`. Add the following setup and save it as `vcpkg/triplets/x64-windows-vc143.cmake` (for example) 👍 
+
 ```
 set(VCPKG_TARGET_ARCHITECTURE x64)
 set(VCPKG_LIBRARY_LINKAGE dynamic) #to get the dlls built
@@ -46,6 +47,11 @@ set(VCPKG_CRT_LINKAGE dynamic) #to be consistent with `/MD`
 # specify the MSVC toolset (optional)
 set(VCPKG_PLATFORM_TOOLSET "v143")
 set(VCPKG_DEP_INFO_OVERRIDE_VARS "v143")
+```
+
+To use this new triplet along with its customization, the installation command becomes
+```
+vcpkg install gmp --triplet=x64-windows-vc143
 ```
 
 ## About MPIR
