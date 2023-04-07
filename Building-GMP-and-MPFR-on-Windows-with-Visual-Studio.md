@@ -37,12 +37,16 @@ string(APPEND VCPKG_LINKER_FLAGS_DEBUG " /ANOTHER_LINK_FLAG")
 
 ## Static Vs Dynamic CRT
 
-To have consistent compilation options between the CGAL examples (the `/MD` compilation option) and the GMP and MPFR libraries used, create a new triplet based on `vcpkg/triplets/x64-windows.cmake`. Add the following setup and save it as `vcpkg/triplets/x64-windows-vc143.cmake` (for example) 👍 
+To have consistent compilation options between the CGAL examples (the `/MD` compilation option) and the GMP and MPFR libraries used, create a new triplet based on `vcpkg/triplets/x64-windows.cmake`. Add the following setup and save it as `vcpkg/triplets/x64-windows-vc143.cmake` (for example)
 
 ```
 set(VCPKG_TARGET_ARCHITECTURE x64)
+
+# `VCPKG_LIBRARY_LINKAGE` determines if a library/port is build as a static or dynamic library
 set(VCPKG_LIBRARY_LINKAGE dynamic) #to get the dlls built
-set(VCPKG_CRT_LINKAGE dynamic) #to be consistent with `/MD`
+
+# `VCPKG_CRT_LINKAGE` determines if the static (`/MT(d)`) or dynamic (`/MD(d)`) CRT (C runtime) is used
+set(VCPKG_CRT_LINKAGE dynamic)
 
 # specify the MSVC toolset (optional)
 set(VCPKG_PLATFORM_TOOLSET "v143")
