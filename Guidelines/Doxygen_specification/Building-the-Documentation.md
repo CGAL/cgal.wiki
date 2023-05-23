@@ -13,7 +13,7 @@
   * [Testing the Documentation](#testing-the-documentation)
   * [Releasing the Documentation](#releasing-the-documentation)
   * [Changing things](#changing-things)
-* [Building the Documentation in a Pull Request](#building-the-documentation-pr)
+* [Building the Documentation in a Pull Request](#building-the-documentation-in-a-pull-request)
 
 <!--TOC-->
 
