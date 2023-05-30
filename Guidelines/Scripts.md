@@ -24,7 +24,7 @@
     * [RELEASE_NR and last_release_id](#release_nr-and-last_release_id)
     * [list_test_packages](#list_test_packages)
     * [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
-
+    * [Upload precompiled demos for Windows](#collect_precompiled_demos_windows)
 <!--TOC-->
 
 There are a number of tools that automate some of the tedious and
@@ -858,3 +858,14 @@ This is the script that leads everything. Possible options are
 - `-s`  : Show progress. Verbose mode.
 - `-k`  : Keep the compiled results.
 - `-g`  : Run from a git branch
+
+#### Upload precompiled demos for Windows
+The Windows test platforms using `ctest` can upload, along with the testsuite results, a `tar.gz` archive containing one directory `Package_demo` for each package demo built during the testsuite process.
+
+To activate that option for a given Windows platform, the file `${REFERENCE_PLATFORMS_DIR}/${PLATFORM}/setup` 
+must be modified by adding :
+```
+export Qt5_INSTALLATION_DIR="`cygpath C:/Qt/5.15.2/msvc2015_64`"
+export COLLECT_DEMOS_BINARIES='y'
+``` 
+The resulting will be uploaded to [~cgaltest/incoming/ ](https://cgal.geometryfactory.com/~cgaltest/incoming/)
