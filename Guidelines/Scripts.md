@@ -24,7 +24,7 @@
     * [RELEASE_NR and last_release_id](#release_nr-and-last_release_id)
     * [list_test_packages](#list_test_packages)
     * [autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
-    * [Upload precompiled demos for Windows](#collect_precompiled_demos_windows)
+    * [Upload precompiled demos for Windows](#upload-precompiled-demos-for-windows)
 <!--TOC-->
 
 There are a number of tools that automate some of the tedious and
