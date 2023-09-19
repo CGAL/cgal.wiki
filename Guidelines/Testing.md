@@ -671,7 +671,7 @@ your\_program.gcno. Finally, you can run `gcov your_program.cpp`. This
 will generate a number of files with the ending `.gcov` which contain
 annotated source code. View it in a text editor. Here is a simple
 example:
-```
+```c++
        #include<iostream>
 
        using namespace std;
@@ -710,7 +710,7 @@ gcov test.cpp
 `gcov` will create a file `test.cpp.gcov` containing the following output
 (or very similar):
 
-```
+```c++
 #include<iostream>
 
 using namespace std;
