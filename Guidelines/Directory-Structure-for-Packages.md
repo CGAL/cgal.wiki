@@ -64,6 +64,8 @@ The directory structure of a package named Package should be as follows:
                          +- long_description.txt
                          |
                          +- maintainer
+                         |
+                         +- dependencies
 ```
 -   `include/CGAL`
      contains the `.h` files for the package.
@@ -127,6 +129,8 @@ The directory structure of a package named Package should be as follows:
   Jenny Doe `<jenny@mpi-sb.mpg.de>
   Adam Smithee `<adam.smith@inria.fr>
 ```
+-   `package_info/Package/dependencies`
+     lists the packages from which the package `#include`s
 
 A package has a name, which identifies it. This name should obey the
 same rules as for C identifiers: it consists of letters, digits and
