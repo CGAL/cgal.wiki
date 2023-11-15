@@ -425,6 +425,7 @@ We can see that:
 
 A Github action compiles each header separately that is referenced in the manual.
 This checks that each header makes all necessary `#include`.
+It additionally checks for each package `Pkg` whether `Pkg/package_info/Pkg/dependencies` corresponds to the packages `Pkg` depends on.
 
 In order to perform the check locally you need g++ or clang, and you have
 to `CGAL_ENABLE_CHECK_HEADERS` in cmake. 
