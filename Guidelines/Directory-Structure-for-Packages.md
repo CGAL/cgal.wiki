@@ -130,7 +130,7 @@ The directory structure of a package named Package should be as follows:
   Adam Smithee `<adam.smith@inria.fr>
 ```
 -   `package_info/Package/dependencies`
-     lists the packages from which the package `#include`s
+     lists the packages from which the package `#include`
 
 A package has a name, which identifies it. This name should obey the
 same rules as for C identifiers: it consists of letters, digits and
