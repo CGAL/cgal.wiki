@@ -111,6 +111,10 @@ branch is too old. Try: `make Documentation_doc`.
 To build the documentation with Visual Studio, build the `doc` target in
 Visual Studio.
 
+The CMake variable `CGAL_DOC_CREATE_LOGS` allows for more detailed logs in the
+folder (`doc_log`) which shows warnings and errors that may not be shown when
+building the documentation inside Visual Studio.
+
 With a self-built doxygen, or with doxygen from MacPorts
 (`/opt/local/bin/doxygen`) you will probably need to adjust the CMake
 variable `DOXYGEN_EXECUTABLE` to point to the right location.
