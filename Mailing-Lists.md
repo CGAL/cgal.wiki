@@ -9,14 +9,14 @@
 
 ## Public lists
 
+admins: sebastien.loriot@cgal.org and marc.pouget@cgal.org
+
 -   [cgal-discuss@inria.fr](https://sympa.inria.fr/sympa/info/cgal-discuss):
     the cgal users discussion list.
      [nabble forum interface](http://cgal-discuss.949826.n4.nabble.com/)
-     (admins: [@sloriot](https://github.com/sloriot) and marc.pouget@cgal.org)
 -   [cgal-announce@inria.fr](https://sympa.inria.fr/sympa/info/cgal-announce):
     the mailing lists where announcements related to CGAL are posted.
-     (admins: [@sloriot](https://github.com/sloriot) and marc.pouget@cgal.org)
-
+     
 See also the public lists on [cgal.org](https://www.cgal.org/mailing_list.html).
 
 ## Lists available to CGAL developers
