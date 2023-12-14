@@ -39,12 +39,11 @@ admins: sebastien.loriot@cgal.org and marc.pouget@cgal.org
 
 ## Editorial board list
 
-
-The private list of the CGAL editorial board
+The private list of the CGAL editorial board. 
 
 -   [cgal-editorial-board@inria.fr](http://sympa.inria.fr/sympa/info/cgal-editorial-board).
 Moderated by  [@sloriot](https://github.com/sloriot) and marc.pouget@cgal.org.
 
 -   `info@cgal.org` is the public official email address of CGAL for
     general issues. Its only member is cgal-editorial-board@inria.fr.
-    Moderated by  [@sloriot](https://github.com/sloriot) and marc.pouget@cgal.org.
+    
