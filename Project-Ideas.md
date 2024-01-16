@@ -5,6 +5,7 @@
   * [Point Sampling of Triangle Meshes with Poisson Disc Sampling](#point-sampling-of-triangle-meshes-with-poisson-disc-sampling)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
+  * [Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics](#intrinsic-mollification-schemes-for-enhancing-the-heat-method-geodesics)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -72,6 +73,31 @@ This project consists of two parts:
 **Contact:** efifogel@gmail.com
 
 **Duration:** 350h
+
+### Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics
+**Mentors**: Hossam Saeed, Sébastien Loriot
+
+**Project description:**
+CGAL's Heat Method package provides geodesic distance computation methods on triangle meshes, as well as the option of using an Intrinsic Delaunay Triangulation (IDT) of the mesh, which generally improves the quality and stability of the results. While this optional pre-processing step has [recently been updated](https://github.com/CGAL/cgal/pull/5037) to include the basic intrinsic mollification scheme described in [1], the results in [2] show that: a. this scheme can be used independently from IDT to improve the computation and b. more-advanced schemes can be used to further improve the results. It is worth noting that Intrinsic Mollification is a general pre-processing step that can potentially improve the stability of other algorithms that use the cotangent Laplacian when computed on near-degenerate triangles, more details are found in [2].
+
+Specifically, the goals of this project include:
+* Primarily:
+  * Exposing Intrinsic Mollification as a separate option for the Heat Method Computation (Independent from IDT).
+  * Implementing the more-advanced schemes described in [2] and carefully comparing them to the basic scheme (Both on IDT and independently).
+* Secondarily:
+  * Investigating the possibility of using Intrinsic Mollification to improve the results of other CGAL packages and algorithms, and implementing it if possible.
+
+**References & Resources:**
+- [1] [N. Sharp & K. Crane "A Laplacian for Nonmanifold Triangle Meshes" (2020)](https://www.cs.cmu.edu/~kmcrane/Projects/NonmanifoldLaplace/NonmanifoldLaplace.pdf) (section 4.5).
+- [2] [H. Saeed, I. Costa, R. Gloria, S. Arastehfar "Intrinsic Mollification", an SGI Project Article](https://summergeometry.org/sgi2023/intrinsic-mollification/) (section 5.6 is especially relevant)
+- A rough CGAL implementation of the basic scheme can be found [here](https://github.com/SGI-2023/intrinsic_mollification/tree/main/src/cgal/Heat_method_3/include/CGAL/Heat_method_3/internal/intrinsic_mollification).
+- An implementation of more schemes (in Python) can be found [here](https://github.com/SGI-2023/intrinsic_mollification/blob/main/src/Mollification.py)
+
+**Required Skills:** C++17, Geometry Processing, Mesh Processing
+
+**Contact:** hossoh91@gmail.com, sebastien.loriot@cgal.org
+
+**Duration:** 175h or 350h (if including secondary goals)
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
