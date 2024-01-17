@@ -90,7 +90,7 @@ Specifically, the goals of this project include:
 **References & Resources:**
 - [1] [N. Sharp & K. Crane "A Laplacian for Nonmanifold Triangle Meshes" (2020)](https://www.cs.cmu.edu/~kmcrane/Projects/NonmanifoldLaplace/NonmanifoldLaplace.pdf) (section 4.5).
 - [2] [H. Saeed, I. Costa, R. Gloria, S. Arastehfar "Intrinsic Mollification", an SGI Project Article](https://summergeometry.org/sgi2023/intrinsic-mollification/) (section 5.6 is especially relevant)
-- A rough CGAL implementation of the basic scheme can be found [here](https://github.com/SGI-2023/intrinsic_mollification/tree/main/src/cgal/Heat_method_3/include/CGAL/Heat_method_3/internal/intrinsic_mollification).
+- A rough CGAL implementation of some of the schemes can be found [here](https://github.com/SGI-2023/intrinsic_mollification/tree/main/src/cgal/Heat_method_3/include/CGAL/Heat_method_3/internal/intrinsic_mollification).
 - An implementation of more schemes (in Python) can be found [here](https://github.com/SGI-2023/intrinsic_mollification/blob/main/src/Mollification.py)
 
 **Required Skills:** C++17, Geometry Processing, Mesh Processing
