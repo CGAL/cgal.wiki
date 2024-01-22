@@ -101,7 +101,7 @@ Specifically, the goals of this project include:
 **Duration:** 175h or 350h (if including secondary goals)
 
 ### Manifold Meshing with Guaranteed Smallest Edge Length
-**Mentor**: Martin Skrodzki (+ someone from Geometry Factory/a CGAL developer for coding questions)
+**Mentor**: Martin Skrodzki, Sven Oesau
 
 **Project description:**
 Point cloud meshing is an important topic present in different fields of research and various applications such as reverse engineering, rapid prototyping, or architecture. 
