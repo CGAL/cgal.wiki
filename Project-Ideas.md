@@ -6,6 +6,7 @@
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
   * [Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics](#intrinsic-mollification-schemes-for-enhancing-the-heat-method-geodesics)
+  * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -98,6 +99,31 @@ Specifically, the goals of this project include:
 **Contact:** hossoh91@gmail.com, sebastien.loriot@cgal.org
 
 **Duration:** 175h or 350h (if including secondary goals)
+
+### Manifold Meshing with Guaranteed Smallest Edge Length
+**Mentor**: Martin Skrodzki (+ someone from Geometry Factory/a CGAL developer for coding questions)
+
+**Project description:**
+Point cloud meshing is an important topic present in different fields of research and various applications such as reverse engineering, rapid prototyping, or architecture. 
+While CGAL currently provides different meshing options via a Poisson approach, an Advancing Front algorithm, or a scale-space technique, the implemented solutions do not come with a guarantee on the output.
+Therefore, we propose the implementation of an algorithm that provides a guarantee for the output mesh to be both manifold and adhere to a minimum edge length.
+The latter contributes to triangle quality as it prevents slivers and other malformed triangles.
+
+We propose to implement the algorithm as an additional option for meshing point sets with CGAL.
+The project can be extended to use the algorithm also for remeshing of existing meshes to improve their quality.
+Further, a preliminary feature detection step can be implemented to make the algorithm feature-preserving.
+These additional steps would make the algorithm a 350h project.
+
+Resources:
+* The paper to be implemented: ["Isotropic Point Cloud Meshing using unit Spheres (IPCMS)"](https://arxiv.org/abs/2305.07570) (ArXiv Version, will be presented at the International Meshing Round Table 2024)
+* [Supplementary Material to the paper](https://graphics.tudelft.nl/guaranteed-smallest-edge-length-manifold-meshing)
+* Already existing [CGAL Reconstruction from Point Clouds](https://doc.cgal.org/latest/Manual/tuto_reconstruction.html) using Poisson, Advancing Front, and Scale Space and the [CGAL Polygonal Surface Reconstruction](https://doc.cgal.org/latest/Polygonal_surface_reconstruction/index.html#Chapter_PolygonalSurfaceReconstruction)
+
+**Required Skills:** C++17, Geometry Processing, Mesh Processing, Point Cloud Processing
+
+**Contact:** m.skrodzki@tudelft.nl
+
+**Duration:** 175h (or 350h when also doing remeshing)
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
