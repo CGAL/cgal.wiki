@@ -131,7 +131,12 @@ Resources:
 
 **Project description:**
 
+The goal of this project is to implement the method of the paper [1] "A template-based approach for parallel hexahedral two-refinement", Steven J. Owen, Ryan M. Shih, Corey D. Ernst; in CGAL. This method allows to generate a locally refined hexahedral mesh, starting from a coarse grid, and using different templates for refinement. It will be implemented using a 3D linear cell complex [2] as underlying data-structure. To implement the different templates, we can use the volumic Query-replace operation [3].
+
 Resources:
+* [1] The paper to be implemented: ["A template-based approach for parallel hexahedral two-refinement"](https://www.osti.gov/servlets/purl/1328173)
+* [2] CGAL [Linear cell complex package](https://doc.cgal.org/latest/Linear_cell_complex/index.html)
+* [3] [Query-replace operations for topologically controlled 3D mesh editing](https://hal.science/hal-03717765) and the [Gitlab repository](https://gitlab.liris.cnrs.fr/gdamiand/3d-query-replace/)
 
 **Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
 
