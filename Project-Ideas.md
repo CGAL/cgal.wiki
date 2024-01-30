@@ -7,6 +7,7 @@
   * [CGAL Python Bindings: type annotations and examples](#cgal-python-bindings-type-annotations-and-examples)
   * [Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics](#intrinsic-mollification-schemes-for-enhancing-the-heat-method-geodesics)
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
+  * [Hexahedral mesh generation](#hexahedral-mesh-generation)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -124,6 +125,19 @@ Resources:
 **Contact:** m.skrodzki@tudelft.nl
 
 **Duration:** 175h (or 350h when also doing remeshing)
+
+### Hexahedral mesh generation
+**Mentor**: Guillaume Damiand
+
+**Project description:**
+
+Resources:
+
+**Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
+
+**Contact:** guillaume.damiand@cnrs.fr
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
