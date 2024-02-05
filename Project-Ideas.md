@@ -9,6 +9,7 @@
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
+  * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
