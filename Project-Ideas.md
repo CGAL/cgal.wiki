@@ -10,6 +10,7 @@
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
   * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
+  * [Homotopy and homology loops on surfaces](#homotopy-and-homology-loops-on-surfaces)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -28,7 +29,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 For various applications, a good sampling of triangle meshes is required. While CGAL provides different sampling strategies
 in the [Polygon Mesh Processing package](https://doc.cgal.org/latest/Polygon_mesh_processing/), blue noise sampling is a
 sampling strategy providing a uniform distribution, especially interesting if coupled with geodesic properties.
-In this context, we propose to add to CGAL an implementation of the classical poisson disk sampling on
+In this context, we propose to add to CGAL an implementation of the classical Poisson disk sampling on
 a triangle mesh. A warm up exercise could be to implementing such a function on a 2D and 3D triangle.
 Various resources are provided below.
 
@@ -107,7 +108,7 @@ Specifically, the goals of this project include:
 **Mentor**: Martin Skrodzki, Sven Oesau
 
 **Project description:**
-Point cloud meshing is an important topic present in different fields of research and various applications such as reverse engineering, rapid prototyping, or architecture. 
+Point cloud meshing is an important topic present in different fields of research and various applications such as reverse engineering, rapid prototyping, or architecture.
 While CGAL currently provides different meshing options via a Poisson approach, an Advancing Front algorithm, or a scale-space technique, the implemented solutions do not come with a guarantee on the output.
 Therefore, we propose the implementation of an algorithm that provides a guarantee for the output mesh to be both manifold and adhere to a minimum edge length.
 The latter contributes to triangle quality as it prevents slivers and other malformed triangles.
@@ -183,7 +184,7 @@ For example, it should be possible to carve the mesh along a given Bézier splin
 
 
 Resources:
-* [1] [b/Surf: interactive Bèzier splines on surfaces](https://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf)
+* [1] [b/Surf: interactive Bézier splines on surfaces](https://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf)
 * [2] [Computing the Riemannian center of mass on meshes](https://cmancinelli.com/wp-content/uploads/2023/06/GMP2023.pdf)
 * [3] [Vector graphics on surfaces using straightedge and compass constructions](https://cmancinelli.com/wp-content/uploads/2022/04/PrimitivesOnSurfaces.pdf)
 
@@ -198,7 +199,7 @@ Resources:
 
 **Project description:**
 
-The project consists in implementing in GCAL algorithms for extracting homotopy and homology loops from triangle meshes representing surfaces of genus higher than zero. The implementation is based on known algorithms (see references); some (non-CGAL) code is available for these algorithms. A first algorithm extracts a minimal system of independent homotopy loops, each consisting of a polyline crossing the mesh, and all passing through a common vertex, called the source: this provides a basis for the homotopy. A second algorithm takes in input the system of loops and relaxes each loop independently, by freeing it from the source and contracting to a homotopic locally shortest loop; this provides a basis for the homology. The final API shall consist of a function in the CGAL library, which takes in input a mesh and provides either a system of either homotopy or homology loops in the form of polylines on the mesh.
+The project consists in implementing in CGAL algorithms for extracting homotopy and homology loops from triangle meshes representing surfaces of genus higher than zero. The implementation is based on known algorithms (see references); some (non-CGAL) code is available for these algorithms. A first algorithm extracts a minimal system of independent homotopy loops, each consisting of a polyline crossing the mesh, and all passing through a common vertex, called the source: this provides a basis for the homotopy. A second algorithm takes in input the system of loops and relaxes each loop independently, by freeing it from the source and contracting to a homotopic locally shortest loop; this provides a basis for the homology. The final API shall consist of a function in the CGAL library, which takes in input a mesh and provides either a system of either homotopy or homology loops in the form of polylines on the mesh.
 
 
 Resources:
