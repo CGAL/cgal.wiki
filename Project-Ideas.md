@@ -145,6 +145,27 @@ Resources:
 
 **Duration:** 350h
 
+### Tetrahedral Isotropic Remeshing Parallelization
+**Mentor**: Jane Tournois
+
+**Project description:**
+
+The goal of this project is to parallelize the code of the [Tetrahedral Remeshing](https://doc.cgal.org/latest/Tetrahedral_remeshing/index.html) algorithm available in CGAL. This multi-material tetrahedral remeshing algorithm [2] is based on local and atomic operations such as edge collapse, edge split and edge flip, that could be performed in parallel to improve the performances of the code. The 3D Triangulations [3] and Tetrahedral Mesh Generation package [4] provide a framework to implement mesh operations concurrently. The same framework will be used to parallelize the remeshing algorithm, with the Intel TBB library [5].
+
+Resources:
+* [1] CGAL [Tetrahedral Remeshing package](https://doc.cgal.org/latest/Tetrahedral_remeshing/index.html)
+* [2] The original publication [Multi-Material Adaptive Volume Remesher](https://perso.telecom-paristech.fr/boubek/papers/MADVolumeRemesher)
+* [3] CGAL [3D Triangulations](https://doc.cgal.org/latest/Triangulation_3/index.html)
+* [4] CGAL [Tetrahedral Mesh Generation package](https://doc.cgal.org/latest/Mesh_3/index.html)
+* [5] Intel [Threading Building Blocks](https://www.intel.com/content/www/us/en/developer/tools/oneapi/onetbb.html)
+
+**Required Skills:** C++17, Mesh Processing, Computational Geometry, Parallelism with TBB
+
+**Contact:** jane.tournois@geometryfactory.com
+
+**Duration:** 350h
+
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
