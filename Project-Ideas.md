@@ -193,6 +193,31 @@ Resources:
 
 **Duration:** 175h
 
+### Homotopy and homology loops on surfaces
+**Mentor**: Enrico Puppo, Sébastien Loriot
+
+**Project description:**
+
+The project consists in implementing in GCAL algorithms for extracting homotopy and homology loops from triangle meshes representing surfaces of genus higher than zero. The implementation is based on known algorithms (see references); some (non-CGAL) code is available for these algorithms. A first algorithm extracts a minimal system of independent homotopy loops, each consisting of a polyline crossing the mesh, and all passing through a common vertex, called the source: this provides a basis for the homotopy. A second algorithm takes in input the system of loops and relaxes each loop independently, by freeing it from the source and contracting to a homotopic locally shortest loop; this provides a basis for the homology. The final API shall consist of a function in the CGAL library, which takes in input a mesh and provides either a system of either homotopy or homology loops in the form of polylines on the mesh.
+
+
+Resources:
+* [1] [J. Erickson and K. Whittlesey. 2005. Greedy optimal homotopy and homology generators.
+In Proc. 16th ACM-SIAM Symp. Disc. Alg., Vol. 5. 1038–1046] (https://jeffe.cs.illinois.edu/pubs/pdf/gohog.pdf)
+* [2] [S.-Q. Xin, Y. He, and C.-W. Fu. 2012. Efficiently Computing Exact Geodesic Loops
+within Finite Steps. IEEE Trans. Vis. Comp. Graphi. 18, 6 (2012), 879–889.](https://ieeexplore.ieee.org/document/5928345/)
+* [3] [C. Mancinelli, G. Nazzaro, F. Pellacini, and E. Puppo. 2022. b/Surf: Interactive Bézier
+Splines on Surfaces.IEEETrans.VIs.Comp.Graph(2022).](http://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf) (only Sec.5.1)
+* [4] [BoolSurf: Boolean Operations on Surfaces
+M Riso, G Nazzaro, E Puppo, A Jacobson, Q Zhou, F Pellacini
+ACM Transactions on Graphics (TOG) 41 (6), 1-13](https://ggg.dibris.unige.it/pdf/boolsurf.pdf) (only Sec.4.4 - Fig.16)
+
+**Required Skills:** C++17, Geometry Processing, notions of Algebraic Topology
+
+**Contact:** enrico.puppo@unige.it, sebastien.loriot@cgal.org
+
+**Duration:** 175h
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
