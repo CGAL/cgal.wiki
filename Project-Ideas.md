@@ -8,6 +8,7 @@
   * [Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics](#intrinsic-mollification-schemes-for-enhancing-the-heat-method-geodesics)
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
+  * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-remeshing-parallel)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
