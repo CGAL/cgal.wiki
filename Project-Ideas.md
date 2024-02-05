@@ -182,7 +182,7 @@ For example, it should be possible to carve the mesh along a given Bézier splin
 
 
 Resources:
-* [1] [b/Surf: interactive Bèzier splines on surfaces] (https://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf)
+* [1] [b/Surf: interactive Bèzier splines on surfaces](https://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf)
 * [2] [Computing the Riemannian center of mass on meshes](https://cmancinelli.com/wp-content/uploads/2023/06/GMP2023.pdf)
 * [3] [Vector graphics on surfaces using straightedge and compass constructions](https://cmancinelli.com/wp-content/uploads/2022/04/PrimitivesOnSurfaces.pdf)
 
