@@ -233,7 +233,7 @@ Resources:
 
 **Required Skills:** C++17, Geometry Processing, Mesh Processing
 
-**Contact:** sebastien.loriot@cgal.org
+**Contact:** sebastien.loriot@cgal.org, s.lopez@brgm.fr
 
 **Duration:** 350h
 
