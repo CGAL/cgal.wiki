@@ -50,6 +50,8 @@ Resources:
 
 **Duration:** 175h
 
+**Starting Date:** Flexible
+
 ### Enhancing the 2D Regularized Boolean Operation Demo
 **Mentor**: Efi Fogel
 
@@ -61,6 +63,8 @@ The new demonstration program of the "2D Regularized Boolean Operations" package
 **Contact:** efifogel@gmail.com
 
 **Duration:** 350h
+
+**Starting Date:** Flexible
 
 ### CGAL Python Bindings: type annotations and examples
 **Mentor**: Efi Fogel
@@ -79,6 +83,8 @@ This project consists of two parts:
 **Contact:** efifogel@gmail.com
 
 **Duration:** 350h
+
+**Starting Date:** Flexible
 
 ### Intrinsic Mollification Schemes for Enhancing the Heat Method Geodesics
 **Mentors**: Hossam Saeed, Sébastien Loriot
@@ -105,6 +111,8 @@ Specifically, the goals of this project include:
 
 **Duration:** 175h or 350h (if including secondary goals)
 
+**Starting Date:** Flexible
+
 ### Manifold Meshing with Guaranteed Smallest Edge Length
 **Mentor**: Martin Skrodzki, Sven Oesau
 
@@ -130,6 +138,8 @@ Resources:
 
 **Duration:** 175h (or 350h when also doing remeshing)
 
+**Starting Date:** Flexible
+
 ### Hexahedral mesh generation
 **Mentor**: Guillaume Damiand
 
@@ -147,6 +157,8 @@ Resources:
 **Contact:** guillaume.damiand@cnrs.fr
 
 **Duration:** 350h
+
+**Starting Date:** Flexible
 
 ### Tetrahedral Isotropic Remeshing Parallelization
 **Mentor**: Jane Tournois
@@ -167,6 +179,8 @@ Resources:
 **Contact:** jane.tournois@geometryfactory.com
 
 **Duration:** 350h
+
+**Starting Date:** Flexible
 
 ### Vector graphics on surfaces
 **Mentor**: Claudio Mancinelli, Sébastien Loriot
@@ -195,6 +209,8 @@ Resources:
 
 **Duration:** 175h
 
+**Starting Date:** Flexible
+
 ### Homotopy and homology loops on surfaces
 **Mentor**: Enrico Puppo, Sébastien Loriot
 
@@ -220,6 +236,8 @@ ACM Transactions on Graphics (TOG) 41 (6), 1-13](https://ggg.dibris.unige.it/pdf
 
 **Duration:** 175h
 
+**Starting Date:** Flexible
+
 ### Robust surface networks discretization
 **Mentor**: Simon Lopez, Sébastien Loriot
 
@@ -236,6 +254,8 @@ Resources:
 **Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 350h
+
+**Starting Date:** Flexible
 
 
 
