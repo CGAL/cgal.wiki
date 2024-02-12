@@ -11,6 +11,7 @@
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
   * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
   * [Homotopy and homology loops on surfaces](#homotopy-and-homology-loops-on-surfaces)
+  * [Robust surface networks discretization](#robust-surface-networks-discretization)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -218,6 +219,25 @@ ACM Transactions on Graphics (TOG) 41 (6), 1-13](https://ggg.dibris.unige.it/pdf
 **Contact:** enrico.puppo@unige.it, sebastien.loriot@cgal.org
 
 **Duration:** 175h
+
+### Robust surface networks discretization
+**Mentor**: Simon Lopez, Sébastien Loriot
+
+**Project description:**
+
+The efficient discretization of implicit surface networks is of importance for many applications ranging from traditional CAD to medical imagery or geological modeling. Though CGAL provide the `Mesh_3` package to approximate generic implicit surfaces, the algorithm requires the detection of all surfaces intersections beforehand to provide good quality results. Nevertheless, in many practical situations, it is perfectly acceptable to approximate implicit functors by piecewise linear functions on a given mesh. Consequently, the first goal of the project will be to implement the algorithm of the paper "Robust computation of implicit surface networks for piecewise linear functions" by Du *et al.* [1] to discretize implicit surface networks. The implementation will rely on the CGAL 3D linear cell complex structure [2] to keep track of discretization and of the splitting of some simplicial cells into smaller parts. The existing algorithm will be adapted to take into account boolean relations between surfaces and otpimizing out the evaluation of some functors. The second part of the project will be devoted to taking into account the discontinuities of a subset of implicit functors along specific network surfaces.
+
+Resources:
+* [1] [Robust computation of implicit surface networks for piecewise linear functions, by *Du* et al.](https://dl.acm.org/doi/10.1145/3528223.3530176) and its [C++ implementation available on github](https://github.com/duxingyi-charles/Robust-Implicit-Surface-Networks)
+* [2] CGAL [Linear cell complex package](https://doc.cgal.org/latest/Linear_cell_complex/index.html)
+
+**Required Skills:** C++17, Geometry Processing, Mesh Processing
+
+**Contact:** sebastien.loriot@cgal.org
+
+**Duration:** 350h
+
+
 
 
 ## Information Candidates Should Supply
