@@ -12,6 +12,7 @@
   * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
   * [Homotopy and homology loops on surfaces](#homotopy-and-homology-loops-on-surfaces)
   * [Robust surface networks discretization](#robust-surface-networks-discretization)
+  * [Enhanced Dual Contouring](#enhanced-dual-contouring)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -237,8 +238,24 @@ Resources:
 
 **Duration:** 350h
 
+### Enhanced Dual Contouring
+**Mentor**: Mael Rouxel-Labbé, Pierre Alliez
 
+**Project description:**
 
+A previous GSoC launched the process of adding classic contouring methods to CGAL: Marching Cubes and Dual Contouring. This packaged is about to be finalized and will be integrated soon into CGAL (https://github.com/CGAL/cgal/pull/6849). Many enhancements exist for the Dual Contouring method to improve its robustness: placement of the dual point, improved conditioning of the SVD matrices, or refinement of the underlying grid [1].  Another aspect is speed, as a grid structure is well adapted to GPU computation.
+
+The project will first focus on robustness and speed in standard C++. If there is time and the candidate has the required skills, we can also explore the conversion to a GPU implementation. If there is time and the candidate does not have the required skills, we shall explore the implementation of other contouring methods such as Dual Marching Cubes [2].
+
+Resources:
+* [1] [Manifold Dual Contouring](https://ieeexplore.ieee.org/document/4297690)
+* [2] [Dual Marching Cubes](https://www.cs.rice.edu/~jwarren/papers/dmc.pdf)
+
+**Required Skills:** C++17, Dual Contouring, linear algebra / quadric error metrics, possibly GPU algorithms
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
