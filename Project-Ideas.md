@@ -250,6 +250,8 @@ The project will first focus on robustness and speed in standard C++. If there i
 Resources:
 * [1] [Manifold Dual Contouring](https://ieeexplore.ieee.org/document/4297690)
 * [2] [Dual Marching Cubes](https://www.cs.rice.edu/~jwarren/papers/dmc.pdf)
+* [Feature-Sensitive Subdivision and Isosurface Reconstruction](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=b2209e3f6c05091f65d6abf91580a985adb2c37f)
+* 
 
 **Required Skills:** C++17, Dual Contouring, linear algebra / quadric error metrics, possibly GPU algorithms
 
