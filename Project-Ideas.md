@@ -243,15 +243,14 @@ Resources:
 
 **Project description:**
 
-A previous GSoC launched the process of adding classic contouring methods to CGAL: Marching Cubes and Dual Contouring. This packaged is about to be finalized and will be integrated soon into CGAL (https://github.com/CGAL/cgal/pull/6849). Many enhancements exist for the Dual Contouring method to improve its robustness: placement of the dual point, improved conditioning of the SVD matrices, or refinement of the underlying grid [1].  Another aspect is speed, as a grid structure is well adapted to GPU computation.
+A previous GSoC launched the process of adding classic contouring methods to CGAL: Marching Cubes and Dual Contouring. This packaged is about to be finalized and will be integrated soon into CGAL (https://github.com/CGAL/cgal/pull/6849). Many enhancements exist for the Dual Contouring method to improve its robustness: placement of the dual point, improved conditioning of the SVD matrices, or on-the-fly refinement of the underlying grid [1]. Another aspect is speed, as a grid structure is well adapted to GPU computation.
 
-The project will first focus on robustness and speed in standard C++. If there is time and the candidate has the required skills, we can also explore the conversion to a GPU implementation. If there is time and the candidate does not have the required skills, we shall explore the implementation of other contouring methods such as Dual Marching Cubes [2].
+The project will first focus on manifold contouring methods and robustness in standard C++. If there is time and the candidate has the required skills, we can also explore runtime aspects and the conversion to a GPU implementation. If there is time and the candidate does not have the required skills, we shall explore the implementation of other contouring methods such as Dual Marching Cubes [2].
 
 Resources:
 * [1] [Manifold Dual Contouring](https://ieeexplore.ieee.org/document/4297690)
 * [2] [Dual Marching Cubes](https://www.cs.rice.edu/~jwarren/papers/dmc.pdf)
 * [Feature-Sensitive Subdivision and Isosurface Reconstruction](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=b2209e3f6c05091f65d6abf91580a985adb2c37f)
-* 
 
 **Required Skills:** C++17, Dual Contouring, linear algebra / quadric error metrics, possibly GPU algorithms
 
