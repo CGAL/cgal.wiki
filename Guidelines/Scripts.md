@@ -708,26 +708,26 @@ a directory (here we call it called `CGAL_ROOT`) that contains the following str
 
 #### Directory Structure
 
-+---CGAL_ROOT/
-+------------------------[.autocgalrc](#the-autocgalrc-file)
-+------------------------[ssh/](#the-ssh-directory)
-+-------------------------------key_rsa_with_no_pass
-+-------------------------------known_hosts
-+-------------------------------config
-+------------------------[list_test_packages](#list_test_packages)
++---CGAL_ROOT/  
++------------------------[.autocgalrc](#the-autocgalrc-file)  
++------------------------[ssh/](#the-ssh-directory)  
++-------------------------------key_rsa_with_no_pass  
++-------------------------------known_hosts  
++-------------------------------config  
++------------------------[list_test_packages](#list_test_packages)  
 +------------------------[autotest_cgal_with_ctest](#autotest_cgal_with_ctest)
 
-Optional :
-+------------------------[CGAL-git](#cgal-git)
-+------------------------[ssh/](#the-ssh-directory)
-+-------------------------------key_rsa_with_no_pass
-+-------------------------------known_hosts
-+-------------------------------config
+Optional :  
++------------------------[CGAL-git](#cgal-git)  
++------------------------[ssh/](#the-ssh-directory)  
++-------------------------------key_rsa_with_no_pass  
++-------------------------------known_hosts  
++-------------------------------config  
 
-More files will be automatically added by the scripts :
-+------------------------[CGAL-I](#cgal-i)
-+------------------------[RELEASE_NR](#release_nr-and-last_release_id)
-+------------------------[last_release_id](#release_nr-and-last_release_id)
+More files will be automatically added by the scripts :  
++------------------------[CGAL-I](#cgal-i)  
++------------------------[RELEASE_NR](#release_nr-and-last_release_id)  
++------------------------[last_release_id](#release_nr-and-last_release_id)  
 
 [`autotest_cgal`]: https://github.com/CGAL/cgal/wiki/Scripts#autotest_cgal
 Please note that on a Windows machine, this will not work unless the language of the OS is English. (Accents and special characters make the Visual compiler crash)
