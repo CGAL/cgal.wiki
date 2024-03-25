@@ -127,7 +127,7 @@ Resources:
 
 **Required Skills:** C++17, Geometry Processing, Mesh Processing, Point Cloud Processing
 
-**Contact:** m.skrodzki@tudelft.nl
+**Contact:** m.skrodzki@tudelft.nl, sven.oesau@geometryfactory.com
 
 **Duration:** 175h (or 350h when also doing remeshing)
 
