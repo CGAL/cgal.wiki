@@ -11,6 +11,8 @@
 * [Building Adam's demo](#building-adams-demo)
 * [No installation required](#no-installation-required)
 
+
+****
 <!--TOC-->
 
 ## Building CGAL Libraries and Executables based on CGAL
@@ -209,7 +211,7 @@ Remarks on this:
     problem.
 -   It might be possible to add such a warning (work in progress).
 
-Finally, she's happy about Adam's cute pictures.
+Finally, she's happy about Adam's cool figures.
 
 ## No installation required
 
