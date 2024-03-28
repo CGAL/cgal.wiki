@@ -80,13 +80,7 @@ with platform-specific options or other flags as switching on or off
 components of CGAL, e.g.,
 
 ``` {.bash}
-  -DWITH_CGAL_Core=ON -DWITH_CGAL_Qt5=ON -DWITH_CGAL_ImageIO=ON -DWITH_examples=OFF -DWITH_demos=OFF
-```
-
-or configuring external libraries, e.g.,
-
-``` {.bash}
- -DWITH_MPFI=ON -DWITH_RS=ON -DWITH_LEDA=ON -DLEDA_CXX_FLAGS=-ffriend-injection -DLEDA_INCLUDE_DIR=$EXACUS_LEDA/incl/ -DLEDA_LIBRARIES=$EXACUS_LEDA/libleda.so -DLEDA_LINKER_FLAGS=-lX11  
+  -DWITH_examples=OFF -DWITH_demos=OFF
 ```
 
 or any other option valid for `cmake`, e.g.
