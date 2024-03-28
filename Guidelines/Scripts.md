@@ -66,7 +66,7 @@ any other files. This provides a means to override header files.
 
 The CGAL library is required (must have been already configured) and
 cmake must be called with `-DCGAL_DIR=<path>`, where `<path>`
-corresponds to the binary directory of the CGAL installation (where the
+corresponds to the CGAL installation (where the
 file `CGALConfig.cmake` is).
 
 While cmake itself takes care automatically of most compiler and linker
