@@ -3,7 +3,7 @@
 # Table of Contents
 * [Introduction](#introduction)
 * [Test suite directory](#test-suite-directory)
-* [Test suite input](#test-suite-input)
+* [Test suite input](#test-suite-inputf)
   * [Data files](#data-files)
   * [`*.cin` files](#cin-files)
   * [`*.cmd` files](#cmd-files)
@@ -431,7 +431,7 @@ In order to perform the check locally you need g++ or clang, and you have
 to `CGAL_ENABLE_CHECK_HEADERS` in cmake. 
 
 make help | grep check  shows you all targets, one per package, and the target
-check_headers to check the headers of all packages.
+`check_headers` to check the headers of all packages.
 
 ## How To Setup an Automatic Nighlty Testsuite
 
