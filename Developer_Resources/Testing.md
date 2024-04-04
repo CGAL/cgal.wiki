@@ -3,7 +3,7 @@
 # Table of Contents
 * [Introduction](#introduction)
 * [Test suite directory](#test-suite-directory)
-* [Test suite input](#test-suite-inputf)
+* [Test suite input](#test-suite-input)
   * [Data files](#data-files)
   * [`*.cin` files](#cin-files)
   * [`*.cmd` files](#cmd-files)
