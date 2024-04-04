@@ -12,6 +12,22 @@
 
 <!--TOC-->
 
+## Name of a Package
+
+Before detailing its structure, we must name the package.
+A package has a name, which identifies it. This name should obey the
+same rules as for C identifiers: it consists of letters, digits and
+underscores and it does not start with a digit. Choose a name that is
+descriptive, yet not too long (under 25 characters). If a package deals
+with objects of a particular dimension, then use the suffixes `_2`,
+`_3`, and `_d`, especially if there exists (or may exist in the future)
+a package with similar functionality in different dimensions. Examples
+of good package names are `Triangulation_2` for a package dealing with
+triangulations of points in the plane and `Min_ellipse_2`, which
+contains an algorithm that finds the minimal enclosing ellipse of a set
+of points in the plane. The package names `pm` and `arr` are a bit too
+terse. `Planar_map` and `Arrangement` (or `Arrangement_2`) are better.
+
 ## Directory structure
 
 In order for code, demos, documentation, etc. developed for CGAL to be
@@ -30,9 +46,9 @@ Submissions should not contain files in other places than described
 here. Make sure your package does not have any file clashing with 
 any other packages (for example two files named `simple_example.cpp`
 in the example directories of two different packages will clash 
-in the target names of cmake).
+in the target names of CMake).
 
-The directory structure of a package named Package should be as follows:
+The directory structure of a package named *Package* should be as follows:
 ```
 +--- include/CGAL/
 |
@@ -130,20 +146,7 @@ The directory structure of a package named Package should be as follows:
   Adam Smithee `<adam.smith@inria.fr>
 ```
 -   `package_info/Package/dependencies`
-     lists the packages from which the package `#include`
-
-A package has a name, which identifies it. This name should obey the
-same rules as for C identifiers: it consists of letters, digits and
-underscores and it does not start with a digit. Choose a name that is
-descriptive, yet not too long (under 25 characters). If a package deals
-with objects of a particular dimension, then use the suffixes `_2`,
-`_3`, and `_d`, especially if there exists (or may exist in the future)
-a package with similar functionality in different dimensions. Examples
-of good package names are `Triangulation_2` for a package dealing with
-triangulations of points in the plane and `Min_ellipse_2`, which
-contains an algorithm that finds the minimal enclosing ellipse of a set
-of points in the plane. The package names `pm` and `arr` are a bit too
-terse. `Planar_map` and `Arrangement` (or `Arrangement_2`) are better.
+     lists the CGAL packages whose headers are included by the package.
 
 ### `test` subdirectory
 
