@@ -1,5 +1,9 @@
 <p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/efad90d8-c997-42a1-8a96-73a8c2fd7834">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/CGAL/cgal/images/cgal_2013_grey.png">
   <img src="https://raw.githubusercontent.com/wiki/CGAL/cgal/images/cgal_2013_grey.png"/>
+</picture>
 </p>
 
 Welcome to the CGAL public wiki!
