@@ -4,7 +4,6 @@
 * [GSoC 2025 Projects](#gsoc-2025-projects)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
-  * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
   * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
   * [Homotopy and homology loops on surfaces](#homotopy-and-homology-loops-on-surfaces)
