@@ -101,7 +101,7 @@ Resources:
 
 **Required Skills:** C++17, Geometry Processing, Discrete Differential Geometry
 
-**Contact:** claudio.mancinelli@unige.it, sebastien.loriot@cgal.org
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 175h
 
@@ -126,7 +126,7 @@ ACM Transactions on Graphics (TOG) 41 (6), 1-13](https://ggg.dibris.unige.it/pdf
 
 **Required Skills:** C++17, Geometry Processing, notions of Algebraic Topology
 
-**Contact:** enrico.puppo@unige.it, sebastien.loriot@cgal.org
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 175h
 
