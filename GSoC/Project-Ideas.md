@@ -5,7 +5,6 @@
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
-  * [Vector graphics on surfaces](#vector-graphics-on-surfaces)
   * [Homotopy and homology loops on surfaces](#homotopy-and-homology-loops-on-surfaces)
   * [Robust surface networks discretization](#robust-surface-networks-discretization)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
@@ -77,33 +76,6 @@ Resources:
 **Contact:** jane.tournois@geometryfactory.com
 
 **Duration:** 350h
-
-### Vector graphics on surfaces
-**Mentor**: Claudio Mancinelli, Sébastien Loriot
-
-**Project description:**
-
-The project consists in creating a Graphical User Interface (GUI) in CGAL supporting the algorithms proposed in
-[1],[2],and [3]. These algorithms allow the user to trace basic geometric primitives such as geodesics, Bézier and B-Spline
-curves (including rational ones) and geodesic polygons. Some of these algorithms are already implemented
-in CGAL (i.e, [1] and few constructions of [2]), the first goal of this project is to design a framework in which all these
-operations are supported and that they can be combined to decorate a surface.
-The GUI should mimic the behavior of classical drawing systems in 2D (e.g., Inkscape or Adobe Illustrator), i.e.,
-it should allow editing operations on the geometric primitives via an intuitive click-and-drag procedure.
-The second goal consists in allow the user to extrude/carve the mesh using these geometric primitives as strokes.
-For example, it should be possible to carve the mesh along a given Bézier spline.
-
-
-Resources:
-* [1] [b/Surf: interactive Bézier splines on surfaces](https://cmancinelli.com/wp-content/uploads/2022/05/bezier_tvcg.pdf)
-* [2] [Computing the Riemannian center of mass on meshes](https://cmancinelli.com/wp-content/uploads/2023/06/GMP2023.pdf)
-* [3] [Vector graphics on surfaces using straightedge and compass constructions](https://cmancinelli.com/wp-content/uploads/2022/04/PrimitivesOnSurfaces.pdf)
-
-**Required Skills:** C++17, Geometry Processing, Discrete Differential Geometry
-
-**Contact:** sebastien.loriot@cgal.org
-
-**Duration:** 175h
 
 ### Homotopy and homology loops on surfaces
 **Mentor**: Enrico Puppo, Sébastien Loriot
