@@ -125,7 +125,9 @@ Remeshing algorithms in CGAL requires the proper extraction of sharp features so
 Classical method to detect sharp features are based on collecting edges with sharp dihedral surface angles. However, depending on
 the quality of the input mesh, some noisy edges might be detected, or some edges might be detected.
 To workaround these issues, it might be interesting to rely on tools from Topological Data Analysis, like for example persistence.
-Indeed, extra data or missing data are all related to a notion of scale at which the problem is looked at.
+Indeed, extra data or missing data are all related to a notion of scale at which the problem is looked at. The goal of this project is
+to implement such a strategy for provide curated feature edge graph to the meshing algorithm of CGAL. If time allows, extension to
+detection of significant handles might also be looked at.
 
 Resources:
 * [A Practical Solver for Scalar Data Topological Simplification](https://arxiv.org/abs/2407.12399)
