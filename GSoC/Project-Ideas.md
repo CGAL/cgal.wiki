@@ -11,6 +11,7 @@
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
+  * [Extending 2D Arrangement drawings](#extending-2D-arrangement-drawigs)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -27,7 +28,7 @@ proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
 **Mentor**: Efi Fogel
 
 **Project description:**
-The new demonstration program of the "2D Regularized Boolean Operations" package demonstrates various operations on polygons, such as, union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves and a port to Qt6 (from Qt5).
+The new demonstration program of the "2D Regularized Boolean Operations" package demonstrates various operations on polygons, such as, union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves.
 
 **Required Skills:** Qt6, geometry, code development tools (e.g., git), and C++14 proficiency
 
@@ -158,6 +159,21 @@ Resources:
 **Required Skills:** C++17, linear algebra
 
 **Contact:** mael.rouxel.labbe@geometryfactory.com
+
+**Duration:** 350h
+
+### Extending 2D Arrangement drawing
+**Mentor**: Efi Fogel
+
+**Project description:**
+The "2D Arrangement" package partially supports limited drawing of a 2D arrangements. The goal of this project is extend the capabilities of 2D arrangement drawing. In particular:
+1. The drawing is limited. An instance of the the `Arrangement_2<Traits,Dcel>` template can be used to represent 2D arrangements on the plane. The 2D Arrangement package supports ten traits classes that can substitute the `Traits` parameter. A traits class determines the family of curves that induce the arrangement, e.g., Bezier curves. Currently, arrangement induced by curves of several families cannot be drawn.
+2. The drawing is inefficient and should be optimized. 
+3. The drawing of arrangements induced by geodesic arcs on the sphere in 3D is deficient. Currently only the curves are drawn (and the faces are not). The Earth demo exhibit some drawing of such arrangements, but it applies a trick that restricts the drawing to faces that do not cross the equator of the sphere. Addressing this item requires knowledge and experience in 3D graphics.
+
+**Required Skills:** Qt6 and 3D graphics, geometry, code development tools (e.g., git), and C++17 proficiency
+
+**Contact:** efifogel@gmail.com
 
 **Duration:** 350h
 
