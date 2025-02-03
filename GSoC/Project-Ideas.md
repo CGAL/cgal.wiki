@@ -7,7 +7,6 @@
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
-  * [Robust surface networks discretization](#robust-surface-networks-discretization)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
@@ -78,23 +77,6 @@ Resources:
 **Required Skills:** C++17, Mesh Processing, Computational Geometry, Parallelism with TBB
 
 **Contact:** jane.tournois@geometryfactory.com
-
-**Duration:** 350h
-
-### Robust surface networks discretization
-**Mentor**: Simon Lopez, Sébastien Loriot
-
-**Project description:**
-
-The efficient discretization of implicit surface networks is of importance for many applications ranging from traditional CAD to medical imagery or geological modeling. Though CGAL provide the `Mesh_3` package to approximate generic implicit surfaces, the algorithm requires the detection of all surfaces intersections beforehand to provide good quality results. Nevertheless, in many practical situations, it is perfectly acceptable to approximate implicit functors by piecewise linear functions on a given mesh. Consequently, the first goal of the project will be to implement the algorithm of the paper "Robust computation of implicit surface networks for piecewise linear functions" by Du *et al.* [1] to discretize implicit surface networks. The implementation will rely on the CGAL 3D linear cell complex structure [2] to keep track of discretization and of the splitting of some simplicial cells into smaller parts. The existing algorithm will be adapted to take into account boolean relations between surfaces and optimizing out the evaluation of some functors. The second part of the project will be devoted to taking into account the discontinuities of a subset of implicit functors along specific network surfaces.
-
-Resources:
-* [1] [Robust computation of implicit surface networks for piecewise linear functions, by *Du* et al.](https://dl.acm.org/doi/10.1145/3528223.3530176) and its [C++ implementation available on github](https://github.com/duxingyi-charles/Robust-Implicit-Surface-Networks)
-* [2] CGAL [Linear cell complex package](https://doc.cgal.org/latest/Linear_cell_complex/index.html)
-
-**Required Skills:** C++17, Geometry Processing, Mesh Processing
-
-**Contact:** sebastien.loriot@cgal.org, s.lopez@brgm.fr
 
 **Duration:** 350h
 
