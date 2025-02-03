@@ -10,6 +10,7 @@
   * [Robust surface networks discretization](#robust-surface-networks-discretization)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
+  * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -139,6 +140,24 @@ Resources:
 **Required Skills:** C++17, Dual Contouring, linear algebra / quadric error metrics, possibly GPU algorithms
 
 **Contact:** sebastien.loriot@geometryfactory.com
+
+**Duration:** 350h
+
+### Improving ARAP in CGAL
+**Mentor**: Mael Rouxel-Labbé
+
+**Project description:**
+
+As-Rigid-As-Possible (ARAP) surface modeling is one of the most well known approach for deformation of surfaces. It has been implemented in CGAL, within the Surface Mesh Deformation package (https://doc.cgal.org/latest/Surface_mesh_deformation/index.html#Chapter_SurfaceMeshDeformation). Since the original paper (Sorkine & Alexa, 2007 - <i>As-Rigid-As-Possible Surface Modeling</i>), which is implemented in CGAL, a number of improvements have been proposed. The goal of this project is to investigate these improvements, and enhance the CGAL implementation. Another direction of interest is the extension of the ARAP formulation to the setting of volume deformation of tetrahedral meshes.
+
+Resources:
+* [As-Rigid-As-Possible Surface Modeling](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=4991d60869eb4eed9dbe30997b4162c9f397e2ab)
+* [ARAP Revisited Discretizing the Elastic Energy using Intrinsic Voronoi Cells](https://cybertron.cg.tu-berlin.de/projects/iARAP/media/iARAP.pdf)
+* [Higher Order Continuity for Smooth As-Rigid-As-Possible Shape Modeling](https://igl.ethz.ch/projects/smootharap/smooth_arap_paper_arxiv.pdf)
+
+**Required Skills:** C++17, linear algebra
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
 
 **Duration:** 350h
 
