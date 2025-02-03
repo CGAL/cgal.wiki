@@ -137,7 +137,7 @@ Resources:
 * [Gudhi library](https://gudhi.inria.fr/)
 
 
-**Required Skills:** C++17, Dual Contouring, linear algebra / quadric error metrics, possibly GPU algorithms
+**Required Skills:** C++17, Mesh Processing, Topological Data Analysis
 
 **Contact:** sebastien.loriot@geometryfactory.com
 
