@@ -11,7 +11,7 @@
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
-  * [Extending 2D Arrangement drawings](#extending-2D-arrangement-drawigs)
+  * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -162,7 +162,7 @@ Resources:
 
 **Duration:** 350h
 
-### Extending 2D Arrangement drawing
+### Extending 2D Arrangement Drawings
 **Mentor**: Efi Fogel
 
 **Project description:**
