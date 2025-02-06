@@ -11,6 +11,7 @@
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
   * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
+  * [Hexahedral mesh generation](#hexahedral-mesh-generation)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -168,11 +169,11 @@ The goal of this project is to implement the method of the paper [1] "A template
 The project was started last year and a preliminary version of the method already exists. The goal of this project is to finish this development, and to propose an integration in CGAL. To do so, the work to do is: (1) finish the sequential version, adding displacement of new vertices in order to obtain smooth meshes; (2) validate results on many different input meshes; (3) write the doc and the examples; (4) finish the parallel version. 
 
 **Resources:**
+* [1] The paper to be implemented: ["A template-based approach for parallel hexahedral two-refinement"](https://www.osti.gov/servlets/purl/1328173)
+* [2] CGAL [Linear cell complex package](https://doc.cgal.org/latest/Linear_cell_complex/index.html)
+* [3] [Query-replace operations for topologically controlled 3D mesh editing](https://hal.science/hal-03717765) and the [Gitlab repository](https://gitlab.liris.cnrs.fr/gdamiand/3d-query-replace/)
 
-[1] The paper to be implemented: ["A template-based approach for parallel hexahedral two-refinement"](https://www.osti.gov/servlets/purl/1328173)
-[2] CGAL [Linear cell complex package](https://doc.cgal.org/latest/Linear_cell_complex/index.html)
-[3] [Query-replace operations for topologically controlled 3D mesh editing](https://hal.science/hal-03717765) and the [Gitlab repository](https://gitlab.liris.cnrs.fr/gdamiand/3d-query-replace/)
-Required Skills: C++17, Geometry Processing, Mesh Processing, Computational Geometry
+**Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
 
 **Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr)
 
