@@ -12,6 +12,7 @@
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
   * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
+  * [Cut by plane a volumetric mesh](#cut-by-plane-a-volumetric-mesh)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -176,6 +177,21 @@ The project was started last year and a preliminary version of the method alread
 **Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
 
 **Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr)
+
+**Duration:** 175h 
+
+
+### Cut by plane a volumetric mesh
+**Mentor**: Guillaume Damiand and Sebastien Loriot
+
+**Project description:**
+
+The goal of this project is to implement a method allowing to cut a 3D volumetric mesh (represented by a 3D linear cell complex) by a plane. There are some code available for the two first steps of the method (insert vertices on the cut edges, and insert edges between the new vertices to split faces); it remains the last step which consists in inserting new faces along path of edges. The method must be robust, i.e. deal with any configuration of volumetric mesh.
+To do so, the work to do is: (1) implement the 3 steps in CGAL; (2) validate results on many different input meshes; (3) write the doc and the examples.
+
+**Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
+
+**Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr) [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
 
 **Duration:** 175h 
 
