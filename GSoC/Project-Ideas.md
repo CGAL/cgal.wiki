@@ -5,7 +5,6 @@
 # Table of Contents
 * [GSoC 2025 Projects](#gsoc-2025-projects)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
-  * [Manifold Meshing with Guaranteed Smallest Edge Length](#manifold-meshing-with-guaranteed-smallest-edge-length)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
@@ -36,31 +35,6 @@ The new demonstration program of the "2D Regularized Boolean Operations" package
 **Contact:** efifogel@gmail.com
 
 **Duration:** 350h
-
-### Manifold Meshing with Guaranteed Smallest Edge Length
-**Mentor**: Martin Skrodzki, Sven Oesau
-
-**Project description:**
-Point cloud meshing is an important topic present in different fields of research and various applications such as reverse engineering, rapid prototyping, or architecture.
-While CGAL currently provides different meshing options via a Poisson approach, an Advancing Front algorithm, or a scale-space technique, the implemented solutions do not come with a guarantee on the output.
-Therefore, we propose the implementation of an algorithm that provides a guarantee for the output mesh to be both manifold and adhere to a minimum edge length.
-The latter contributes to triangle quality as it prevents slivers and other malformed triangles.
-
-We propose to implement the algorithm as an additional option for meshing point sets with CGAL.
-The project can be extended to use the algorithm also for remeshing of existing meshes to improve their quality.
-Further, a preliminary feature detection step can be implemented to make the algorithm feature-preserving.
-These additional steps would make the algorithm a 350h project.
-
-Resources:
-* The paper to be implemented: ["Isotropic Point Cloud Meshing using unit Spheres (IPCMS)"](https://arxiv.org/abs/2305.07570) (ArXiv Version, will be presented at the International Meshing Round Table 2024)
-* [Supplementary Material to the paper](https://graphics.tudelft.nl/guaranteed-smallest-edge-length-manifold-meshing)
-* Already existing [CGAL Reconstruction from Point Clouds](https://doc.cgal.org/latest/Manual/tuto_reconstruction.html) using Poisson, Advancing Front, and Scale Space and the [CGAL Polygonal Surface Reconstruction](https://doc.cgal.org/latest/Polygonal_surface_reconstruction/index.html#Chapter_PolygonalSurfaceReconstruction)
-
-**Required Skills:** C++17, Geometry Processing, Mesh Processing, Point Cloud Processing
-
-**Contact:** m.skrodzki@tudelft.nl, sven.oesau@geometryfactory.com
-
-**Duration:** 175h (or 350h when also doing remeshing)
 
 ### Tetrahedral Isotropic Remeshing Parallelization
 **Mentor**: Jane Tournois
