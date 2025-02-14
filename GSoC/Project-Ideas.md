@@ -103,7 +103,7 @@ Resources:
 **Duration:** 350h
 
 ### Improving ARAP in CGAL
-**Mentor**: Mael Rouxel-Labbé
+**Mentor**: Andreas Fabri
 
 **Project description:**
 
@@ -116,7 +116,7 @@ Resources:
 
 **Required Skills:** C++17, linear algebra
 
-**Contact:** mael.rouxel.labbe@geometryfactory.com
+**Contact:** andreas.fabri@geometryfactory.com
 
 **Duration:** 350h
 
