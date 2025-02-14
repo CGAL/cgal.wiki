@@ -6,6 +6,7 @@
 * [GSoC 2025 Projects](#gsoc-2025-projects)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Tetrahedral Isotropic Remeshing Parallelization](#tetrahedral-isotropic-remeshing-parallelization)
+  * [New Mesh Subdivision Methods](#new-mesh-subdivision-methods)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
   * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
@@ -54,6 +55,26 @@ Resources:
 **Required Skills:** C++17, Mesh Processing, Computational Geometry, Parallelism with TBB
 
 **Contact:** jane.tournois@geometryfactory.com
+
+**Duration:** 350h
+
+### New Mesh Subdivision Methods
+**Mentor**: Mael Rouxel-Labbé
+
+**Project description:**
+
+Subdivision methods are efficient techniques to produce smooth surfaces from polygonal meshes. Within CGAL [1], a handful of classic subdivision techniques already exist ([CatmullClark_subdivision()](https://doc.cgal.org/latest/Subdivision_method_3/group__PkgSurfaceSubdivisionMethod3Functions.html#ga8e6c8dd3c26d7a27c070b3a091684679), [Loop_subdivision()](https://doc.cgal.org/latest/Subdivision_method_3/group__PkgSurfaceSubdivisionMethod3Functions.html#gafa1e441c4e07eb06e1f6efecef7ff268)
+[DooSabin_subdivision()](https://doc.cgal.org/latest/Subdivision_method_3/group__PkgSurfaceSubdivisionMethod3Functions.html#gae8a9a19d84dc91f9e2f8a30216b8b9c9), [Sqrt3_subdivision()](https://doc.cgal.org/latest/Subdivision_method_3/group__PkgSurfaceSubdivisionMethod3Functions.html#gad797e33b45f7fc8685159edc9cff94b8). The goal of this project is two-fold: (a) implement newer subdivision techniques -- such as Interpolatory SQRT(3) Subdivision [2], which builds upon an algorithm that is already found in CGAL -- and compare them to our existing algorithms (b) Investigate the use of these newer techniques as a preprocessing step in some of CGAL's newer remeshing techniques (such as adaptive remeshing).
+
+Resources:
+* [1] CGAL [Subdivision package](https://doc.cgal.org/latest/Subdivision_method_3/index.html)
+* [2] [Interpolatory SQRT(3) Subdivision](https://people.eecs.berkeley.edu/~sequin/CS284/PAPERS/root3subdiv.pdf)
+* [3] [Gaussian-Product Subdivision Surfaces](https://dl.acm.org/doi/pdf/10.1145/3306346.3323026)
+* [4] [CGAL's upcoming adaptive remeshing algorithms](https://github.com/CGAL/cgal/pull/7837)
+
+**Required Skills:** C++17, Mesh Processing
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
 
 **Duration:** 350h
 
