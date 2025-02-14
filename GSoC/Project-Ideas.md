@@ -12,6 +12,7 @@
   * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Cut by plane a volumetric mesh](#cut-by-plane-a-volumetric-mesh)
+  * [Improvement of Named Parameters](improvement-of-named-parameters)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -166,6 +167,20 @@ To do so, the work to do is: (1) implement the 3 steps in CGAL; (2) validate res
 **Required Skills:** C++17, Geometry Processing, Mesh Processing, Computational Geometry
 
 **Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr) [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
+
+**Duration:** 175h 
+
+### Improvement of Named Parameters
+**Mentor**: Sebastien Loriot and Laurent Rineau
+
+**Project description:**
+
+The goal of this project is to continue the work started in the pull-request [https://github.com/CGAL/cgal/pull/7966](#7966). This change proposal implements a mechanism that allows the user to check at compile time that the options passed are used by the function (currently a flow of our mechanism). The proof of concept is there, but now we need to apply it globally in CGAL to all the functions using named parameters. As the function are documented, one way to tackle this project is to write a (python?) script that will collect for all the function the expected named parameters and add the macro calls in the function. There are also other improvements that can be implemented during this project if time allows (automatic extraction of a subset of options, more friendly developer interface, ...)
+
+
+**Required Skills:** C++17, Scritping Language such as Python, with knowledge in parsing 
+
+**Contact:** [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
 
 **Duration:** 175h 
 
