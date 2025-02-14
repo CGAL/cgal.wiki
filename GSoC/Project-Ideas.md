@@ -12,7 +12,7 @@
   * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Cut by plane a volumetric mesh](#cut-by-plane-a-volumetric-mesh)
-  * [Improvement of Named Parameters](improvement-of-named-parameters)
+  * [Improvement of Named Parameters](#improvement-of-named-parameters)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
