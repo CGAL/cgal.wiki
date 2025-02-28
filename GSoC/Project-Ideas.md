@@ -9,11 +9,12 @@
   * [New Mesh Subdivision Methods](#new-mesh-subdivision-methods)
   * [Enhanced Dual Contouring](#enhanced-dual-contouring)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
-  * [Improving ARAP in CGAL](#improving-ARAP-in-CGAL)
-  * [Extending 2D Arrangement Drawings](#extending-2D-arrangement-drawings)
+  * [Improving ARAP in CGAL](#improving-arap-in-cgal)
+  * [Extending 2D Arrangement Drawings](#extending-2d-arrangement-drawings)
   * [Hexahedral mesh generation](#hexahedral-mesh-generation)
   * [Cut by plane a volumetric mesh](#cut-by-plane-a-volumetric-mesh)
   * [Improvement of Named Parameters](#improvement-of-named-parameters)
+  * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -148,7 +149,7 @@ Resources:
 **Project description:**
 The "2D Arrangement" package partially supports limited drawing of a 2D arrangements. The goal of this project is extend the capabilities of 2D arrangement drawing. In particular:
 1. The drawing is limited. An instance of the the `Arrangement_2<Traits,Dcel>` template can be used to represent 2D arrangements on the plane. The 2D Arrangement package supports ten traits classes that can substitute the `Traits` parameter. A traits class determines the family of curves that induce the arrangement, e.g., Bezier curves. Currently, arrangement induced by curves of several families cannot be drawn.
-2. The drawing is inefficient and should be optimized. 
+2. The drawing is inefficient and should be optimized.
 3. The drawing of arrangements induced by geodesic arcs on the sphere in 3D is deficient. Currently only the curves are drawn (and the faces are not). The Earth demo exhibit some drawing of such arrangements, but it applies a trick that restricts the drawing to faces that do not cross the equator of the sphere. Addressing this item requires knowledge and experience in 3D graphics.
 
 **Required Skills:** Qt6 and 3D graphics, geometry, code development tools (e.g., git), and C++17 proficiency
@@ -163,7 +164,7 @@ The "2D Arrangement" package partially supports limited drawing of a 2D arrangem
 **Project description:**
 
 The goal of this project is to implement the method of the paper [1] "A template-based approach for parallel hexahedral two-refinement", Steven J. Owen, Ryan M. Shih, Corey D. Ernst; in CGAL. This method allows to generate a locally refined hexahedral mesh, starting from a coarse grid, and using different templates for refinement. It will be implemented using a 3D linear cell complex [2] as underlying data-structure. To implement the different templates, we can use the volumic Query-replace operation [3].
-The project was started last year and a preliminary version of the method already exists. The goal of this project is to finish this development, and to propose an integration in CGAL. To do so, the work to do is: (1) finish the sequential version, adding displacement of new vertices in order to obtain smooth meshes; (2) validate results on many different input meshes; (3) write the doc and the examples; (4) finish the parallel version. 
+The project was started last year and a preliminary version of the method already exists. The goal of this project is to finish this development, and to propose an integration in CGAL. To do so, the work to do is: (1) finish the sequential version, adding displacement of new vertices in order to obtain smooth meshes; (2) validate results on many different input meshes; (3) write the doc and the examples; (4) finish the parallel version.
 
 **Resources:**
 * [1] The paper to be implemented: ["A template-based approach for parallel hexahedral two-refinement"](https://www.osti.gov/servlets/purl/1328173)
@@ -174,7 +175,7 @@ The project was started last year and a preliminary version of the method alread
 
 **Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr)
 
-**Duration:** 175h 
+**Duration:** 175h
 
 
 ### Cut by plane a volumetric mesh
@@ -189,7 +190,7 @@ To do so, the work to do is: (1) implement the 3 steps in CGAL; (2) validate res
 
 **Contact:** [guillaume.damiand@cnrs.fr](mailto:guillaume.damiand@cnrs.fr) [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
 
-**Duration:** 175h 
+**Duration:** 175h
 
 ### Improvement of Named Parameters
 **Mentor**: Sebastien Loriot and Laurent Rineau
@@ -199,11 +200,29 @@ To do so, the work to do is: (1) implement the 3 steps in CGAL; (2) validate res
 The goal of this project is to continue the work started in the pull-request [https://github.com/CGAL/cgal/pull/7966](#7966). This change proposal implements a mechanism that allows the user to check at compile time that the options passed are used by the function (currently a flow of our mechanism). The proof of concept is there, but now we need to apply it globally in CGAL to all the functions using named parameters. As the function are documented, one way to tackle this project is to write a (python?) script that will collect for all the function the expected named parameters and add the macro calls in the function. There are also other improvements that can be implemented during this project if time allows (automatic extraction of a subset of options, more friendly developer interface, ...)
 
 
-**Required Skills:** C++17, Scritping Language such as Python, with knowledge in parsing 
+**Required Skills:** C++17, Scritping Language such as Python, with knowledge in parsing
 
 **Contact:** [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
 
-**Duration:** 175h 
+**Duration:** 175h
+
+
+### Adding Support for New File Formats for Meshes
+**Mentor**: Sebastien Loriot and Mael Rouxel-Labbé
+
+**Project description:**
+
+The CGAL library provides several functions to read and write meshes (surface and volume) in the [Stream Support package](https://doc.cgal.org/latest/Stream_support).
+The list of currently supported file format is available [here](https://doc.cgal.org/latest/Stream_support/IOStreamSupportedFileFormats.html).
+The goal of this project is to add support to more file formats. We could for example add support for glTF, gmsh format, 3mf v2, ...
+The duration of the project will depend on the file format proposed for addition.
+
+**Required Skills:** C++17
+
+**Contact:** [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
+
+**Duration:** 90h, 175h, or 350h
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
