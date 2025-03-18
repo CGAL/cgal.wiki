@@ -237,9 +237,9 @@ The task in this GSOC project will be to CGAL-ify our code. This means using the
 that can be run in an automated environment and test the correctness of the code. This can be a little challenge in the case where the pair of k-DOPs are rotated arbitrarily, but CGAL's convex hull algorithms should be helpful for that (the unit tests do not necessarily need to have optimal running times).
 
 **Resources:**
-https://cgvr.cs.uni-bremen.de/papers/iros2019/iros2019_paper.pdf
-https://cgvr.cs.uni-bremen.de/papers/vrais98/vrais98.pdf
-Section 3.5.9 in https://cgvr.cs.uni-bremen.de/papers/zachmann_diss/zachmann_diss.pdf
+* https://cgvr.cs.uni-bremen.de/papers/iros2019/iros2019_paper.pdf
+* https://cgvr.cs.uni-bremen.de/papers/vrais98/vrais98.pdf
+* Section 3.5.9 in https://cgvr.cs.uni-bremen.de/papers/zachmann_diss/zachmann_diss.pdf
 
 **Contact:** {zach, weller}@cs.uni-bremen.de
 
