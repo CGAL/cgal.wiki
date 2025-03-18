@@ -15,6 +15,7 @@
   * [Cut by plane a volumetric mesh](#cut-by-plane-a-volumetric-mesh)
   * [Improvement of Named Parameters](#improvement-of-named-parameters)
   * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
+  * [Efficient k-DOPs](#efficient-k-dops)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -223,6 +224,26 @@ The duration of the project will depend on the file format proposed for addition
 
 **Duration:** 90h, 175h, or 350h
 
+
+### Efficient k-DOPs
+
+**Mentors:** Gabriel Zachmann, Rene Weller, University of Bremen
+
+**Project description:**
+
+A nice generalization of AABBs are k-DOPs, which can bound geometry much tighter than AABBs by adjusting the parameter k. We have implemented algorithms that can create such kDOPs to bound a given set of polygons; also, our code can check two k-DOPs for overlap, even when they are rotated, i.e., no longer given over a common set of generating vectors. Finally, our code can make use of SSE/AVX instructions, which can give a good performance boost.
+
+The task in this GSOC project will be to CGAL-ify our code. This means using the CGAL data structures (e.g., those for points, vectors, polygons, etc.). Also, an important part will be writing unit tests
+that can be run in an automated environment and test the correctness of the code. This can be a little challenge in the case where the pair of k-DOPs are rotated arbitrarily, but CGAL's convex hull algorithms should be helpful for that (the unit tests do not necessarily need to have optimal running times).
+
+**Resources:**
+https://cgvr.cs.uni-bremen.de/papers/iros2019/iros2019_paper.pdf
+https://cgvr.cs.uni-bremen.de/papers/vrais98/vrais98.pdf
+Section 3.5.9 in https://cgvr.cs.uni-bremen.de/papers/zachmann_diss/zachmann_diss.pdf
+
+**Contact:** {zach, weller}@cs.uni-bremen.de
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
