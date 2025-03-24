@@ -241,6 +241,8 @@ that can be run in an automated environment and test the correctness of the code
 * https://cgvr.cs.uni-bremen.de/papers/vrais98/vrais98.pdf
 * Section 3.5.9 in https://cgvr.cs.uni-bremen.de/papers/zachmann_diss/zachmann_diss.pdf
 
+**Required Skills:** C++17, experience with CGAL, Computational Geometry
+
 **Contact:** {zach, weller}@cs.uni-bremen.de
 
 **Duration:** 350h
