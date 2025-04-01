@@ -82,7 +82,7 @@ Resources:
 **Duration:** 350h
 
 ### Enhanced Dual Contouring
-**Mentor**: Mael Rouxel-Labbé, Pierre Alliez
+**Mentor**: Mael Rouxel-Labbé, Sven Oesau, Pierre Alliez
 
 **Project description:**
 
@@ -250,7 +250,7 @@ that can be run in an automated environment and test the correctness of the code
 
 ### Ray Marching for Mesh Generation
 
-**Mentors:** Mael Rouxel-Labbé
+**Mentors:** Mael Rouxel-Labbé, Sven Oesau
 
 **Project description:**
 
