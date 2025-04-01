@@ -250,7 +250,7 @@ that can be run in an automated environment and test the correctness of the code
 
 ### Ray Marching for Mesh Generation
 
-**Mentors:** Mael Rouxel-Labbé, Sven Oesau
+**Mentors:** Sven Oesau, Mael Rouxel-Labbé
 
 **Project description:**
 
