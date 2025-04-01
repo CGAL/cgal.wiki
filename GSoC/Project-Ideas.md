@@ -16,6 +16,7 @@
   * [Improvement of Named Parameters](#improvement-of-named-parameters)
   * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
   * [Efficient k-DOPs](#efficient-k-dops)
+  * [Ray Marching for Mesh Generation](#ray-marching-for-mesh-generation)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -246,6 +247,26 @@ that can be run in an automated environment and test the correctness of the code
 **Contact:** {zach, weller}@cs.uni-bremen.de
 
 **Duration:** 350h
+
+### Ray Marching for Mesh Generation
+
+**Mentors:** Mael Rouxel-Labbé
+
+**Project description:**
+
+Some packages in CGAL need to compute the intersections of segments, rays, or lines with an implicit function. This is generally done through naive bisection algorithms. For some configurations however, we know that the implicit function is a signed distance field (offset meshing, alpha wrapping, ...), or an harmonic function (Poisson reconstruction). In these configurations, we can do better than bisection algorithms. The goal of this project is to implement these improvements for the 3D Mesh Generation, Poisson Surface Reconstruction, and Alpha Wrapping packages, and identify other relevant packages and possible improvements on these algorithms.
+
+**Resources:**
+* https://en.wikipedia.org/wiki/Ray_marching
+* https://iquilezles.org/articles/
+* https://markjgillespie.com/Research/harnack-tracing/HarnackTracing.pdf
+
+**Required Skills:** C++17, Computer Graphics, Computational Geometry
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
+
+**Duration:** 175h
+
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
