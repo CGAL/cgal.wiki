@@ -52,7 +52,7 @@ UP CGAL IN EXACTLY THIS WAY:</span>**
   - on macOS, use brew (`brew install --only-dependencies cgal`) or macports.
   - on Windows, things are more [delicate](https://doc.cgal.org/latest/Manual/windows.html).
 - Clone your repository
-  - cloning cgal-public-dev: ` git clone git@github.com:CGAL/cgal-public-dev.git`.
+  - cloning cgal: ` git clone git@github.com:CGAL/cgal.git`.
   - add read-only branches: ` git remote add cgal git@github.com:CGAL/cgal.git`.
 - Set `CGAL_DIR` persistently to a directory where you placed your clone of CGAL
   - UNIX environment: Add `export CGAL_DIR=path/to/cgal` to `~/.profile` or your shell configuration file. Refer to your systems documentation for more specific information.
