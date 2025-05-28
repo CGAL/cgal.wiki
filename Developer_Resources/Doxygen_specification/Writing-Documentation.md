@@ -103,7 +103,7 @@ This file defines general information that is displayed in the Package
 Overview and has to follow a certain structure.
 
 ```c++
-/// \defgroup PkgTriangulation2Ref 2D Triangulation Reference
+/// \defgroup PkgTriangulation2Ref Reference Manual
 /// \defgroup PkgTriangulation2Concepts Concepts
 /// \ingroup PkgTriangulation2Ref
 
