@@ -433,7 +433,7 @@ to `CGAL_ENABLE_CHECK_HEADERS` in cmake.
 make help | grep check  shows you all targets, one per package, and the target
 `check_headers` to check the headers of all packages.
 
-## How To Setup an Automatic Nighlty Testsuite
+## How To Setup an Automatic Nightly Testsuite
 
 On Linux, most of our testsuite platforms run on Docker. See the [section our Docker images](#using-the-cgal-docker-images).
 
