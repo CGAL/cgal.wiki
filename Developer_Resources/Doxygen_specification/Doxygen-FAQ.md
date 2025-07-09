@@ -114,3 +114,4 @@ As described in the
 [Coding](Developing-Features-with-Git#coding)
 section, use the doxygen macro `\deprecated` to deprecate a class. The
 deprecation should be done consistently in the source code file.
+See also [Code Depreciation](Code-Depreciation).
