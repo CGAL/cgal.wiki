@@ -42,4 +42,5 @@ and the [public developer manual](https://doc.cgal.org/latest/Manual/dev_manual.
 * Miscellaneous
   * [Debug trick with CGAL assertions](Debug-trick-with-CGAL-assertions)
   * [Use Conan for CGAL on Windows](Use-Conan-for-CGAL-on-Windows)
+  * [Deprecate headers and functions](Deprecate-Code)
 
