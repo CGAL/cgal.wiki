@@ -30,7 +30,13 @@ template <typename K>
 CGAL_DEPRECATED bool read_mesh(Surface_mesh<K>& sm, const std::string& filename);
 #endif // CGAL_NO_DEPRECATED_CODE
 ```
+Besides `CGAL_DEPRECATED` there is another macro to issue a message during compilation.
 
+```
+template <class PolygonMesh>
+CGAL_DEPRECATED_MSG("you are using the deprecated API of CatmullClark_subdivision(), please update your code")
+void CatmullClark_subdivision(PolygonMesh& pmesh, int step);
+```
 
 ### Testing Deprecated Code
 
