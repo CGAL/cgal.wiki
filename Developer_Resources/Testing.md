@@ -69,6 +69,7 @@ The **test suite** helps the developer(s) of a package to
     should be called at least once (see [ this
     section](#Using_the_code_coverage_tool_gcov) for a
     description of a tool you can use to test code coverage).
+-   Deprecated code should still be tested, see [Code Depreciation](Code-Depreciation).
 -   Use more than one instantiation of templated functions or classes.
 -   A lot of classes in CGAL can be parameterized by traits classes, so
     that they are usable with different kernels. In such cases more than
