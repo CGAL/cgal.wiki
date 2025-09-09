@@ -146,7 +146,7 @@ The directory structure of a package named *Package* should be as follows:
   Adam Smithee `<adam.smith@inria.fr>
 ```
 -   `package_info/Package/dependencies`
-     lists the CGAL packages whose headers are included by the package.
+     lists the CGAL packages whose headers are included by the package. You can automatically compile the list of dependencies using `CMake`: configure the `CMakeLists.txt` at the root of `CGAL` with `CGAL_ENABLE_CHECK_HEADERS` enabled. This enables the special targets `check_pkg_headers`, `packages_dependencies`, and `check_pkg_<package>_headers` and `pkg_<package>_deps` for each package. The `CMake` variable `CGAL_COPY_DEPENDENCIES` can be enabled to automatically copy the compiled dependencies to the file `package_info/Package/dependencies`.
 
 ### `test` subdirectory
 
