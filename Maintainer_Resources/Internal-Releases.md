@@ -20,9 +20,9 @@ have a look at the results **the following day**.
   Tuesday   |  `integration`
   Wednesday |  `integration`
   Thursday  |  `integration`
-  Friday    |  `5.6.x-branch`
-  Saturday  |  `6.0.x-branch`
-  Sunday    |  `master`
+  Friday    |  `6.0.x-branch`
+  Saturday  |  `6.1.x-branch`
+  Sunday    |  `main`
   -------------------------------
 
 **This page is unfortunately not always updated when the configuration
