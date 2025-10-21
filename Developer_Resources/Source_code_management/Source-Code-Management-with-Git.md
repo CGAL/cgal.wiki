@@ -74,9 +74,9 @@ disturbing development in any other branch. A feature branch has a
 limited life-time. Upon acceptance and successful integration and
 testing of a new feature, the new code in the feature branch can be
 integrated into a branch that collects all features for the upcoming
-release, referred to as the `master` branch. Once this integration is
+release, referred to as the `main` branch. Once this integration is
 complete the feature branch will be removed. Small bug fixes that are
-absolutely harmless are committed directly to `master` (though it is
+absolutely harmless are committed directly to `main` (though it is
 very easy to do this on a feature branch, as its creation is a question
 of seconds). A detailed description of the various branches follows:
 
@@ -89,7 +89,7 @@ repository (remote or local) contains the following (types of) branches.
 We propose a layout that uses three different main branches for
 development (ordered by stability):
 
-* The **master** branch collects all features accepted and successfully integrated for the upcoming release. Changes to this branch are merges of tested, mature feature branches or merges of very small bug-fix branches.
+* The **main** branch collects all features accepted and successfully integrated for the upcoming release. Changes to this branch are merges of tested, mature feature branches or merges of very small bug-fix branches.
 * The **integration** branch represents the current ongoing development in CGAL and the test-suite is run from this branch. If the work in a feature branch is completed it is [merged into this branch and tested](Developing-Features-with-Git#integrating-the-feature-branch-and-adding-it-to-the-testsuite).
 * a separate branch for each feature, and tags for specific releases.
 
@@ -97,10 +97,10 @@ development (ordered by stability):
 
 A feature branch is used for a single new feature that is under
 development, such as a new package, a new function, or some kind of
-optimization. A feature branch starts as a clone of `master`, that is
-`master` is its *parent*. When Jenny intends to develop a new feature,
+optimization. A feature branch starts as a clone of `main`, that is
+`main` is its *parent*. When Jenny intends to develop a new feature,
 she creates the branch. A feature branch ceases to exist upon its
-successful reintegration into `master`, which takes place after
+successful reintegration into `main`, which takes place after
 acceptance of the feature by CGAL's Editorial Board and a successful
 integration and test period - in particular, after invitation of the
 Release Manager.
@@ -142,7 +142,7 @@ follows a few general steps. The specific commands to execute those
 steps and descriptions are explained in
 [Developing features with branches](Developing-Features-with-Git).
 
-1.  To develop a feature, a branch of the current master is created.
+1.  To develop a feature, a branch of the current main is created.
     See:
     [Opening a feature branch](Developing-Features-with-Git#opening-a-feature-branch)
 2.  When the development is finished and the feature is accepted the
@@ -151,7 +151,7 @@ steps and descriptions are explained in
 3.  After the branch has spent some time in integration and all
     necessary adjustments have been made to integrate it successfully,
     the feature branch (not `integration`) can be merged into the
-    `master` branch through a [pull request](#pull-request).
+    `main` branch through a [pull request](#pull-request).
 
 #### Guidelines
 
@@ -166,7 +166,7 @@ steps and descriptions are explained in
 ### Pull request
 
 A pull request is a request to merge a feature branch or a bug-fix
-branch into master. In order to submit a pull request you need to have
+branch into main. In order to submit a pull request you need to have
 your own fork of the cgal repository. If you don't already have one, go
 to <https://github.com> and log in. Then go to
 <https://github.com/CGAL/cgal> and click on the *Fork* button in the
@@ -204,7 +204,7 @@ and the branch will be removed from your local fork.
 
 Finally, you can update the [features](https://cgal.geometryfactory.com/CGAL/Members/wiki/Features) or [small
 features](https://cgal.geometryfactory.com/CGAL/Members/wiki/Features/Small_Features) table indicating that your
-feature has been merged into `master`. To do so, move the feature line
+feature has been merged into `main`. To do so, move the feature line
 from the table "Proposed features" to the table "Accepted/Integrated
 into CGAL-x.y" below. This includes, in particular, mentioning the link
 to the pull request.
@@ -237,17 +237,17 @@ for example `cgal/releases/CGAL-4.14-branch` for `CGAL 4.14`, or
 `cgal/5.1.x-branch` for `CGAL 5.1` and later versions.
 These branches might still be used to publish bug-fix releases, for example `CGAL 4.14.1`.
 A bug must be fixed in the oldest release branch available where it appears
-and your branch must thus add commits to this release branch, and not to `master`.
+and your branch must thus add commits to this release branch, and not to `main`.
 We say that the bug-fix branch *is based on* the release branch.
 
-If the bug was only in `master` and not in a release branch, create a new
-branch *based on* `master`:
+If the bug was only in `main` and not in a release branch, create a new
+branch *based on* `main`:
 
 ``` bash session
 # Update your local copies of the remove branches in the CGAL/cgal repo:
 > git fetch cgal
 # Create the branch:
-> git checkout -b AABB_tree-bug_fix-jenny --no-track cgal/master
+> git checkout -b AABB_tree-bug_fix-jenny --no-track cgal/main
 # edit files, use git-add and git-commit to create a commit with the modifications, then:
 > git push mine AABB_tree-bug_fix-jenny
 # and then create the pull-request in the web interface
@@ -268,21 +268,21 @@ for example:
 
 #### Rebase an existing bug-fix branch
 
-If your bug-fix branch was accidentally created based on `master`, but
+If your bug-fix branch was accidentally created based on `main`, but
 fixes bugs that were already in a release branch, you can *rebase* your
 branch *onto* the release branch. The command is similar to `git rebase
-cgal/master`, but adds an option:
+cgal/main`, but adds an option:
 
 ```bash session
 # Make sure that your current branch is the one you want to rebase
 > git checkout AABB_tree-bug_fix-jenny
 # Then rebase:
-> git rebase  --onto cgal/5.1.x-branch cgal/master
-# or `git rebase  --onto cgal/releases/CGAL-5.0-branch cgal/master` for previous versions
+> git rebase  --onto cgal/5.1.x-branch cgal/main
+# or `git rebase  --onto cgal/releases/CGAL-5.0-branch cgal/main` for previous versions
 ```
 
 That command will replay all commits of your branch that were not in
-`master` but, instead of replaying them on top of `master`, they are
+`main` but, instead of replaying them on top of `main`, they are
 applied instead to a copy of `cgal/5.1.x-branch`.
 
 After the command has terminated, and maybe after you have resolved

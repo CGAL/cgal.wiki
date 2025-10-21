@@ -130,7 +130,7 @@ ways:
 
 ### Data files
 
-The data files in the data/ directory: As described in Section 
+The data files in the data/ directory: As described in Section
 [`test` subdirectory](Directory-Structure-for-Packages#test-subdirectory),
 a package's `test/` directory may contain a subdirectory `data/` that
 contains input files for the test programs.
@@ -178,7 +178,7 @@ The test suite will then execute the program using the command
 ```
 
 ## Using CTest
-[CTest] is a testing tool shipped with CMake. Compared to the testsuite infrastructure of CGAL (the shell script `cgal_test`), its major benefit is the possibility to run tests in parallel. For the moment, our nightly test suites still use the old shell scripts, but in the future we plan to use CTest. CTest is already supported in CGAL, in the `master` branch.
+[CTest] is a testing tool shipped with CMake. Compared to the testsuite infrastructure of CGAL (the shell script `cgal_test`), its major benefit is the possibility to run tests in parallel. For the moment, our nightly test suites still use the old shell scripts, but in the future we plan to use CTest. CTest is already supported in CGAL, in the `main` branch.
 
 **Note that CMake version 3.4 is required to use CTest with CGAL.**
 
@@ -298,7 +298,7 @@ Here is an example of a partial test of Mesh_3 (a fix of all tests and examples 
 That run was done with a pre-version of CGAL-4.12, without header-only.
 
 ```shellsession
-$ ctest -j3 -L Mesh_3 -R feature                                                                                      
+$ ctest -j3 -L Mesh_3 -R feature
 Test project /home/lrineau/Git/cgal/build
       Start 2793: compilation_of__test_meshing_polyhedron_with_features
       Start 747: compilation_of__mesh_3D_image_with_features
@@ -429,7 +429,7 @@ This checks that each header makes all necessary `#include`.
 It additionally checks for each package `Pkg` whether `Pkg/package_info/Pkg/dependencies` corresponds to the packages `Pkg` depends on.
 
 In order to perform the check locally you need g++ or clang, and you have
-to `CGAL_ENABLE_CHECK_HEADERS` in cmake. 
+to `CGAL_ENABLE_CHECK_HEADERS` in cmake.
 
 make help | grep check  shows you all targets, one per package, and the target
 `check_headers` to check the headers of all packages.
@@ -571,7 +571,7 @@ Note that this section will probably be soon updated to take into
 account running a testsuite on a *branch-build* branch.
 
 We describe here how to proceed to the testing of a full copy of
-`master` or `integration` (or the original), by first creating a flat
+`main` or `integration` (or the original), by first creating a flat
 *release*.
 
 The creation of the flat release is done using the script
@@ -579,7 +579,7 @@ The creation of the flat release is done using the script
 of the package `Scripts`. Running the script with no argument will give
 the complete usage of this script. We only describe one way of using it.
 
-The prerequisite is to have a checkout of `master` or `integration` In
+The prerequisite is to have a checkout of `main` or `integration` In
 the example, it will be located in `~/Git/cgal/`.
 
 First one creates goes into a directory where the flat release will be
@@ -634,7 +634,7 @@ message indicating successful compilation or execution is written to
 this file. Running the script `cgal_test_with_cmake` must not require
 any user interaction and the script cleans up after itself by removing
 object files and executables (usually by using the command
-`make clean`). 
+`make clean`).
 
 ## Automated testing
 
@@ -652,7 +652,7 @@ the Polyhedron demo is compiled.
 Every day, at 9pm, Paris local time, which is either CET (winter) or
 CEST (summer), a new internal release is created. The branch that is
 tested by the internal release is not always the same. See
-also [this wiki page](Internal-Releases) for more information. 
+also [this wiki page](Internal-Releases) for more information.
 
 The results of the test suites are available on the
 [test suite results](https://cgal.geometryfactory.com/CGAL/Members/testsuite/) page.
@@ -687,9 +687,9 @@ example:
         }
         else {
          cout << "val != 0!\n";
-         for(w=0;w<10;w++) v=v+w;  
+         for(w=0;w<10;w++) v=v+w;
         }
-     
+
         cout << "v:" << v << "\n";
        }
 
@@ -726,9 +726,9 @@ void fu(int val)
  }
 ######     else {
 ######      cout << "val != 0!\n";
-######      for(w=0;w<10;w++) v=v+w;  
+######      for(w=0;w<10;w++) v=v+w;
 }
- 
+
 1     cout << "v:" << v << "\n";
 }
 

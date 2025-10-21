@@ -18,7 +18,7 @@ The script allows to merge pull-requests with the command line, with a nice synt
 $ hub merge https://github.com/CGAL/cgal/pull/3367
 ```
 
-See its [`README.md` file](https://github.com/github/hub/blob/master/README.md) for more. `hub remote add` is also very useful.
+See its [`README.md` file](https://github.com/github/hub/blob/main/README.md) for more. `hub remote add` is also very useful.
 
 That software is packaged by most Linux distributions:
   - [Fedora](https://apps.fedoraproject.org/packages/hub): `dnf install hub`
@@ -46,7 +46,7 @@ to highlight the "title" lines, and the line starting with `+` and ending with a
 ```shell
 git fetch --multiple cgal cgal-dev
 git checkout integration
-git reset --hard cgal/master
+git reset --hard cgal/main
 # Alternatively: do not reset, and use the version that was used the previous day.
 
 hub merge https://github.com/CGAL/cgal/pull/3367
@@ -58,7 +58,7 @@ hub merge https://github.com/CGAL/cgal/pull/3368
 
 The script `./Scripts/developer_scripts/list_pull_requests.py` is a Python script (compatible with Python 2.7 and Python 3.x).
 
-Its usage is: 
+Its usage is:
 ```shell-session
 % ./Scripts/developer_scripts/list_pull_requests.py 'Under testing'
 https://github.com/CGAL/cgal/pull/3464

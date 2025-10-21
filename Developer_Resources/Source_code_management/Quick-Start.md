@@ -52,7 +52,7 @@ information!):
 
 ``` {.bash}
 # required variables
-> git config --global user.name "Jenny Doe" 
+> git config --global user.name "Jenny Doe"
 > git config --global user.email "jenny.doe@example.com"
 # useful variables
 ## pretty
@@ -74,14 +74,14 @@ remote repository on our server:
 > git clone -o cgal-public-dev git@github.com:CGAL/cgal-public-dev.git my_cgal_folder # If you are a CGAL student
 ```
 
-Master and release branches are not writable by regular developers.
-Jenny needs to add another remote and add a local master branch:
+Main and release branches are not writable by regular developers.
+Jenny needs to add another remote and add a local main branch:
 
 ``` {.bash}
 > cd my_cgal_folder
 > git remote add cgal git@github.com:CGAL/cgal.git
 > git fetch --all
-> git checkout -b master cgal/master
+> git checkout -b main cgal/main
 ```
 
 The local repository is a full clone of the remote repository which
@@ -105,12 +105,12 @@ With:
 
 ``` {.bash}
 > git branch
-* master # the star marks the current branch
+* main # the star marks the current branch
 integration
 ```
 
 Jenny sees on which branch she is currently working on. Here she is
-working on the **local** `master`:
+working on the **local** `main`:
 
 ``` {.bash}
 > ls
@@ -131,14 +131,14 @@ You can add another remote like this:
 # go into your cgal git repository folder and then
 > git remote add cgal-public-dev git@github.com:CGAL/cgal-public-dev.git
 # After that
->  git fetch cgal-public-dev 
+>  git fetch cgal-public-dev
 # brings in all branches from the cgal-public-dev repository.
->  git branch -a 
+>  git branch -a
 # will show the branches:
   remotes/cgal-public-dev/hooks-for-clients
   remotes/cgal-public-dev/hooks-on-server
   remotes/cgal-public-dev/gsoc2013-XXXX-student
- 
+
 # Starting to work on such a branch works as for branches on "cgal-public-dev" - see the guidelines
   git push cgal-public-dev gsoc2017-XXXX-student
 ```
@@ -149,7 +149,7 @@ To check the status of the current branch she uses
 
 ``` {.bash}
 > git status
-# On branch master
+# On branch main
 nothing to commit (working directory clean)
 ```
 
@@ -164,18 +164,18 @@ branch following our <b>[naming conventions](Naming-Recommendations)</b>,
 here `Mesh_9-jenny`, and then uses
 
 ``` {.bash}
-> git checkout -b Mesh_9-jenny --no-track cgal/master
+> git checkout -b Mesh_9-jenny --no-track cgal/main
 Switched to a new branch 'Mesh_9-jenny'
 > git branch
-master
+main
 * Mesh_9-jenny
 ```
 
-This command creates a local branch `Mesh_9-jenny` from the master
+This command creates a local branch `Mesh_9-jenny` from the main
 branch and checks it out. It is shorthand for:
 
 ``` {.bash}
-> git checkout master
+> git checkout main
 > git branch Mesh_9-jenny
 > git checkout Mesh_9-jenny
 ```
@@ -194,7 +194,7 @@ again with `git status`. Before committing, she uses
 commit), while `commit` really executes the commitment (of all indexed
 files - in the version they have been added to the index!)
 
-**Remarks:** 
+**Remarks:**
 - Note that every "commit" is only done to the
 **local** repository. It stores all previous and new commit information.
 - Each commit *gets assigned a SHA-1 hash* (a cryptographically
@@ -207,7 +207,7 @@ to *abort* the commit, you simply do not write any **commit message**!
 
 The next step is synchronize the local changes with the remote location.
 
-In order to avoid wrong pushes to `master`, Jenny adds this to her
+In order to avoid wrong pushes to `main`, Jenny adds this to her
 configuration
 
 ``` {.bash}
@@ -223,7 +223,7 @@ pushes with** the `-u` flag. Jenny sends the branch onto the remote
 repository she cloned from ("cgal-public-dev"):
 
 ``` {.bash}
- > git push -u cgal-public-dev Mesh_9-jenny 
+ > git push -u cgal-public-dev Mesh_9-jenny
 ```
 
 Let's explain this in more detail: The `push` mirrors the local branch
@@ -234,7 +234,7 @@ The `-u` option not only publishes the branch on the remote, but also
 sets it as a *tracking branch* of her local branch. Every future
 
 ``` {.bash}
- > git push 
+ > git push
 ```
 
 will publish her local changes onto *cgal-public-dev*.
@@ -242,10 +242,10 @@ will publish her local changes onto *cgal-public-dev*.
 ## Switching branches
 
 Jenny now has two local branches, she is in Mesh\_9-jenny and she can
-switch back to master with
+switch back to main with
 
 ``` {.bash}
-> git checkout master 
+> git checkout main
 ```
 
 ## Other branches
@@ -255,8 +255,8 @@ By using
 ``` {.bash}
 > git branch -a
 * Mesh_9-jenny
-  master
-  remotes/cgal/master
+  main
+  remotes/cgal/main
   remotes/cgal-public-dev/Mesh_9-jenny
   remotes/cgal-public-dev/Kernel-rewrite_functors-adam
 ```
@@ -267,7 +267,7 @@ can see a list of all local branches and all branches on the configured
 If Jenny wants to work on one of those remote branches she uses
 
 ``` {.bash}
-> git checkout -b Kernel-rewrite_functors-adam cgal-public-dev/Kernel-rewrite_functors-adam 
+> git checkout -b Kernel-rewrite_functors-adam cgal-public-dev/Kernel-rewrite_functors-adam
 ```
 
 That command creates a *local* branch named
@@ -299,7 +299,7 @@ If this is set (or the Git version is new enough) the following suffice
 to push changes to `cgal-public-dev`
 
 ``` {.bash}
- > git push 
+ > git push
 ```
 
 Note that here the tracking of the upstream branch
@@ -310,8 +310,8 @@ In order to update her branch from the remote repository, Jenny gets the
 changes into her local repository with:
 
 ``` {.bash}
-> git fetch 
-> git merge 
+> git fetch
+> git merge
 ```
 
 We refer Jenny for full details on how to work with branches to [the
@@ -337,7 +337,7 @@ or branch.
 > git diff --cached # the difference between the index and the last commit
 > git diff HEAD HEAD^ --stat # the changed files between the last commit and the commit that came before
 > git diff HEAD HEAD^ -- my_file.h # same as above, but just for my_file.h
-> git diff master..my_branch # diff between master and my_branch
+> git diff main..my_branch # diff between main and my_branch
 ```
 
 ## Revert last commit
@@ -366,13 +366,13 @@ remote.
 
 ``` {.bash}
  > git log cgal-public-dev/my_branch..my_branch
- # if empty, everything is pushed 
+ # if empty, everything is pushed
 ```
 
 Similarly,
 
 ``` {.bash}
- > git log --branches --not --remotes 
+ > git log --branches --not --remotes
 ```
 
 will show all commits on local branches that are not present on remote

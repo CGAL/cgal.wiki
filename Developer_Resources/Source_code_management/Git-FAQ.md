@@ -10,7 +10,7 @@
 * [How can Git ignore files globally?](#how-can-git-ignore-files-globally)
 * [How to create aliases for Git commands?](#how-to-create-aliases-for-git-commands)
 * [How to search for the commits of a certain author?](#how-to-search-for-the-commits-of-a-certain-author)
-* [My branch is really old. I would like to update it to get latest update from master.](#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-master)
+* [My branch is really old. I would like to update it to get latest update from main.](#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-main)
   * [Other alternative if you have not shared your branch with others](#other-alternative-if-you-have-not-shared-your-branch-with-others)
 * [I want to rename a local branch, without renaming the upstream branch (in cgal-public-dev)](#i-want-to-rename-a-local-branch-without-renaming-the-upstream-branch-in-cgal-public-dev)
 * [I see remote branches in my repository that have been removed on the server. How do I update my local clone?](#i-see-remote-branches-in-my-repository-that-have-been-removed-on-the-server-how-do-i-update-my-local-clone)
@@ -40,7 +40,7 @@ There are also many GUI available, **for instance**
 ## How much space do I need on my disk?
 
 With `git clone <url>`, you receive a full repository with all branches
-as existing on the server. In addition, the branch `master` will be
+as existing on the server. In addition, the branch `main` will be
 checked out. A clone of `cgal.git` needs about 1 GB.
 A clone of `cgal-web.git` also needs about 1.6 GB.
 
@@ -85,7 +85,7 @@ creates a folder `path` and creates a new branch `new_branch` starting at the br
 For example, suppose that your cgal clone is in `/home/jenny/CGAL/Git/cgal`, do:
 ``` {.bash}
 > cd /home/jenny/CGAL/Git/cgal
-> git-worktree add -b Convex_hull_3-make_it_faster-jenny ../new_folder cgal/master
+> git-worktree add -b Convex_hull_3-make_it_faster-jenny ../new_folder cgal/main
 ```
 
 See <https://git-scm.com/docs/git-worktree> for more information.
@@ -96,7 +96,7 @@ See <https://git-scm.com/docs/git-worktree> for more information.
 ```
 
 ### Git-new-workdir
-For older versions of Git, the script `git-new-workdir` can be used (see <https://github.com/git/git/blob/master/contrib/workdir/git-new-workdir> and <https://nuclearsquid.com/writings/git-new-workdir/>) as an alternative to `git-worktree`.
+For older versions of Git, the script `git-new-workdir` can be used (see <https://github.com/git/git/blob/main/contrib/workdir/git-new-workdir> and <https://nuclearsquid.com/writings/git-new-workdir/>) as an alternative to `git-worktree`.
 It provides the command
 ``` {.bash}
 > git new-workdir <repo> <dir>
@@ -112,13 +112,13 @@ We also discuss (for advanced users) [how to combine several orthogonal features
 
 ## How to remove old branches that are already merged
 
-The command `git branch --merged cgal/master` lists all local branches
-that are already merged into `cgal/master`. (Note that `integration` and
-`master` are usually seen as merged into `master`.) The following
-command remove all such branches, but `integration` and `master`:
+The command `git branch --merged cgal/main` lists all local branches
+that are already merged into `cgal/main`. (Note that `integration` and
+`main` are usually seen as merged into `main`.) The following
+command remove all such branches, but `integration` and `main`:
 
 ``` {.bash}
-> git branch --merged cgal/master | grep -vE 'master|integration' | xargs -n 1 git branch -d<br />
+> git branch --merged cgal/main | grep -vE 'main|integration' | xargs -n 1 git branch -d<br />
 ```
 
 (adaptation from [a StackOverflow answer](http://stackoverflow.com/a/6127884/1728537))
@@ -151,7 +151,7 @@ See that page: <https://git.wiki.kernel.org/index.php/Aliases>.
  > git log -p --author="Jenny"
 ```
 
-## My branch is really old. I would like to update it to get latest update from master.
+## My branch is really old. I would like to update it to get latest update from main.
 
 Assuming you are currently working on a branch called `my-branch`.
 
@@ -162,11 +162,11 @@ Assuming you are currently working on a branch called `my-branch`.
 #fetch the cgal repository to get it up to date
 > git fetch cgal
 
-# Merge the cgal/master branch into your own. It will
+# Merge the cgal/main branch into your own. It will
 # pull all new commits into your branch, and github
 # will be able to make the difference between your commits
-# and the ones from master.
-> git merge cgal/master
+# and the ones from main.
+> git merge cgal/main
 
 # Then resolve conflicts, if there are any. You can also review the changes
 # made by the merge with the following command:
@@ -187,17 +187,17 @@ Assuming you are currently working on a branch called `my-branch`.
 If your branch hasn't been shared with others (e.g. you have not pushed it to a remote
 or you are absolutely sure that no one has done any work based on your
 branch), you can forget the above procedure and rebase your branch from an
-updated master. Rebasing is the process of replaying your commits on top
+updated main. Rebasing is the process of replaying your commits on top
 of an updated upstream.
 
 This should not be done if you simply intend to merge your branch to
-master because it hides the actual integration changes that would
+main because it hides the actual integration changes that would
 usually be represented by the differences of the merge commit.
 
 ``` {.bash}
 # switch to your ancient feature
 > git checkout my-ancient-feature
-> git rebase cgal/master
+> git rebase cgal/main
 # follow the instructions of the output of rebase, fix conflicts
 ```
 

@@ -205,7 +205,7 @@ An introductory section.
 
 \subsection Subsection_2D_Triangulations_Basic_Description Description
 
-The class `Triangulation_2<Traits,Tds>` serves as a base class for the other  2D triangulations classes and ....   
+The class `Triangulation_2<Traits,Tds>` serves as a base class for the other  2D triangulations classes and ....
 Figure \ref Triangulation_2D_Fig_infinite_vertex  illustrates the *infinite vertex*, which serves as....
 
 \anchor Triangulation_2D_Fig_infinite_vertex
@@ -841,7 +841,7 @@ The following commands should be used in the order presented here.
 
 #### Named Parameters Macros
 
-[Named parameters](https://cgal.geometryfactory.com/CGAL/doc/master/BGL/group__bgl__namedparameters.html) are a mechanism to pass optional arguments to a function, in any order. The documentation of these parameters should be done as follows:
+[Named parameters](https://cgal.geometryfactory.com/CGAL/doc/main/BGL/group__bgl__namedparameters.html) are a mechanism to pass optional arguments to a function, in any order. The documentation of these parameters should be done as follows:
 
 ```c++
 /// \tparam NamedParameters a sequence of \ref bgl_namedparameters "Named Parameters"

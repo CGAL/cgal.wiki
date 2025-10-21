@@ -51,7 +51,7 @@ e.g., by calling
  > cd /path/to/my/cgal_repository/
  > git checkout Triangulation_2-coloring-adam
  > git branch
- master
+ main
  * Triangulation_2-coloring-adam
  ...
 ```
@@ -178,7 +178,7 @@ contained from another branch in the local repository:
 ``` {.bash}
   > cd /path/to/my/cgal_repository/Triangulation_2/demo/Triangulation_2/
   > git branch
-  master
+  main
   * Triangulation_2-coloring-adam
   ...
   > ls

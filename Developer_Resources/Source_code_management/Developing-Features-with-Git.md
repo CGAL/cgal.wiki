@@ -5,7 +5,7 @@
 * [Coding](#coding)
 * [Synchronizing the feature branch](#synchronizing-the-feature-branch)
 * [Integrating the feature branch and adding it to the testsuite](#integrating-the-feature-branch-and-adding-it-to-the-testsuite)
-* [Merging the feature branch to master](#merging-the-feature-branch-to-master)
+* [Merging the feature branch to main](#merging-the-feature-branch-to-main)
 * [Closing the feature branch](#closing-the-feature-branch)
 * [Problem with end-of-line encoding in a feature branch](#problem-with-end-of-line-encoding-in-a-feature-branch)
 * [How to develop several features in parallel](#how-to-develop-several-features-in-parallel)
@@ -25,14 +25,14 @@ classified either as a feature or as a bug fix. Features must be
 reviewed by the Editorial Board. The development of features or bug-fixes should follow a certain procedure described in this page.
 
 A new feature must be developed in a dedicated branch called the
-<i>feature branch</i>. This branch is cloned from the `master` branch.
-The feature branch, just as the `master` branch, supports the
+<i>feature branch</i>. This branch is cloned from the `main` branch.
+The feature branch, just as the `main` branch, supports the
 [branch-build](Branch-Build), which allows the
 building of CGAL from the sources in their package structure. This is
 advantageous especially in cases where new features alter the generated
 library objects. Once the development of a feature is complete, the
-branch with all the modifications is merged back into `master`. The
-release manager clones `master` to create the branch for upcoming public
+branch with all the modifications is merged back into `main`. The
+release manager clones `main` to create the branch for upcoming public
 release a short period before the release. This way new features end up
 in the upcoming release.
 
@@ -60,12 +60,12 @@ Assume that Jenny would like to develop a new package named
 `Kinetic_arrangement_2`.
 
 First, following the [quick start](Quick-Start)
-Jenny creates her own feature branch (based on the master branch).
+Jenny creates her own feature branch (based on the main branch).
 Following the [naming recommendations](Naming-Recommendations),
 Jenny calls the branch `Kinetic_arrangement_2-jenny`.
 
 ``` bash session
-> git switch --create Kinetic_arrangement_2-jenny cgal/master
+> git switch --create Kinetic_arrangement_2-jenny cgal/main
 ```
 
 This is a local branch, and not visible to anyone besides Jenny until
@@ -73,14 +73,14 @@ the first call to the `git push` command (see below).
 
 Note: if you already have made a ["pull
 request"](Source-Code-Management-with-Git#pull-request),
-your local repository has a remote branch named `mine/master`. That
+your local repository has a remote branch named `mine/main`. That
 branch is useless. It is a leftover of the fork. Unless you have
-regularly merged `cgal/master` into it, `mine/master` branch is probably
+regularly merged `cgal/main` into it, `mine/main` branch is probably
 obsolete.
 
 If your branch is a bug-fix branch, and you know the bug was already in a
 released version of CGAL, you may want to open the feature branch from a
-release branch, instead of `master`. For example:
+release branch, instead of `main`. For example:
 
 ``` bash session
 > git switch --create AABB_tree-bug_fix-jenny cgal/5.3.x-branch
@@ -151,15 +151,15 @@ package according to the review.
 
 The CGAL project has an [`integration` branch](#integration-branch) that is used
 to integrate new features to the recent development that took place on
-`master` and by the nightly testsuite. Thus, Jenny delays the
+`main` and by the nightly testsuite. Thus, Jenny delays the
 integration until her feature has been accepted.
 
 To remember: In order to avoid unnecessary dependencies and to keep the
 shape of history simple, Jenny follows the procedure of section
-["My branch is really old. I would like to update it to get latest update from master."](Git-FAQ#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-master)
+["My branch is really old. I would like to update it to get latest update from main."](Git-FAQ#my-branch-is-really-old-i-would-like-to-update-it-to-get-latest-update-from-main)
 of [our Git FAQ](Git-FAQ) to update her feature branch.
 
-**The merge of `cgal/master` should stay an exceptional procedure, and only done when that is really necessary**.
+**The merge of `cgal/main` should stay an exceptional procedure, and only done when that is really necessary**.
 
 ## Integrating the feature branch and adding it to the testsuite
 
@@ -169,31 +169,31 @@ ensure the interoperability with other parts of the library. The
 [Testing](Testing) chapter explains how to test code.
 
 
-Then Jenny can ask her branch to be merged into master by opening a
+Then Jenny can ask her branch to be merged into main by opening a
 [Pull Request](Source-Code-Management-with-Git#pull-request). Once the pull-request passes the continuous integration tests (see [below](#continuous-integration)), the release management team will eventually select the pull-request to be tested in the testsuite, by merging it in the [`integration` branch](#integration-branch) from the `cgal-dev` repository.
 
 ### Continuous Integration
 GitHub uses a continuous integration process to swiftly notice errors in a pull request
 without having to wait for the nightly batch. It relies on [GitHub Actions](https://github.com/CGAL/cgal/actions).
-Config files are available [here](https://github.com/CGAL/cgal/tree/master/.github/workflows), one file per action.
+Config files are available [here](https://github.com/CGAL/cgal/tree/main/.github/workflows), one file per action.
 
 ### Integration Branch
 
 Notice that a snapshot of the integration branch is taken every day
 exactly at 21:00 CEST (local time in France: UTC/GMT + 1 hour + Daylight
 saving time when applicable) and the integration branch is reset to
-reflect the master branch immediately after.
+reflect the main branch immediately after.
 
 Finally, Jenny waits for the results reported on [the test results web
 page](https://cgal.geometryfactory.com/CGAL/testsuite/) on the
 following day (assuming that she completed the steps above before the
 snapshot was taken). She can click on the *y/w/n/r* symbols in the table
 to see for which commit the test suite was run. If the testsuite is
-green, her feature can be merged into the `master` branch upon approval
-of the release manager (see [below](#merging-the-feature-branch-to-master)).
+green, her feature can be merged into the `main` branch upon approval
+of the release manager (see [below](#merging-the-feature-branch-to-main)).
 
 If not green, note that `integration` gets thrown away and is reset to
-the content of `master` each day, during the daily internal release
+the content of `main` each day, during the daily internal release
 creation. As a consequence, if one day Jenny merges her branch into
 `integration` so that it is tested during the night, and if the tests
 were not fully successful, Jenny will have to remerge again the branch
@@ -202,7 +202,7 @@ if the tests were not fully successful (e.g. the feature did not work
 correctly on all platforms), she has to modify something in her code and
 remerge into `integration`. This strategy shows Jenny that she is
 responsible to get her feature properly tested and if successful to
-quickly merge into in the stable `master` branch.
+quickly merge into in the stable `main` branch.
 
 In order to check previous runs of the testsuite, the Git repository
 will keep a sort of "cyclic backup" of all branches that were tested
@@ -211,18 +211,18 @@ during the last week, as branches in the `cgal-dev` repository:
 - `testsuite-Tuesday`
 - and so on (seven such branches)
 
-## Merging the feature branch to master
+## Merging the feature branch to main
 
-Once a pull-request has been successfully tested in the testsuite, the release management team will merge it in `master` to integrate the new feature or bug-fix.
+Once a pull-request has been successfully tested in the testsuite, the release management team will merge it in `main` to integrate the new feature or bug-fix.
 
 ## Closing the feature branch
 
 At the end of the reintegration Jenny removes her feature branch, which
-has reached the end of its life-time with the merge into `master`.
+has reached the end of its life-time with the merge into `main`.
 
 ``` bash session
-# change to the master-branch
-> git checkout master
+# change to the main-branch
+> git checkout main
 # delete the local branch
 > git branch -d Kinetic_arrangement_2-jenny
 # delete the branch on cgal-public-dev
@@ -241,13 +241,13 @@ example [the procedure described on the Kitware wiki](https://public.kitware.com
 ## Problem with end-of-line encoding in a feature branch
 
 The CGAL repository used to include a few files with `crlf`, and
-`crlfcr` end-of-line encoding. These have been fixed in master by
+`crlfcr` end-of-line encoding. These have been fixed in main by
 updating the .gitattributes (`6b43b44e642a560cf63f6dac3438298cbd3f4de4`)
 and problematic files (`1adf441b18227f2e064abe59173a6fb7a6e48d65` and
 `7d20531b1def82fe7f8bcc1bb557c3a350b23270`). In your feature branch
 created before those fixes, it might happen that you need to modify the
 re-encoded files. In order to avoid a problem while merging your branch
-to master, it is advised to do the following:
+to main, it is advised to do the following:
 
 ``` bash session
 # stash current work
@@ -354,7 +354,7 @@ At some point Jenny notices that she needs, in her branch
 implemented by Adam in the `STL_extension-new_iterator-adam` branch. It
 is required that Adam's feature is already integrated. Then, Jenny has
 to revive his feature branch and merge it into her branch; she never
-merges the branches `integration`, `master` or `maint` into her feature
+merges the branches `integration`, `main` or `maint` into her feature
 branch! We follow roughly the ideas in
 [7](https://public.kitware.com/Wiki/Git/Workflow/Topic#Dependent_Topic)
 with details from
@@ -370,7 +370,7 @@ and
 Use
 
 ``` bash session
- > git log --first-parent cgal/master
+ > git log --first-parent cgal/main
 ```
 
 to find the merge-commit for Adam's feature. The commit message gives

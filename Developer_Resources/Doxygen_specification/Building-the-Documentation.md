@@ -121,7 +121,7 @@ variable `DOXYGEN_EXECUTABLE` to point to the right location.
 
 After that, a single run suffices.
 
-This will generate the output for each package and a master package with
+This will generate the output for each package and a main package with
 the Introduction, Preliminaries, and Installation manuals and a complete
 index.
 

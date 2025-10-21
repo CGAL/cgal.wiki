@@ -20,10 +20,10 @@ what a new header file in an existing or new package must contain.
 
 Note that this wiki page does not describe the license and copyright notices that every CGAL source files should include as well. See the section [File header] in the CGAL developers manual.
 
-[File header]: https://cgal.geometryfactory.com/CGAL/doc/master/Manual/devman_code_format.html#secfile_header
+[File header]: https://cgal.geometryfactory.com/CGAL/doc/main/Manual/devman_code_format.html#secfile_header
 
 ## Package License Headers
-For each package under GPL-3+, a license file is available in 
+For each package under GPL-3+, a license file is available in
 `Installation/include/CGAL/license/`. These files are automatically generated
 using the template `Installation/include/CGAL/license/gpl.h.in`. Calling
 `cmake -P generate_files.cmake` from `Installation/include/CGAL/license/` will
@@ -31,7 +31,7 @@ read the file `Installation/include/CGAL/license/gpl_package_list.txt` and will
 generate a license file for each entry in the file.
 An entry in `gpl_package_list.txt` is a line with the short name of the package
 (the name of the directory of the package) followed by the complete name of the
-package (the name used in the documentation). For example 
+package (the name used in the documentation). For example
 ```
 Triangulation_2 2D Triangulations
 ```

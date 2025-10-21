@@ -18,11 +18,11 @@ There are also some cmake macros to link with CGAL dependency libraries. For exa
 ```
 CGAL_target_use_Eigen(<target>)
 ```
-see [this page](https://cgal.geometryfactory.com/CGAL/doc/master/Manual/thirdparty.html#title8) for a list of such macros.
+see [this page](https://cgal.geometryfactory.com/CGAL/doc/main/Manual/thirdparty.html#title8) for a list of such macros.
 
 Minimal Example Using Qt5:
 
-CMakeLists.txt : 
+CMakeLists.txt :
 ```cmake
 cmake_minimum_required(VERSION 3.1)
 project(test_cgal)

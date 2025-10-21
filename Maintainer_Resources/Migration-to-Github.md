@@ -5,7 +5,7 @@
 * [Migration Procedure for Regular Developers](#migration-procedure-for-regular-developers)
 * [Migration Procedure for Student Developers](#migration-procedure-for-student-developers)
 * [Migration Procedure for Web Developers](#migration-procedure-for-web-developers)
-* [New procedure to merge a branch into master](#new-procedure-to-merge-a-branch-into-master)
+* [New procedure to merge a branch into main](#new-procedure-to-merge-a-branch-into-main)
 
 <!--TOC-->
 
@@ -28,26 +28,26 @@ and `ssh://gsoc@scm.cgal.org/var/git/cgal-gsoc.git` as url for the
 Rename your *origin* remote to *cgal-dev* and update its url:
 
 ``` {.bash}
- cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-dev git remote set-head cgal-dev integration git remote set-url cgal-dev git@github.com:CGAL/cgal-dev.git git fetch --all --prune 
+ cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-dev git remote set-head cgal-dev integration git remote set-url cgal-dev git@github.com:CGAL/cgal-dev.git git fetch --all --prune
 ```
 
 Rename your *gsoc* to *cgal-public-dev* and update its url:
 
 ``` {.bash}
- git remote rename gsoc cgal-public-dev git remote set-url cgal-public-dev git@github.com:CGAL/cgal-public-dev.git 
+ git remote rename gsoc cgal-public-dev git remote set-url cgal-public-dev git@github.com:CGAL/cgal-public-dev.git
 ```
 
-Master is no longer writable for regular developers. You need to setup a
+Main is no longer writable for regular developers. You need to setup a
 new remote to access it:
 
 ``` {.bash}
- git remote add cgal git@github.com:CGAL/cgal.git 
+ git remote add cgal git@github.com:CGAL/cgal.git
 ```
 
-and set the tracking branch of your local master branch:
+and set the tracking branch of your local main branch:
 
 ``` {.bash}
- git fetch cgal git branch --set-upstream-to=cgal/master master # for git &lt; 1.8: git branch --set-upstream master cgal/master 
+ git fetch cgal git branch --set-upstream-to=cgal/main main # for git &lt; 1.8: git branch --set-upstream main cgal/main
 ```
 
 The command `git remote -v` should now show the following:
@@ -63,7 +63,7 @@ The command `git remote -v` should now show the following:
 You can now fetch all the remotes at once with:
 
 ``` {.bash}
- git fetch --all 
+ git fetch --all
 ```
 
 ## Migration Procedure for Student Developers
@@ -71,19 +71,19 @@ You can now fetch all the remotes at once with:
 Rename your *origin* to *cgal-public-dev* and update its url:
 
 ``` {.bash}
- cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-public-dev git remote set-head cgal-public-dev -d git remote set-url cgal-public-dev git@github.com:CGAL/cgal-public-dev.git git fetch --all --prune 
+ cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-public-dev git remote set-head cgal-public-dev -d git remote set-url cgal-public-dev git@github.com:CGAL/cgal-public-dev.git git fetch --all --prune
 ```
 
-Master is not writable. You need to setup a new remote to access it:
+Main is not writable. You need to setup a new remote to access it:
 
 ``` {.bash}
- git remote add cgal git@github.com:CGAL/cgal.git 
+ git remote add cgal git@github.com:CGAL/cgal.git
 ```
 
-and set the tracking branch of your local master branch:
+and set the tracking branch of your local main branch:
 
 ``` {.bash}
- git fetch cgal git branch --set-upstream-to=cgal/master master # for git &lt; 1.8: git branch --set-upstream master cgal/master 
+ git fetch cgal git branch --set-upstream-to=cgal/main main # for git &lt; 1.8: git branch --set-upstream main cgal/main
 ```
 
 The command git remote -v should now show the following:
@@ -99,7 +99,7 @@ The command git remote -v should now show the following:
 You can now fetch the two remotes at once with:
 
 ``` {.bash}
- git fetch --all 
+ git fetch --all
 ```
 
 ## Migration Procedure for Web Developers
@@ -107,15 +107,15 @@ You can now fetch the two remotes at once with:
 Rename your *origin* to *cgal-web* and update its url:
 
 ``` {.bash}
- cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-web git remote set-url cgal-web git@github.com:CGAL/cgal-web.git 
+ cd ~/CGAL/git/cgal #where your git clone is locate on your disk git remote rename origin cgal-web git remote set-url cgal-web git@github.com:CGAL/cgal-web.git
 ```
 
 Verify all is good:
 
 ``` {.bash}
- git fetch --all 
+ git fetch --all
 ```
 
-## New procedure to merge a branch into master
+## New procedure to merge a branch into main
 
 We now use [pull requests](Source-Code-Management-with-Git#pull-request).
