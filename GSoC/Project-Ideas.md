@@ -124,7 +124,7 @@ Resources:
 
 **Contact:** sebastien.loriot@geometryfactory.com
 
-**Duration:** 175h
+**Duration:** 175h-350h
 
 
 ## Previous Project Ideas and Successful Projects
