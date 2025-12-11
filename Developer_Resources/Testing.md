@@ -30,6 +30,7 @@
 * [Automated testing](#automated-testing)
   * [Github Actions](#github-actions-continuous-integration)
   * [Nightly test suite](#nightly-test-suite)
+  * [Testing policy of the nightly test suite](#testing-policy-of-the-nightly-test-suite)
 * [Using the code coverage tool gcov](#using-the-code-coverage-tool-gcov)
   * [CMake](#cmake)
 * [Using the CGAL Docker images](#using-the-cgal-docker-images)
@@ -658,6 +659,11 @@ The results of the test suites are available on the
 [test suite results](https://cgal.geometryfactory.com/CGAL/Members/testsuite/) page.
 Differences between two test suites can be obtained using
 [this page](https://cgal.geometryfactory.com/~cgaltest/testsuite_comparison/diff_testsuites.html).
+
+### Testing policy of the nightly test suite
+The nightly test suite runs on several platforms, i.e., on several MacOS, Linux and Windows operating systems, with different combinations of compilers, third party library versions and compilation flags. 
+The latest Visual Studio version will always be tested in debug and release mode. CGAL Lab will be tested on the two latest Visual Studio version. All supported versions of Visual Studio will be tested in release mode. Additional configurations may be tested if needed.
+Several configurations are tested on Archlinux, Debian, Fedora, MacOS and Ubuntu using AppleClang, Clang and GCC. CGAL Lab is tested on each operating system in release and debug (without MacOS).
 
 ## Using the code coverage tool gcov
 
