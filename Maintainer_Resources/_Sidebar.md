@@ -4,7 +4,7 @@
 
 **Quick access**
 
-* [GSoC 2025: Project Ideas](Project-Ideas)
+* [GSoC 2026: Project Ideas](Project-Ideas)
 * [Mailing Lists](Mailing-lists)
 
 ***
