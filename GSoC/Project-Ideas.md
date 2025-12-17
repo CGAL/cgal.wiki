@@ -10,6 +10,7 @@
   * [Ray Marching for Mesh Generation](#ray-marching-for-mesh-generation)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
+* [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
 
 <!--TOC-->
 
@@ -120,6 +121,18 @@ Some packages in CGAL need to compute the intersections of segments, rays, or li
 **Contact:** mael.rouxel.labbe@geometryfactory.com
 
 **Duration:** 175h
+
+### Enhancing the 2D Regularized Boolean Operation Demo
+**Mentor**: Efi Fogel
+
+**Project description:**
+The new demonstration program of the "2D Regularized Boolean Operations" package demonstrates various operations on polygons, such as union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves.
+
+**Required Skills:** Qt6, geometry, code development tools (e.g., git), and C++17 proficiency
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
