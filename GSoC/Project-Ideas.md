@@ -11,7 +11,7 @@
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
-* [Enhancing CGAL Python Bindings](#cenhancing-cgal-python-bindings)
+* [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
 
 <!--TOC-->
 
