@@ -11,6 +11,7 @@
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
+* [Enhancing CGAL Python Bindings](#cenhancing-gal-python-bindings)
 
 <!--TOC-->
 
@@ -129,6 +130,22 @@ Some packages in CGAL need to compute the intersections of segments, rays, or li
 The new demonstration program of the "2D Regularized Boolean Operations" package demonstrates various operations on polygons, such as union, intersection, and Minkowski sum. It also demonstrates the application of several operations in a pipeline fashion. The demo has not been published yet; it requires a few enhancements, such as the support of Boolean operations on general polygons bounded by non-linear curves.
 
 **Required Skills:** Qt6, geometry, code development tools (e.g., git), and C++17 proficiency
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
+
+### Enhancing CGAL Python Bindings
+**Mentor**: Efi Fogel
+
+**Project description:**
+Recently, we have developed a system that can generate Python bindings for several functions and class template instances in CGAL.
+This project includes the following tasks:
+1. Adding Python bindings that are currently missing.
+2. Adding docstrings.
+3. Porting of CGAL examples to Python.
+
+**Required Skills:** code development tools (e.g., git), C++17 proficiency, cmake, and Python
 
 **Contact:** efifogel@gmail.com
 
