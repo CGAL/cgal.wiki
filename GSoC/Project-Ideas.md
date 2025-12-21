@@ -8,10 +8,10 @@
   * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
   * [Efficient k-DOPs](#efficient-k-dops)
   * [Ray Marching for Mesh Generation](#ray-marching-for-mesh-generation)
+  * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
+  * [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
-* [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
-* [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
 
 <!--TOC-->
 
