@@ -8,6 +8,7 @@
   * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
   * [Efficient k-DOPs](#efficient-k-dops)
   * [Ray Marching for Mesh Generation](#ray-marching-for-mesh-generation)
+  * [Optimizing Geometric Operations](#optimizing-geometric-operations)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
@@ -122,6 +123,18 @@ Some packages in CGAL need to compute the intersections of segments, rays, or li
 **Contact:** mael.rouxel.labbe@geometryfactory.com
 
 **Duration:** 175h
+
+### Optimizing Geometric Operations
+**Mentor**: Efi Fogel
+
+**Project description:**
+This project is about optimizing geometric operations, such as the intersection detection for various families of curves in the 2D Arrangement package and also in the core of CGAL. The 2D Arrangement package includes several geometry traits class templates. Different traits class templates support different families of curves, for example, (linear) segments, conic curves, and Bezier curves. Each class consists of several functors, which are the implementations of the various operations for the particular family of curves. The various kernels of CGAL include implementations of various operations on segments.
+
+**Required Skills:** geometry, code development tools (e.g., git), and C++17 proficiency
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
 
 ### Enhancing the 2D Regularized Boolean Operation Demo
 **Mentor**: Efi Fogel
