@@ -127,10 +127,11 @@ Some packages in CGAL need to compute the intersections of segments, rays, or li
 ### Optimizing Geometric Operations
 **Mentor**: Efi Fogel
 
-**Project description:**
-Project Overview: This project focuses on the optimization of fundamental geometric operations, such as intersection detection for various families of curves in the 2D Arrangement package and perhaps also in the core of CGAL. 
+**Project Overview:**
+This project focuses on the optimization of fundamental geometric operations, such as intersection detection for various families of curves in the 2D Arrangement package and perhaps also in the core of CGAL. 
 
-Technical Context: The 2D Arrangement package relies on a flexible design utilizing several geometry traits class templates to support various families of curves, e.g., linear segments, conic curves, and Bézier curves. Each traits class template consists of a set of functors that implement specific geometric operations for a given curve family. Most popular kernels of CGAL include implementations of various operations on linear objects, such as segments.  This project aims to improve the efficiency and robustness of these underlying operations across different curve types.
+**Technical Context:**
+The 2D Arrangement package relies on a flexible design utilizing several geometry traits class templates to support various families of curves, e.g., linear segments, conic curves, and Bézier curves. Each traits class template consists of a set of functors that implement specific geometric operations for a given curve family. Most popular kernels of CGAL include implementations of various operations on linear objects, such as segments.  This project aims to improve the efficiency and robustness of these underlying operations across different curve types.
 
 **Required Skills:** geometry, code development tools (e.g., git), and C++17 proficiency
 
