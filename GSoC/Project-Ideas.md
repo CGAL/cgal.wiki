@@ -11,6 +11,7 @@
   * [Optimizing Geometric Operations](#optimizing-geometric-operations)
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
+  * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3D-arrangement-of-planes-data-structure)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -161,7 +162,19 @@ This project includes the following tasks:
 2. Adding docstrings.
 3. Porting of CGAL examples to Python.
 
-**Required Skills:** code development tools (e.g., git), C++17 proficiency, cmake, and Python
+**Required Skills:** code development tools (e.g., git), C++17 proficiency, CMake, and Python
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
+
+### Implementing a 3D Arrangement of Planes Data Structure
+**Mentor**: Efi Fogel
+
+**Project description:**
+The goal of this project is to design and implement a data structure representing the subdivision of three-dimensional space induced by a set of planes. Unlike the 2D case, where the topology is maintained via a Halfedge Data Structure (HDS), this implementation will leverage CGAL's Combinatorial Maps package (specifically, 3-maps or Linear Cell Complexes) to handle the higher-dimensional topology (volumes, faces, edges, and vertices). The work will mainly consist of bridging the gap between the topological representation (Combinatorial Maps) and the geometric predicates required to construct, maintain, and operate on such an arrangement.
+
+**Required Skills:** code development tools (e.g., git), C++17 proficiency, Linear Algebra
 
 **Contact:** efifogel@gmail.com
 
