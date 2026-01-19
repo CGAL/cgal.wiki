@@ -180,6 +180,24 @@ The goal of this project is to design and implement a data structure representin
 
 **Duration:** 350h
 
+### Isotropic Remeshing of Surface Triangle Meshes
+**Mentor**: Jane Tournois
+
+**Project description:**
+This project focuses on improving the surface isotropic remeshing algorithm for triangle meshes within the CGAL library. The work will include benchmarking the existing implementation on the Thingi10K dataset, preventing the creation of self-intersections during remeshing, and enhancing the edge-flipping stage to improve mesh quality. The project starts from a functional CGAL implementation used as a baseline.
+
+Resources:
+* [CGAL::isotropic_remeshing()](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#ga66cb01cf228ed22f0a2a474cfa2aeb3f)
+* [A Remeshing Approach to Multiresolution Modeling - Botsch, Kobbelt](https://arxiv.org/abs/2407.12399)
+* [Thingi10K](https://ten-thousand-models.appspot.com/)
+
+**Required Skills:** C++17, Mesh Processing
+
+**Contact:** jane.tournois@geometryfactory.com
+
+**Duration:** 175h-350h
+
+
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
 of the project you are interested in. You have to convince him that you are the right person to get the job
