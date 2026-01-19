@@ -12,6 +12,7 @@
   * [Enhancing the 2D Regularized Boolean Operation Demo](#enhancing-the-2d-regularized-boolean-operation-demo)
   * [Enhancing CGAL Python Bindings](#enhancing-cgal-python-bindings)
   * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3D-arrangement-of-planes-data-structure)
+  * [Isotropic Remeshing of Surface Triangle Meshes](#isotropic-remeshing-of-surface-triangle-meshes)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
