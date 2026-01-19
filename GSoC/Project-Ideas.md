@@ -185,6 +185,7 @@ The goal of this project is to design and implement a data structure representin
 **Mentor**: Jane Tournois
 
 **Project description:**
+
 This project focuses on improving the surface isotropic remeshing algorithm for triangle meshes within the CGAL library. The work will include benchmarking the existing implementation on the Thingi10K dataset, preventing the creation of self-intersections during remeshing, and enhancing the edge-flipping stage to improve mesh quality. The project starts from a functional CGAL implementation used as a baseline.
 
 Resources:
