@@ -52,7 +52,7 @@ Resources:
 **Duration:** 350h
 
 ### Adding Support for New File Formats for Meshes
-**Mentor**: Sebastien Loriot and Mael Rouxel-Labbé
+**Mentors**: Sebastien Loriot and Mael Rouxel-Labbé
 
 **Project description:**
 
@@ -90,7 +90,7 @@ that can be run in an automated environment and test the correctness of the code
 **Duration:** 350h
 
 ### Approximate Convex Decomposition of Meshes with Collision-Aware Concavity and Tree Search
-**Mentor**: Léo Valque, Sebastien Loriot
+**Mentors**: Léo Valque and Sebastien Loriot
 
 **Project description:**
 
@@ -109,7 +109,7 @@ Resources:
 
 ### Ray Marching for Mesh Generation
 
-**Mentors:** Sven Oesau, Mael Rouxel-Labbé
+**Mentors:** Sven Oesau and Mael Rouxel-Labbé
 
 **Project description:**
 
