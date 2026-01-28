@@ -15,8 +15,9 @@
   * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3d-arrangement-of-planes-data-structure)
   * [Isotropic Remeshing of Surface Triangle Meshes](#isotropic-remeshing-of-surface-triangle-meshes)
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
-* [Information Candidates Should Supply](#information-candidates-should-supply)
-* [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
+  * [Information Candidates Should Supply](#information-candidates-should-supply)
+  * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
+  * [Shaders for Basic Viewer]
 
 <!--TOC-->
 
@@ -215,6 +216,24 @@ The nature of the problem make it trivially parallel on CPU. If time allows, a G
 **Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 175h-350h
+
+### Shaders for Basic Viewer 
+**Mentor**: Guillaume Damiand
+
+**Project description:**
+Project description: Since CGAL 4.13, it has been possible to visualize various CGAL data structures using a simple global draw() function. This visualization capability was further enhanced in CGAL 6.0 with the introduction of the Basic Viewer package, which allows users to develop their own visualization code. The rendering is performed using OpenGL shaders, with different shaders available for drawing vertices, edges, and faces in various modes. For example, one shader enables transparent rendering of parts of an object, making it possible to visualize the interior of a 3D model.
+
+However, the current version of these shaders has some limitations:
+* The initial size of the drawn object is sometimes incorrectly calculated, depending on whether the object is 2D or 3D and its overall dimensions.
+* The edges of meshes are rendered as rectangles, which can lead to visual artifacts.
+
+The goal of this project is to improve the shaders used in the Basic Viewer and address these issues. We will also explore solutions implemented in major software tools like MeshLab or ParaView to determine if existing approaches can be directly applied to resolve these challenges.
+
+**Required Skills:** C++17, OpenGL Shaders
+
+**Contact:** guillaume.damiand@cnrs.fr
+
+**Duration:** 175h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
