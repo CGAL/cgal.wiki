@@ -17,7 +17,7 @@
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
   * [Information Candidates Should Supply](#information-candidates-should-supply)
   * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
-  * [Shaders for Basic Viewer]
+  * [Shaders for Basic Viewer](#shaders-for-basic-viewer)
 
 <!--TOC-->
 
