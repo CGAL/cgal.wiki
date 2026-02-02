@@ -173,7 +173,7 @@ This project includes the following tasks:
 **Duration:** 350h
 
 ### Implementing a 3D Arrangement of Planes Data Structure
-**Mentor**: Efi Fogel
+**Mentor**: Efi Fogel and Sven Oesau
 
 **Project description:**
 The goal of this project is to design and implement a data structure representing the subdivision of three-dimensional space induced by a set of planes. Unlike the 2D case, where the topology is maintained via a Halfedge Data Structure (HDS), this implementation will leverage CGAL's Combinatorial Maps package (specifically, 3-maps or Linear Cell Complexes) to handle the higher-dimensional topology (volumes, faces, edges, and vertices). The work will mainly consist of bridging the gap between the topological representation (Combinatorial Maps) and the geometric predicates required to construct, maintain, and operate on such an arrangement.
