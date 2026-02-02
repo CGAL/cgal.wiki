@@ -17,6 +17,7 @@
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
   * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
   * [Shaders for Basic Viewer](#shaders-for-basic-viewer)
+  * [CGAL Spatial Searching on GPU](#cgal-spatial-searching-on-gpu)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
@@ -250,6 +251,20 @@ The goal of this project is to improve the shaders used in the Basic Viewer and 
 **Contact:** guillaume.damiand@cnrs.fr
 
 **Duration:** 175h
+
+### Spatial Searching on GPU
+**Mentor**: Mael Rouxel-Labbé, Sven Oesau, and Pierre Alliez
+
+**Project description:**
+CGAL, as of now, is entirely CPU-oriented. Both the advancements in software and hardware for GPUs make it an attractive target architecture to port and develop computation geometry algorithms. Internally, a few projects have already attempted to use GPU computing, with promising results.
+
+The goal of this project is to continue work on a series of prototypes for axis-aligned bounding box (AABB) trees on GPUs, and more generally spatial searching structures on GPUs. The end goal is to adapt a typical AABB-heavy algorithm such as self-intersection detection to the new architecture.
+
+**Required Skills:** C++17, GPU design proficiency
+
+**Contact:** mael.rouxel.labbe@geometryfactory.com
+
+**Duration:** 350h
 
 ## Information Candidates Should Supply
 The application process has several steps. Before contacting anybody verify that you are eligible (Check section 7.1 of the official [rules](https://summerofcode.withgoogle.com/rules)). The next step is to contact the mentor
