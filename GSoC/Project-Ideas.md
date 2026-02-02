@@ -55,7 +55,7 @@ Resources:
 **Duration:** 350h
 
 ### Adding Support for New File Formats for Meshes
-**Mentors**: Sebastien Loriot and Mael Rouxel-Labbé
+**Mentors**: Andreas Fabri and Mael Rouxel-Labbé
 
 **Project description:**
 
@@ -130,7 +130,7 @@ Some packages in CGAL need to compute the intersections of segments, rays, or li
 **Duration:** 175h
 
 ### Optimizing Geometric Operations
-**Mentor**: Efi Fogel
+**Mentor**: Efi Fogel and Sébastien Loriot
 
 **Project Overview:**
 This project focuses on the optimization of fundamental geometric operations, such as intersection detection for various families of curves in the 2D Arrangement package and perhaps also in the core of CGAL.
@@ -218,7 +218,7 @@ The nature of the problem make it trivially parallel on CPU. If time allows, a G
 **Duration:** 175h-350h
 
 ### Shaders for Basic Viewer 
-**Mentor**: Guillaume Damiand
+**Mentor**: Guillaume Damiand an Jason Fong
 
 **Project description:**
 Project description: Since CGAL 4.13, it has been possible to visualize various CGAL data structures using a simple global draw() function. This visualization capability was further enhanced in CGAL 6.0 with the introduction of the Basic Viewer package, which allows users to develop their own visualization code. The rendering is performed using OpenGL shaders, with different shaders available for drawing vertices, edges, and faces in various modes. For example, one shader enables transparent rendering of parts of an object, making it possible to visualize the interior of a 3D model.
