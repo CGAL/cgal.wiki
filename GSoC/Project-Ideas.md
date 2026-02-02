@@ -50,7 +50,7 @@ Resources:
 
 **Required Skills:** C++17, Mesh Processing, Topological Data Analysis
 
-**Contact:** sebastien.loriot@geometryfactory.com
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 350h
 
@@ -66,7 +66,7 @@ The duration of the project will depend on the file format proposed for addition
 
 **Required Skills:** C++17
 
-**Contact:** [sloriot.ml@gmail.com](mailto:sloriot.ml@gmail.com)
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 90h, 175h, or 350h
 
@@ -106,7 +106,7 @@ Resources:
 
 **Required Skills:** C++17, Mesh Processing
 
-**Contact:** sebastien.loriot@geometryfactory.com
+**Contact:** sebastien.loriot@cgal.org
 
 **Duration:** 175h-350h
 
