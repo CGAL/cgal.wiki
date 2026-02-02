@@ -98,7 +98,7 @@ that can be run in an automated environment and test the correctness of the code
 **Project description:**
 
 Approximate convex decomposition aims to partition a 3D shape into a set of nearly convex components whose convex hulls approximate the input geometry. This representation enables efficient collision detection and physical simulation, as many geometry processing algorithms are optimized for convex shapes.
-The project is to implement an existing method described [here](https://arxiv.org/pdf/2205.02961) within CGAL. The algorithm rely on a plane-based decomposition strategy combined with a concavity metric that measures deviation from convexity using approximate symmetric Hausdorff distance between the surface and its convex hull. The algorithm iteratively cuts the mesh by planes to minimize global concavity. The algorithm selects the cutting planes using a Monte-Carlo Tree Search startegy.
+The project is to implement an existing method described [here](https://arxiv.org/pdf/2205.02961) within CGAL. The algorithm relies on a plane-based decomposition strategy combined with a concavity metric that measures deviation from convexity using approximate symmetric Hausdorff distance between the surface and its convex hull. The algorithm iteratively cuts the mesh by planes to minimize global concavity. The algorithm selects the cutting planes using a Monte-Carlo Tree Search startegy.
 
 Resources:
 * [The publication](https://arxiv.org/pdf/2205.02961)
