@@ -224,7 +224,7 @@ The nature of the problem make it trivially parallel on CPU. If time allows, a G
 
 **Project description:**
 The goal of this project is to implement the [paper](https://cg.cs.tu-dortmund.de/publications/2025-robust.pdf) by Mario Botsch and Sven Wagner in CGAL,
-starting from Sven's [[code](https://github.com/sdwagner/wildDDG).  This code is co-mentored by a core CGAL developer, and the author of the publication.
+starting from Sven's [code](https://github.com/sdwagner/wildDDG).  This project is co-mentored by a core CGAL developer, and the author of the publication.
 
 **Required Skills:** C++17, Geometry Processing
 
