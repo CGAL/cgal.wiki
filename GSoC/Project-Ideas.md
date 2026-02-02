@@ -17,7 +17,7 @@
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
   * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
   * [Shaders for Basic Viewer](#shaders-for-basic-viewer)
-  * [CGAL Spatial Searching on GPU](#cgal-spatial-searching-on-gpu)
+  * [Spatial Searching on GPU](#spatial-searching-on-gpu)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
