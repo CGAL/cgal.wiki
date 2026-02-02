@@ -15,7 +15,7 @@
   * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3d-arrangement-of-planes-data-structure)
   * [Isotropic Remeshing of Surface Triangle Meshes](#isotropic-remeshing-of-surface-triangle-meshes)
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
-  * [Robust Discrete Differential Operators for Wild Geometry](###robust-discrete-differential-operators-for-wild-geometry)
+  * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
   * [Shaders for Basic Viewer](#shaders-for-basic-viewer)
 * [Information Candidates Should Supply](#information-candidates-should-supply)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
