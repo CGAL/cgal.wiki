@@ -260,6 +260,9 @@ CGAL, as of now, is entirely CPU-oriented. Both the advancements in software and
 
 The goal of this project is to continue work on a series of prototypes for axis-aligned bounding box (AABB) trees on GPUs, and more generally spatial searching structures on GPUs. The end goal is to adapt a typical AABB-heavy algorithm such as self-intersection detection to the new architecture.
 
+Resources:
+- [Fast Parallel Evaluation of Exact Geometric Predicates on GPUs](https://www.sciencedirect.com/science/article/abs/pii/S0010448522000616)
+
 **Required Skills:** C++17, GPU design proficiency
 
 **Contact:** mael.rouxel.labbe@geometryfactory.com
