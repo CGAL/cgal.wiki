@@ -195,7 +195,7 @@ This project focuses on improving the surface isotropic remeshing algorithm for 
 
 Resources:
 * [CGAL::isotropic_remeshing()](https://doc.cgal.org/latest/Polygon_mesh_processing/group__PMP__meshing__grp.html#ga66cb01cf228ed22f0a2a474cfa2aeb3f)
-* [A Remeshing Approach to Multiresolution Modeling - Botsch, Kobbelt](https://arxiv.org/abs/2407.12399)
+* [A Remeshing Approach to Multiresolution Modeling - Botsch, Kobbelt](https://www.graphics.rwth-aachen.de/media/papers/remeshing1.pdf)
 * [Thingi10K](https://ten-thousand-models.appspot.com/)
 
 **Required Skills:** C++17, Mesh Processing
