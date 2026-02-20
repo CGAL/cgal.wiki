@@ -145,10 +145,43 @@ The test suite will then execute the program using the command
 
 ### `*.cmd` files
 
-If a test program program.cpp requires input from the command line
-(i.e. `-f` `*.off` ), you should put a file called program.cmd in the test
-directory. For each line in `program.cmd`, the test suite will then
-execute the program with the full line as arguments.
+If a test program `program.cpp` requires command-line arguments (e.g., `-f`
+`data/input.off`), you should create a file named `program.cmd` in the test
+directory. This file should contain the command-line arguments for the program.
+All lines in the file will be concatenated and passed as arguments to the
+program. For example, if `program.cmd` contains the following two lines:
+
+```plain
+-f data/input.off
+-g 10
+```
+
+the test suite will execute the program using the command
+
+```shell
+./program -f data/input.off -g 10
+```
+
+The special placeholder `${CGAL_DATA_DIR}` in `.cmd` files refers to the CGAL
+data directory. For example, if `program.cmd` contains:
+
+```plain
+data_link/test10.off
+-f ${CGAL_DATA_DIR}/meshes/elephant.off
+```
+
+the test suite will execute the program as:
+
+```shell
+./program data_link/test10.off -f /path/to/Data/data/meshes/elephant.off
+```
+
+where `/path/to/Data/data/meshes/elephant.off` is determined by the C++ function
+`CGAL::get_data_file`:
+
+```c++
+CGAL::get_data_file("meshes/elephant.off")
+```
 
 ### Command-line arguments
 
