@@ -23,7 +23,7 @@
 
 <!--TOC-->
 
-The CGAL Project is a candidate mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2026.
+The CGAL Project is a mentoring organization of the [Google Summer of Code](https://summerofcode.withgoogle.com) 2026.
 On this page we present some project ideas as well the [information](#information-candidates-should-supply) applicants have to provide us.
 **GSoC applicants are welcome to propose other ideas and check if a mentor is interested in supervising it**. For new project
 proposals, contact us at [gsoc-cgal@inria.fr](mailto:gsoc-cgal@inria.fr).
@@ -104,7 +104,7 @@ The project is to implement an existing method described [here](https://arxiv.or
 
 Resources:
 * [The publication](https://arxiv.org/pdf/2205.02961)
-* [The implementation of the publication]((https://github.com/SarahWeiii/CoACD)
+* [The implementation of the publication](https://github.com/SarahWeiii/CoACD)
 
 **Required Skills:** C++17, Mesh Processing
 
