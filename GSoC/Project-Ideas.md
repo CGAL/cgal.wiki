@@ -77,6 +77,7 @@ remesh polyhedral surfaces, possibly with features.
 
 Resources:
 * [Publication](https://arxiv.org/pdf/2305.07570)
+* [Project Page (Delft University)](https://ms-math-computer.science/projects/guaranteed-smallest-edge-length-manifold-meshing.html)
 
 
 **Required Skills:** C++17, Mesh Processing
