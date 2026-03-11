@@ -56,6 +56,36 @@ Resources:
 
 **Duration:** 350h
 
+### Feature-aware Manifold Meshing and Remeshing of Point Clouds and Polyhedral Surfaces with Guaranteed Smallest Edge Length
+**Mentor**: Martin Skrodzki, Andreas Fabri, Uli Reitebuch
+
+**Project description:**
+
+The goal of this project is to implement the algorithm based on the publication below. Two of the co-authors will mentor concerning the algorithm itself, and one mentor will cover the CGAL design aspects. This paper presents an algorithm to derive triangle
+meshes from unstructured point clouds. The occurring
+edges have a close to uniform length and their lengths
+are bounded from below. Theoretical results guarantee
+the output to be manifold, provided suitable input and
+parameter choices. Further, the paper presents several
+experiments establishing that the algorithms can compete
+with widely used competitors in terms of quality of the
+output and timing and the output is stable under moderate
+levels of noise. Additionally, we expand the algorithm to
+detect and respect features on point clouds as well as to
+remesh polyhedral surfaces, possibly with features.
+
+Resources:
+* [Publication](https://arxiv.org/pdf/2305.07570)
+
+
+**Required Skills:** C++17, Mesh Processing
+
+**Contact:** m.skrodzki@tudelft.nl
+
+**Duration:** 350h
+
+
+
 ### Adding Support for New File Formats for Meshes
 **Mentors**: Andreas Fabri and Mael Rouxel-Labbé
 
