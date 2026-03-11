@@ -5,7 +5,7 @@
 # Table of Contents
 * [GSoC 2026 Projects](#gsoc-2026-projects)
   * [Topological Filtering of Features in Triangle Meshes](#topological-filtering-of-features-in-triangle-meshes)
-  * [Feature-aware Manifold Meshing and Remeshing of Point Clouds and Polyhedral Surfaces with Guaranteed Smallest Edge Length](#Feature-aware Manifold Meshing and Remeshing of Point Clouds and Polyhedral Surfaces with Guaranteed Smallest Edge Length)
+  * [Feature-aware Manifold Meshing and Remeshing of Point Clouds and Polyhedral Surfaces with Guaranteed Smallest Edge Length](#feature-aware-anifold-meshing-and-remeshing-of-point-clouds-and-polyhedral-surfaces-with-guaranteed-smallest-edge-length)
   * [Adding Support for New File Formats for Meshes](#adding-support-for-new-file-formats-for-meshes)
   * [Efficient k-DOPs](#efficient-k-dops)
   * [Approximate Convex Decomposition of Meshes with Collision-Aware Concavity and Tree Search](#approximate-convex-decomposition-of-meshes-with-collision-aware-concavity-and-tree-search)
