@@ -26,6 +26,6 @@ have a look at the results **the following day**.
   -------------------------------
 
 **This page is unfortunately not always updated when the configuration
-of the test suite is changed. Last change: 2024-10-21**. You can also have a look at [this file] to see the real configuration of cron jobs.
+of the test suite is changed. Last change: 2026-06-11**. You can also have a look at [this file] to see the real configuration of cron jobs.
 
 [this file]: https://github.com/CGAL/cgal-testsuite-cgal-gf/blob/main/bin/create_internal_release_of_the_day.py
