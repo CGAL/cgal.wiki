@@ -20,8 +20,8 @@ have a look at the results **the following day**.
   Tuesday   |  `integration`
   Wednesday |  `integration`
   Thursday  |  `integration`
-  Friday    |  `6.0.x-branch`
-  Saturday  |  `6.1.x-branch`
+  Friday    |  `6.1.x-branch`
+  Saturday  |  `6.2.x-branch`
   Sunday    |  `main`
   -------------------------------
 
