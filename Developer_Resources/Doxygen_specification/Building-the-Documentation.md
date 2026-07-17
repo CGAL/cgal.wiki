@@ -33,29 +33,9 @@ documentation is built with this patched version while all the
 patches are not integrated in the official release. You may try
 it if you wish (see `https://github.com/CGAL/doxygen`),
 but it is not required to build a correct version of your
-documentation. A windows executable is available
-[here](doxygen-1.8.4-patched.gz).
+documentation.
 
-- doxygen 1.8.13 works almost well. [This branch](https://github.com/CGAL/doxygen/tree/release_1_8_13_patched)
-  contains the patch for having less output when `EXTRACT_ALL=ON`.
-
-- doxygen 1.8.11 (+1.8.12) generates an incomplete website: the treeview is missing.
-Maybe our hackery is incompatible? Also too many things are exported in
-tags. Only two consecutive runs doxygen can be done. After that the tag
-files must be deleted to avoid many warnings.
-
-- doxygen 1.8.10 generates an incomplete website: the treeview is missing.
-
-- doxygen 1.8.8 gives a segmentation fault.
-
-- doxygen 1.8.5 has a bug and cannot build correctly the target `BGL_doc`
-after some tag files exists (it will fill the memory before crashing).
-
-
-The only remaining extra patch corresponds to this bug report: [`502d15f`](https://bugzilla.gnome.org/show_bug.cgi?id=684978) Bug 684978 - `EXTRACT_ALL` creates superfluous detail sections. See also this [PR](https://github.com/doxygen/doxygen/pull/452).
-
-There is also the current [bug report](https://bugzilla.gnome.org/show_bug.cgi?id=770973)
-about a blocking issue found in the 1.8.12 version.
+- doxygen 1.1.17 is the version used to build the official CGAL documentation. [This branch](https://github.com/CGAL/doxygen/tree/release_1_17_0_patched) contains the patch for having less output when `EXTRACT_ALL=ON`.
 
 #### Syntax Highlighting
 
