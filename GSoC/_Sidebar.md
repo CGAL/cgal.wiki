@@ -4,7 +4,8 @@
 
 **General Information**
 
-* [GSoC 2026: Project Ideas](Project-Ideas)
+* [GSoC 2027: Project Ideas](Project-Ideas)
+   * [GSoC 2026](GSoC_2026)
    * [GSoC 2025](GSoC_2025)
    * [GSoC 2024](GSoC_2024)
    * [GSoC 2023](GSoC_2023)
