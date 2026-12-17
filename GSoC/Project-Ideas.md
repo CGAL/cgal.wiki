@@ -7,6 +7,7 @@
   * [Isotropic Remeshing of Surface Triangle Meshes](#isotropic-remeshing-of-surface-triangle-meshes)
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
   * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
+  * [Variational Shape Approximation of Point Set Surfaces](#Variational-shape-approximation-of-point-set-surfaces)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
 <!--TOC-->
@@ -76,6 +77,11 @@ The goal of this project is to implement the algorithm presented in the paper "V
 The algorithm takes a point cloud as input and applies VSA to it, resulting in a coarse approximation of the input by planar segments.
 A first implementation of the algorithm could include a simple version that does not perform any optimization.
 If the project is approved for the longer duration, this would allow us to include optimization of the fitting planes as well as parallelization of the algorithm.
+
+Resources:
+* [The published Journal Article](https://www.sciencedirect.com/science/article/abs/pii/S0167839620300625)
+* [An openly accessible version of the article](https://ms-math-computer.science/preprint/2020_SZP_VSA.pdf)
+* [A Java implementation of the article for reference](https://ms-math-computer.science/data/pointVSA.zip)
 
 **Required Skills:** C++17, Point Cloud and Mesh Processing
 
