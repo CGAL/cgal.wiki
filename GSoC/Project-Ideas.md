@@ -37,6 +37,7 @@ Resources:
 
 **Duration:** 175h-350h
 
+
 ### Intersection of a Cellular Complex with a Plane
 **Mentor**: Sébastien Loriot and Simon Lopez
 
@@ -65,6 +66,24 @@ starting from Sven's [code](https://github.com/sdwagner/wildDDG).  This project 
 **Contact:** andreas.fabri@geometryfactory.com
 
 **Duration:** 175h-350h
+
+
+### Variational shape approximation of point set surfaces
+**Mentor**: Martin Skrodzki and ??? from CGAL
+
+**Project description:**
+The goal of this project is to implement the algorithm presented in the paper "Variational Shape Approximation (VSA) of point set surfaces."
+The algorithm takes a point cloud as input and applies VSA to it, resulting in a coarse approximation of the input by planar segments.
+A first implementation of the algorithm could include a simple version that does not perform any optimization.
+If the project is approved for the longer duration, this would allow us to include optimization of the fitting planes as well as parallelization of the algorithm.
+
+**Required Skills:** C++17, Point Cloud and Mesh Processing
+
+**Contact:** m.skrodzki@tudelft.nl
+
+**Duration:** 175h-350h
+
+
 
 ## Previous Project Ideas and Successful Projects
 * [2026](GSoC_2026)
