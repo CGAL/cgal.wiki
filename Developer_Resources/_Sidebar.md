@@ -4,7 +4,7 @@
 
 **General Information**
 
-* [GSoC 2026: Project Ideas](Project-Ideas)
+* [GSoC 2027: Project Ideas](Project-Ideas)
 * [Mailing Lists](Mailing-lists)
 
 ***
