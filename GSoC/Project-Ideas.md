@@ -9,6 +9,7 @@
   * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
   * [Variational Shape Approximation of Point Set Surfaces](#Variational-shape-approximation-of-point-set-surfaces)
   * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3d-arrangement-of-planes-data-structure)
+  * [Motion Planning for a 2-Link Robot via Arrangements on Surfaces](#motion-planning-for-a-2-link-robot-via-arrangements-on-surfaces)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
 <!--TOC-->
@@ -102,6 +103,30 @@ The goal of this project is to design and implement a data structure representin
 **Contact:** efifogel@gmail.com
 
 **Duration:** 350h
+
+### Motion Planning for a 2-Link Robot via Arrangements on Surfaces
+**Mentor**: Efi Fogel
+
+**Project description:**
+The goal of this project is to develop the components needed to plan collision-free motions for a planar 2-link robot (a kinematic chain of two rigid links) moving amidst obstacles, using CGAL's [2D Arrangements](https://doc.cgal.org/latest/Arrangement_on_surface_2/index.html) package. Each joint is either prismatic (translation along an axis) or revolute (rotation about an axis perpendicular to the plane). The configuration space depends on the joint types:
+- two prismatic joints: a closed rectangle $[0,\ell_1] \times [0,\ell_2]$ in the plane;
+- one revolute and one prismatic joint: a cylinder, i.e., a parameter space identified on one pair of opposite sides and closed on the other;
+- two revolute joints: a torus, i.e., a parameter space $[-\pi,\pi] \times [-\pi,\pi]$ identified on both pairs of opposite sides.
+
+Planning a motion means building, maintaining, and querying the arrangement induced by the forbidden configurations on the matching surface.
+
+The code of the arrangement package is generic: arrangements can in principle be embedded in various two-dimensional parametric surfaces. However, so far only one geometry traits class for a non-planar surface exists, namely `Arr_geodesic_arc_on_sphere_traits_2`. This project calls for new geometry traits classes for segments on the flat cylinder and the flat torus, as well as new topology traits. Flat-cylinder and flat-torus segments are ultimately Euclidean segments, which simplifies the geometric side considerably. The challenges lie elsewhere:
+- arrangements with these particular topologies, and arrangements over a closed, bounded planar parameter space (the prismatic-prismatic case), have not been exercised yet;
+- the curves that bound the forbidden configurations generally differ from the curves that map to segments on the flat surface. They can be approximated with polycurves (see `Arr_polycurve_traits_2`).
+
+**Expected outcome:** geometry traits classes (and any supporting components) for arrangements on the flat cylinder and flat torus; construction of the configuration-space arrangement for each joint combination; a motion-planning demo for a 2-link robot amidst polygonal obstacles; tests, documentation, and examples.
+
+**Required Skills:** code development tools (e.g., git), C++17 proficiency; proficiency in C++ generic programming is a must; basic computational geometry
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
+
 
 ## Previous Project Ideas and Successful Projects
 * [2026](GSoC_2026)
