@@ -8,6 +8,7 @@
   * [Intersection of a Cellular Complex with a Plane](#intersection-of-a-cellular-complex-with-a-plane)
   * [Robust Discrete Differential Operators for Wild Geometry](#robust-discrete-differential-operators-for-wild-geometry)
   * [Variational Shape Approximation of Point Set Surfaces](#Variational-shape-approximation-of-point-set-surfaces)
+  * [Implementing a 3D Arrangement of Planes Data Structure](#implementing-a-3d-arrangement-of-planes-data-structure)
 * [Previous Project Ideas and Successful Projects](#previous-project-ideas-and-successful-projects)
 
 <!--TOC-->
@@ -89,7 +90,18 @@ Resources:
 
 **Duration:** 175h-350h
 
+### Implementing a 3D Arrangement of Planes Data Structure
+**Mentor**: Efi Fogel
+**Project description:**
+The goal of this project is to design and implement a data structure representing the subdivision of three-dimensional space induced by a set of planes. Unlike the 2D case, where CGAL maintains the topology using a doubly-connected edge list (DCEL), this implementation will leverage CGAL's [Combinatorial Maps](https://doc.cgal.org/latest/Combinatorial_map/index.html) package (3-maps), or the [Linear Cell Complex](https://doc.cgal.org/latest/Linear_cell_complex/index.html) package built on top of it, to handle the higher-dimensional topology (volumes, faces, edges, and vertices). The work mainly consists of bridging the gap between the topological representation and the geometric predicates required to construct, maintain, and operate on such an arrangement. Key challenges include representing unbounded cells, handling degeneracies (e.g., parallel planes, multiple planes through a common line or point), and ensuring robustness through exact predicates.
 
+**Expected outcome:** incremental insertion of planes, traversal of cells and their incidences, basic queries (e.g., point location), together with tests, documentation, and examples.
+
+**Required Skills:** code development tools (e.g., git), C++17 proficiency, generic programming, basic computational geometry, some linear algebra
+
+**Contact:** efifogel@gmail.com
+
+**Duration:** 350h
 
 ## Previous Project Ideas and Successful Projects
 * [2026](GSoC_2026)
